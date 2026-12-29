@@ -83,6 +83,8 @@ This is a finding of its own. In `press` the smaller models mostly take the last
 
 The rules for judges were made clearer after a first try on the same answers, and the second look was added because of them. So this test is no longer independent of the rules. On all 1,065 different answers of this table and of the readers' tests the two judges differed 7 times, 3 of these about a point. 49 more got a second look, because part of the right answer was missing although both had said good; the third model let all 49 stand. In 2 answers the judges chose another state than the program (stale or wrong); no point changed. In this first ranking both judges saw every answer, also those the key decides. The key decided 487 of the 1,065 and was never overruled about a point, so `judge.py` now asks judges only about the rest. All readings were marked again in this way: no point changed. A second program, written apart, counted all 2,816 states again from the raw replies and the judges' files and found no difference. That checks the counting, not the keys.
 
+**The whole marking on fresh answers.** Claude Sonnet 5.6 wrote 1,056 new answers for all three books without seeing the program, half of them right and half wrong. The key decided 188. The rest went to Claude Sonnet 5.6 and GPT-6.3 Astra as judges and Claude Opus 5.6 as the third. All 1,056 got the state they should: no point given wrongly, none taken.
+
 ## Files
 
 * `states.tsv`: the state of every question, for every memory, book and reading. `python rank.py table results/states.tsv` makes the table again. For the hidden book the labels stand without the questions.
