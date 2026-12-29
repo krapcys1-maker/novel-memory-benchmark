@@ -105,7 +105,9 @@ The key decides about half of the answers by itself. [How the rest is judged](do
 
 `readers/openai_compatible.py` works with services that speak the chat completions form of OpenAI, also on your own computer. `readers/claude_code.py` and `readers/codex.py` use the signed-in commands `claude` and `codex` instead of a key.
 
-**Test your reader first.** A reader that cannot answer from the right passages says nothing about a memory: `python run.py passages out/right press wrong`, then read, judge and mark as above. It should have nine of ten right, and nine of ten of those that are not in the book. Several of the readers tried here failed; see [results](results/README.md).
+**Test your reader first.** Run `python run.py passages out/right press wrong`, then read, judge and mark as above. The reader should get nine of ten settled questions right and correctly decline nine of ten questions the book leaves unanswered. Several readers [fell short on this check](results/README.md#the-readers-own-test).
+
+The check uses hand-picked excerpts. [Paragraph position can help locate relevant information](docs/DESIGN.md#position-cues-in-the-reader-check), so a high score here may not carry over to material returned by a memory.
 
 For a memory that writes with a model, set `LLM_MODEL`, `LLM_API_KEY` and, unless it is OpenAI, `LLM_BASE_URL`, install what the table names, and allow time:
 

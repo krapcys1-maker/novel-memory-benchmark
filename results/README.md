@@ -61,6 +61,8 @@ The plan (entries, settings, score, rule for places) was written down before the
 
 ## The reader's own test
 
+The supplied excerpts often put an update in a predictable position. This [possible cue](../docs/DESIGN.md#position-cues-in-the-reader-check) concerns the reader check. We did not measure its effect on any reader or ranking.
+
 Each reader got the right passages, 2,000 tokens at most. A reader counts only if it answers nine of ten settled questions of each book and nine of ten that are not in the book. All readings said "not known" to every question that is not in the book, except one of Haiku in `press` (11 of 12).
 
 | Reader | hotel, of 44 | press, of 49 | baths (hidden), of 50 | late remarks of press, of 14 | |

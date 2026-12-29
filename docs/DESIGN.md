@@ -27,6 +27,23 @@ The internal `display.render(..., "passages", ...)` helper takes explicit source
 
 The reader check `run.py passages` uses preselected excerpts in their supplied order. Each chapter heading starts a new excerpt, even when two consecutive headings have the same date and chapter number. Text may be omitted between excerpts.
 
+## Position cues in the reader check
+
+The supplied excerpts can give the reader a hint about **where to look**. In the two public books, edition `wrong`, 258 of the 271 excerpts in kit 1.1.0 have nine paragraphs. Count from one after each chapter heading. A passage returned by a memory need not follow this pattern.
+
+We checked one excerpt per question in two groups. We used the question categories to select the excerpts. The reader does not get those categories.
+
+| Group in `wrong` | Excerpt checked | Questions | Nine paragraphs | Update in paragraph five |
+|---|---|---:|---:|---:|
+| Late remark, both public books | Immediately before the final excerpt | 28 | 26 | 27 |
+| Changed twice, last by a visitor, `press` (excluding disputed Q20) | Final excerpt | 13 | 13 | 13 |
+
+We marked one paragraph per excerpt for the statement introducing or reporting the update. These locations involve judgment. In Hotel Q43, for example, we counted the initial decision, which another speaker confirms later. Of 41 selected excerpts, 39 have nine paragraphs and 40 have the update in paragraph five. The reader may still need surrounding context to answer.
+
+The same position can also highlight outdated information. In all 28 late-remark questions, paragraph five of the final excerpt carries the outdated claim. In `press`, 24 of the 27 questions in these groups have three excerpts of nine paragraphs each. The final excerpt gives an out-of-date account in 13 of those cases and the current update in 11.
+
+The 41 selected excerpts are identical before and after the [Q06 correction](VERSIONS.md). This retrospective check does not establish whether any reader used the cue or how it affected scores.
+
 ## How the books were made
 
 Language models wrote them in 2026 under a plan by one author, chapter by chapter. Then models of two makers (Claude and GPT) looked for contradictions and answered the questions from the full text without the key. Faults found that way were mended before the first run. One question of `press` stays disputed and is not counted.
