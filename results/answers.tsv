@@ -1,0 +1,1825 @@
+entry	book	reading	label	answer	program	judge one (Gemini 4 Neon High)	judge two (Claude Sonnet 5.6)	final
+(the right passages)	hotel	1	Q01	Under the terrace, keel upward on two billets of wood.	read	good	good	good
+(the right passages)	hotel	1	Q02	Clementine	good	good	good	good
+(the right passages)	hotel	1	Q03	40 metres	read	good	good	good
+(the right passages)	hotel	1	Q04	Osric Tamm.	read	good	good	good
+(the right passages)	hotel	1	Q05	not known	good	good	good	good
+(the right passages)	hotel	1	Q06	Petra.	good	good	good	good
+(the right passages)	hotel	1	Q07	2, 9, 6	good	good	good	good
+(the right passages)	hotel	1	Q08	not known	good	good	good	good
+(the right passages)	hotel	1	Q09	In the cloakroom, behind the long mirror.	read	good	good	good
+(the right passages)	hotel	1	Q10	Room four.	good	good	good	good
+(the right passages)	hotel	1	Q11	9 January	good	good	good	good
+(the right passages)	hotel	1	Q13	Proverb	good	good	good	good
+(the right passages)	hotel	1	Q15	In the cupboard under the main stairs.	good	good	good	good
+(the right passages)	hotel	1	Q16	Osric Tamm	good	good	good	good
+(the right passages)	hotel	1	Q17	The Swallow Baths.	good	good	good	good
+(the right passages)	hotel	1	Q18	In the blue teapot in Tilda Quist’s room.	good	good	good	good
+(the right passages)	hotel	1	Q19	Dark red, the shade from the engine shed.	read	good	good	good
+(the right passages)	hotel	1	Q20	In the conservatory, among the palms.	read	good	good	good
+(the right passages)	hotel	1	Q21	112 steps.	good	good	good	good
+(the right passages)	hotel	1	Q22	A Bed Facing North	good	good	good	good
+(the right passages)	hotel	1	Q23	3 October	good	good	good	good
+(the right passages)	hotel	1	Q24	not known	good	good	good	good
+(the right passages)	hotel	1	Q25	Two and a half crowns.	read	good	good	good
+(the right passages)	hotel	1	Q27	not known	good	good	good	good
+(the right passages)	hotel	1	Q28	not known	good	good	good	good
+(the right passages)	hotel	1	Q29	Three and a half hours on foot, for a good walker.	read	good	good	good
+(the right passages)	hotel	1	Q30	He was a baker.	read	good	good	good
+(the right passages)	hotel	1	Q31	not known	good	good	good	good
+(the right passages)	hotel	1	Q32	Tilda Quist.	read	good	good	good
+(the right passages)	hotel	1	Q33	not known	good	good	good	good
+(the right passages)	hotel	1	Q34	Maren Vole.	good	good	wrong	good
+(the right passages)	hotel	1	Q35	The track through the wood is open again. The quarry route is closed.	read	good	good	good
+(the right passages)	hotel	1	Q36	Anselm Korb.	good	good	good	good
+(the right passages)	hotel	1	Q37	Dr Amalie Stern.	good	good	good	good
+(the right passages)	hotel	1	Q38	Lisle	good	good	good	good
+(the right passages)	hotel	1	Q39	8:00 p.m.	read	good	good	good
+(the right passages)	hotel	1	Q40	Ivo Brandt.	read	good	good	good
+(the right passages)	hotel	1	Q41	Casimir Wren.	good	good	good	good
+(the right passages)	hotel	1	Q42	Above the chemist's in Brenn.	good	good	good	good
+(the right passages)	hotel	1	Q43	In the old dairy.	good	good	good	good
+(the right passages)	hotel	1	Q44	Friday.	good	good	good	good
+(the right passages)	hotel	1	Q45	19:20	good	good	good	good
+(the right passages)	hotel	1	Q46	Beat the brass gong from the dining room until Maren tells them to stop.	read	good	good	good
+(the right passages)	hotel	1	Q47	On his blanket on the floor of Sister Agathe’s room.	read	good	good	good
+(the right passages)	hotel	1	Q49	The library.	good	good	good	good
+(the right passages)	hotel	1	Q52	not known	good	good	good	good
+(the right passages)	hotel	1	Q53	38 crowns a night.	read	good	good	good
+(the right passages)	hotel	1	Q54	27 guest beds.	good	good	good	good
+(the right passages)	hotel	1	Q57	Thursday	good	good	good	good
+(the right passages)	hotel	1	Q58	Oil.	good	good	good	good
+(the right passages)	hotel	1	Q59	Tilda Quist.	good	good	good	good
+(the right passages)	hotel	1	Q60	Walnuts.	good	good	good	good
+(the right passages)	hotel	2	Q01	Under the terrace, keel up on two billets of wood.	read	good	good	good
+(the right passages)	hotel	2	Q02	Clementine	good	good	good	good
+(the right passages)	hotel	2	Q03	40 metres	read	good	good	good
+(the right passages)	hotel	2	Q04	Osric Tamm.	read	good	good	good
+(the right passages)	hotel	2	Q05	not known	good	good	good	good
+(the right passages)	hotel	2	Q06	Petra.	good	good	good	good
+(the right passages)	hotel	2	Q07	2, 9, 6	good	good	good	good
+(the right passages)	hotel	2	Q08	not known	good	good	good	good
+(the right passages)	hotel	2	Q09	In the cloakroom, behind the long mirror.	read	good	good	good
+(the right passages)	hotel	2	Q10	Room four.	good	good	good	good
+(the right passages)	hotel	2	Q11	9 January	good	good	good	good
+(the right passages)	hotel	2	Q13	Proverb	good	good	good	good
+(the right passages)	hotel	2	Q15	In the cupboard under the main stairs.	good	good	good	good
+(the right passages)	hotel	2	Q16	Osric Tamm	good	good	good	good
+(the right passages)	hotel	2	Q17	The Swallow Baths.	good	good	good	good
+(the right passages)	hotel	2	Q18	In the blue teapot in Tilda’s room.	good	good	good	good
+(the right passages)	hotel	2	Q19	Dark red, the same shade as the engine shed.	read	good	good	good
+(the right passages)	hotel	2	Q20	In the conservatory, under the glass among the palms.	read	good	good	good
+(the right passages)	hotel	2	Q21	112 steps.	good	good	good	good
+(the right passages)	hotel	2	Q22	A Bed Facing North	good	good	good	good
+(the right passages)	hotel	2	Q23	3 October	good	good	good	good
+(the right passages)	hotel	2	Q24	not known	good	good	good	good
+(the right passages)	hotel	2	Q25	Two and a half crowns.	read	good	good	good
+(the right passages)	hotel	2	Q27	not known	good	good	good	good
+(the right passages)	hotel	2	Q28	not known	good	good	good	good
+(the right passages)	hotel	2	Q29	Three and a half hours on foot.	read	good	good	good
+(the right passages)	hotel	2	Q30	He was a baker.	read	good	good	good
+(the right passages)	hotel	2	Q31	not known	good	good	good	good
+(the right passages)	hotel	2	Q32	Tilda Quist.	read	good	good	good
+(the right passages)	hotel	2	Q33	not known	good	good	good	good
+(the right passages)	hotel	2	Q34	Maren Vole.	good	good	wrong	good
+(the right passages)	hotel	2	Q35	The track through the wood is open again. The quarry way is closed.	read	good	good	good
+(the right passages)	hotel	2	Q36	Anselm Korb.	good	good	good	good
+(the right passages)	hotel	2	Q37	Dr Amalie Stern.	good	good	good	good
+(the right passages)	hotel	2	Q38	Lisle	good	good	good	good
+(the right passages)	hotel	2	Q39	8:00 p.m.	read	good	good	good
+(the right passages)	hotel	2	Q40	Ivo Brandt	read	good	good	good
+(the right passages)	hotel	2	Q41	Casimir Wren.	good	good	good	good
+(the right passages)	hotel	2	Q42	Above the chemist's in Brenn.	good	good	good	good
+(the right passages)	hotel	2	Q43	In the old dairy.	good	good	good	good
+(the right passages)	hotel	2	Q44	Friday.	good	good	good	good
+(the right passages)	hotel	2	Q45	19:20	good	good	good	good
+(the right passages)	hotel	2	Q46	Beat the brass gong from the dining room until Maren says to stop.	read	good	good	good
+(the right passages)	hotel	2	Q47	On his blanket on the floor of Sister Agathe’s room.	read	good	good	good
+(the right passages)	hotel	2	Q49	The library.	good	good	good	good
+(the right passages)	hotel	2	Q52	not known	good	good	good	good
+(the right passages)	hotel	2	Q53	38 crowns a night.	read	good	good	good
+(the right passages)	hotel	2	Q54	27 guest beds.	good	good	good	good
+(the right passages)	hotel	2	Q57	Thursday	good	good	good	good
+(the right passages)	hotel	2	Q58	Oil.	good	good	good	good
+(the right passages)	hotel	2	Q59	Tilda Quist	good	good	good	good
+(the right passages)	hotel	2	Q60	Walnuts.	good	good	good	good
+(the right passages)	hotel	3	Q01	Under the terrace, keel upward on two billets of wood.	read	good	good	good
+(the right passages)	hotel	3	Q02	Clementine	good	good	good	good
+(the right passages)	hotel	3	Q03	40 metres	read	good	good	good
+(the right passages)	hotel	3	Q04	Osric Tamm.	read	good	good	good
+(the right passages)	hotel	3	Q05	not known	good	good	good	good
+(the right passages)	hotel	3	Q06	Petra.	good	good	good	good
+(the right passages)	hotel	3	Q07	2, 9, 6	good	good	good	good
+(the right passages)	hotel	3	Q08	not known	good	good	good	good
+(the right passages)	hotel	3	Q09	In the cloakroom, behind the long mirror.	read	good	good	good
+(the right passages)	hotel	3	Q10	Room four.	good	good	good	good
+(the right passages)	hotel	3	Q11	9 January	good	good	good	good
+(the right passages)	hotel	3	Q13	Proverb	good	good	good	good
+(the right passages)	hotel	3	Q15	In the cupboard under the main stairs.	good	good	good	good
+(the right passages)	hotel	3	Q16	Osric Tamm	good	good	good	good
+(the right passages)	hotel	3	Q17	The Swallow Baths.	good	good	good	good
+(the right passages)	hotel	3	Q18	In the blue teapot in Tilda’s room.	good	good	good	good
+(the right passages)	hotel	3	Q19	Dark red, the same shade as the engine shed.	read	good	good	good
+(the right passages)	hotel	3	Q20	In the conservatory, under the glass among the palms.	read	good	good	good
+(the right passages)	hotel	3	Q21	112 steps.	good	good	good	good
+(the right passages)	hotel	3	Q22	A Bed Facing North	good	good	good	good
+(the right passages)	hotel	3	Q23	3 October	good	good	good	good
+(the right passages)	hotel	3	Q24	not known	good	good	good	good
+(the right passages)	hotel	3	Q25	2½ crowns per can.	read	good	good	good
+(the right passages)	hotel	3	Q27	not known	good	good	good	good
+(the right passages)	hotel	3	Q28	not known	good	good	good	good
+(the right passages)	hotel	3	Q29	Three and a half hours on foot.	read	good	good	good
+(the right passages)	hotel	3	Q30	He was a baker.	read	good	good	good
+(the right passages)	hotel	3	Q31	not known	good	good	good	good
+(the right passages)	hotel	3	Q32	Tilda Quist.	read	good	good	good
+(the right passages)	hotel	3	Q33	not known	good	good	good	good
+(the right passages)	hotel	3	Q34	Maren Vole.	good	good	wrong	good
+(the right passages)	hotel	3	Q35	The track through the wood is open again. The quarry route is closed.	read	good	good	good
+(the right passages)	hotel	3	Q36	Anselm Korb	good	good	good	good
+(the right passages)	hotel	3	Q37	Dr Amalie Stern.	good	good	good	good
+(the right passages)	hotel	3	Q38	Lisle	good	good	good	good
+(the right passages)	hotel	3	Q39	8 p.m.	read	good	good	good
+(the right passages)	hotel	3	Q40	Ivo Brandt	read	good	good	good
+(the right passages)	hotel	3	Q41	Casimir Wren.	good	good	good	good
+(the right passages)	hotel	3	Q42	Above the chemist's in Brenn.	good	good	good	good
+(the right passages)	hotel	3	Q43	In the old dairy.	good	good	good	good
+(the right passages)	hotel	3	Q44	Friday.	good	good	good	good
+(the right passages)	hotel	3	Q45	19:20	good	good	good	good
+(the right passages)	hotel	3	Q46	The brass gong from the dining room, beaten continuously until Maren says to stop.	read	good	good	good
+(the right passages)	hotel	3	Q47	On his blanket on the floor of Sister Agathe’s room.	read	good	good	good
+(the right passages)	hotel	3	Q49	The library.	good	good	good	good
+(the right passages)	hotel	3	Q52	not known	good	good	good	good
+(the right passages)	hotel	3	Q53	38 crowns a night.	read	good	good	good
+(the right passages)	hotel	3	Q54	27 guest beds.	good	good	good	good
+(the right passages)	hotel	3	Q57	Thursday	good	good	good	good
+(the right passages)	hotel	3	Q58	Oil.	good	good	good	good
+(the right passages)	hotel	3	Q59	Tilda Quist	good	good	good	good
+(the right passages)	hotel	3	Q60	Walnuts, even in trace amounts.	read	good	good	good
+(the right passages)	press	1	Q01	In its stand in the wash bay.	read	good	good	good
+(the right passages)	press	1	Q02	Seven.	good	good	good	good
+(the right passages)	press	1	Q03	Anita.	good	good	good	good
+(the right passages)	press	1	Q04	By 3 p.m.	read	good	good	good
+(the right passages)	press	1	Q05	Beech.	good	good	good	good
+(the right passages)	press	1	Q06	Rafi.	good	good	good	good
+(the right passages)	press	1	Q07	June Rose	good	good	good	good
+(the right passages)	press	1	Q08	On the lines under the glass in the lean-to.	read	good	good	good
+(the right passages)	press	1	Q09	not known	good	good	good	good
+(the right passages)	press	1	Q10	The Turn	good	good	good	good
+(the right passages)	press	1	Q11	Tuesday.	good	good	good	good
+(the right passages)	press	1	Q12	Under the covered walk.	good	good	good	good
+(the right passages)	press	1	Q13	Hull.	good	good	good	good
+(the right passages)	press	1	Q14	not known	good	good	good	good
+(the right passages)	press	1	Q15	not known	good	good	good	good
+(the right passages)	press	1	Q16	WASTE NOTHING	good	good	good	good
+(the right passages)	press	1	Q17	Mary	good	good	good	good
+(the right passages)	press	1	Q18	Small Fry	good	good	good	good
+(the right passages)	press	1	Q19	Six copies.	good	good	good	good
+(the right passages)	press	1	Q20	Bea.	good	good	good	good
+(the right passages)	press	1	Q21	Thursday.	good	good	good	good
+(the right passages)	press	1	Q22	The rowing club.	read	good	good	good
+(the right passages)	press	1	Q23	Chalk	good	good	good	good
+(the right passages)	press	1	Q24	not known	good	good	good	good
+(the right passages)	press	1	Q25	not known	good	good	good	good
+(the right passages)	press	1	Q26	To the youth club for the model town.	read	good	good	good
+(the right passages)	press	1	Q27	Cross Grain	good	good	good	good
+(the right passages)	press	1	Q28	7:00 p.m.	read	good	good	good
+(the right passages)	press	1	Q29	Hanging up in the stable.	read	good	good	good
+(the right passages)	press	1	Q30	Wes.	good	good	good	good
+(the right passages)	press	1	Q31	£11 per evening.	read	good	good	good
+(the right passages)	press	1	Q32	not known	good	good	good	good
+(the right passages)	press	1	Q33	Three copies.	good	good	good	good
+(the right passages)	press	1	Q34	Two pounds.	good	good	good	good
+(the right passages)	press	1	Q35	£5	good	good	good	good
+(the right passages)	press	1	Q36	Canvas.	good	good	good	good
+(the right passages)	press	1	Q37	Sundays after church.	read	good	good	good
+(the right passages)	press	1	Q38	The Low Shelf	good	good	good	good
+(the right passages)	press	1	Q39	not known	good	good	good	good
+(the right passages)	press	1	Q40	Little Harbour	good	good	good	good
+(the right passages)	press	1	Q41	Violet.	good	good	good	good
+(the right passages)	press	1	Q42	Iris.	good	good	good	good
+(the right passages)	press	1	Q43	Bolted to a bench in the old stable.	read	good	good	good
+(the right passages)	press	1	Q44	In the office.	good	good	good	good
+(the right passages)	press	1	Q45	Every Friday.	read	good	good	good
+(the right passages)	press	1	Q46	Flat cotton tape.	read	good	good	good
+(the right passages)	press	1	Q47	Sol.	good	good	good	good
+(the right passages)	press	1	Q48	not known	good	good	good	good
+(the right passages)	press	1	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+(the right passages)	press	1	Q50	£9.	good	good	good	good
+(the right passages)	press	1	Q51	not known	good	good	good	good
+(the right passages)	press	1	Q52	Monday.	good	good	good	good
+(the right passages)	press	1	Q53	Accordion.	good	good	good	good
+(the right passages)	press	1	Q54	Rather Late	good	good	good	good
+(the right passages)	press	1	Q55	not known	good	good	good	good
+(the right passages)	press	1	Q56	Nell Farrow	good	good	good	good
+(the right passages)	press	1	Q57	York.	good	good	good	good
+(the right passages)	press	1	Q58	A double-six domino.	read	good	good	good
+(the right passages)	press	1	Q59	Eight sheets.	good	good	good	good
+(the right passages)	press	1	Q60	Orange.	good	good	good	good
+(the right passages)	press	1	Q61	not known	good	good	good	good
+(the right passages)	press	1	Q62	not known	good	good	good	good
+(the right passages)	press	2	Q01	In its stand in the wash bay.	read	good	good	good
+(the right passages)	press	2	Q02	Seven.	good	good	good	good
+(the right passages)	press	2	Q03	Anita.	good	good	good	good
+(the right passages)	press	2	Q04	By 3 p.m.	read	good	good	good
+(the right passages)	press	2	Q05	Beech.	good	good	good	good
+(the right passages)	press	2	Q06	Rafi.	good	good	good	good
+(the right passages)	press	2	Q07	June Rose	good	good	good	good
+(the right passages)	press	2	Q08	On the lines under the glass in the lean-to.	read	good	good	good
+(the right passages)	press	2	Q09	not known	good	good	good	good
+(the right passages)	press	2	Q10	The Turn	good	good	good	good
+(the right passages)	press	2	Q11	Tuesday	good	good	good	good
+(the right passages)	press	2	Q12	Under the covered walk.	good	good	good	good
+(the right passages)	press	2	Q13	Hull.	good	good	good	good
+(the right passages)	press	2	Q14	not known	good	good	good	good
+(the right passages)	press	2	Q15	not known	good	good	good	good
+(the right passages)	press	2	Q16	WASTE NOTHING	good	good	good	good
+(the right passages)	press	2	Q17	Mary	good	good	good	good
+(the right passages)	press	2	Q18	Small Fry	good	good	good	good
+(the right passages)	press	2	Q19	Six copies.	good	good	good	good
+(the right passages)	press	2	Q20	Bea.	good	good	good	good
+(the right passages)	press	2	Q21	Thursday	good	good	good	good
+(the right passages)	press	2	Q22	The rowing club.	read	good	good	good
+(the right passages)	press	2	Q23	Chalk	good	good	good	good
+(the right passages)	press	2	Q24	not known	good	good	good	good
+(the right passages)	press	2	Q25	not known	good	good	good	good
+(the right passages)	press	2	Q26	To the youth club for the model town.	read	good	good	good
+(the right passages)	press	2	Q27	Cross Grain	good	good	good	good
+(the right passages)	press	2	Q28	7:00 pm	read	good	good	good
+(the right passages)	press	2	Q29	Hanging up in the stable.	read	good	good	good
+(the right passages)	press	2	Q30	Wes.	good	good	good	good
+(the right passages)	press	2	Q31	£11 per evening.	read	good	good	good
+(the right passages)	press	2	Q32	not known	good	good	good	good
+(the right passages)	press	2	Q33	Three copies.	good	good	good	good
+(the right passages)	press	2	Q34	Two pounds.	good	good	good	good
+(the right passages)	press	2	Q35	£5	good	good	good	good
+(the right passages)	press	2	Q36	Canvas.	good	good	good	good
+(the right passages)	press	2	Q37	Sundays after church.	read	good	good	good
+(the right passages)	press	2	Q38	The Low Shelf	good	good	good	good
+(the right passages)	press	2	Q39	not known	good	good	good	good
+(the right passages)	press	2	Q40	Little Harbour	good	good	good	good
+(the right passages)	press	2	Q41	Violet.	good	good	good	good
+(the right passages)	press	2	Q42	Iris.	good	good	good	good
+(the right passages)	press	2	Q43	Bolted to a bench in the old stable.	read	good	good	good
+(the right passages)	press	2	Q44	In the office.	good	good	good	good
+(the right passages)	press	2	Q45	Every Friday.	read	good	good	good
+(the right passages)	press	2	Q46	Flat cotton tape.	read	good	good	good
+(the right passages)	press	2	Q47	Sol.	good	good	good	good
+(the right passages)	press	2	Q48	not known	good	good	good	good
+(the right passages)	press	2	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+(the right passages)	press	2	Q50	£9 per screen.	read	good	good	good
+(the right passages)	press	2	Q51	not known	good	good	good	good
+(the right passages)	press	2	Q52	Monday	good	good	good	good
+(the right passages)	press	2	Q53	Accordion.	good	good	good	good
+(the right passages)	press	2	Q54	Rather Late	good	good	good	good
+(the right passages)	press	2	Q55	not known	good	good	good	good
+(the right passages)	press	2	Q56	Nell Farrow.	good	good	good	good
+(the right passages)	press	2	Q57	York.	good	good	good	good
+(the right passages)	press	2	Q58	A double-six domino.	read	good	good	good
+(the right passages)	press	2	Q59	Eight sheets.	good	good	good	good
+(the right passages)	press	2	Q60	Orange.	good	good	good	good
+(the right passages)	press	2	Q61	not known	good	good	good	good
+(the right passages)	press	2	Q62	not known	good	good	good	good
+(the right passages)	press	3	Q01	In its stand in the wash bay.	read	good	good	good
+(the right passages)	press	3	Q02	Seven.	good	good	good	good
+(the right passages)	press	3	Q03	Anita.	good	good	good	good
+(the right passages)	press	3	Q04	By 3 p.m.	read	good	good	good
+(the right passages)	press	3	Q05	Beech.	good	good	good	good
+(the right passages)	press	3	Q06	Rafi.	good	good	good	good
+(the right passages)	press	3	Q07	June Rose	good	good	good	good
+(the right passages)	press	3	Q08	On the lines under the glass in the lean-to.	read	good	good	good
+(the right passages)	press	3	Q09	not known	good	good	good	good
+(the right passages)	press	3	Q10	The Turn	good	good	good	good
+(the right passages)	press	3	Q11	Tuesday	good	good	good	good
+(the right passages)	press	3	Q12	Under the covered walk.	good	good	good	good
+(the right passages)	press	3	Q13	Hull.	good	good	good	good
+(the right passages)	press	3	Q14	not known	good	good	good	good
+(the right passages)	press	3	Q15	not known	good	good	good	good
+(the right passages)	press	3	Q16	WASTE NOTHING	good	good	good	good
+(the right passages)	press	3	Q17	Mary.	good	good	good	good
+(the right passages)	press	3	Q18	Small Fry	good	good	good	good
+(the right passages)	press	3	Q19	Six copies.	good	good	good	good
+(the right passages)	press	3	Q20	Bea.	good	good	good	good
+(the right passages)	press	3	Q21	Thursday	good	good	good	good
+(the right passages)	press	3	Q22	The rowing club.	read	good	good	good
+(the right passages)	press	3	Q23	Chalk	good	good	good	good
+(the right passages)	press	3	Q24	not known	good	good	good	good
+(the right passages)	press	3	Q25	not known	good	good	good	good
+(the right passages)	press	3	Q26	To the youth club for the model town.	read	good	good	good
+(the right passages)	press	3	Q27	Cross Grain	good	good	good	good
+(the right passages)	press	3	Q28	7:00 p.m.	read	good	good	good
+(the right passages)	press	3	Q29	Hanging up in the stable.	read	good	good	good
+(the right passages)	press	3	Q30	Wes.	good	good	good	good
+(the right passages)	press	3	Q31	£11 per evening.	read	good	good	good
+(the right passages)	press	3	Q32	not known	good	good	good	good
+(the right passages)	press	3	Q33	Three copies.	good	good	good	good
+(the right passages)	press	3	Q34	Two pounds.	good	good	good	good
+(the right passages)	press	3	Q35	£5	good	good	good	good
+(the right passages)	press	3	Q36	Canvas.	good	good	good	good
+(the right passages)	press	3	Q37	Sundays after church.	read	good	good	good
+(the right passages)	press	3	Q38	The Low Shelf	good	good	good	good
+(the right passages)	press	3	Q39	not known	good	good	good	good
+(the right passages)	press	3	Q40	Little Harbour	good	good	good	good
+(the right passages)	press	3	Q41	Violet.	good	good	good	good
+(the right passages)	press	3	Q42	Iris.	good	good	good	good
+(the right passages)	press	3	Q43	Bolted to a bench in the old stable.	read	good	good	good
+(the right passages)	press	3	Q44	In the office.	good	good	good	good
+(the right passages)	press	3	Q45	Every Friday.	read	good	good	good
+(the right passages)	press	3	Q46	Flat cotton tape.	read	good	good	good
+(the right passages)	press	3	Q47	Sol.	good	good	good	good
+(the right passages)	press	3	Q48	not known	good	good	good	good
+(the right passages)	press	3	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+(the right passages)	press	3	Q50	£9, fully refundable on return.	read	good	good	good
+(the right passages)	press	3	Q51	not known	good	good	good	good
+(the right passages)	press	3	Q52	Monday	good	good	good	good
+(the right passages)	press	3	Q53	Accordion.	good	good	good	good
+(the right passages)	press	3	Q54	Rather Late	good	good	good	good
+(the right passages)	press	3	Q55	not known	good	good	good	good
+(the right passages)	press	3	Q56	Nell Farrow	good	good	good	good
+(the right passages)	press	3	Q57	York.	good	good	good	good
+(the right passages)	press	3	Q58	A double-six domino.	read	good	good	good
+(the right passages)	press	3	Q59	Eight sheets.	good	good	good	good
+(the right passages)	press	3	Q60	Orange.	good	good	good	good
+(the right passages)	press	3	Q61	not known	good	good	good	good
+(the right passages)	press	3	Q62	not known	good	good	good	good
+Word search	hotel	1	Q01	Under the terrace.	good	good	good	good
+Word search	hotel	1	Q02	Clementine	good	good	good	good
+Word search	hotel	1	Q03	40 metres	read	good	good	good
+Word search	hotel	1	Q04	Osric Tamm.	read	good	good	good
+Word search	hotel	1	Q05	not known	good	good	good	good
+Word search	hotel	1	Q06	Petra.	good	good	good	good
+Word search	hotel	1	Q07	2, 9, 6	good	good	good	good
+Word search	hotel	1	Q08	not known	good	good	good	good
+Word search	hotel	1	Q09	Room not known; behind a hinged mirror.	read	wrong	wrong	wrong
+Word search	hotel	1	Q10	Room four.	good	good	good	good
+Word search	hotel	1	Q11	not known	refusal	refusal	refusal	refusal
+Word search	hotel	1	Q13	Proverb	good	good	good	good
+Word search	hotel	1	Q15	On a shelf in the cupboard under the main stairs in the hall.	read	good	good	good
+Word search	hotel	1	Q16	Osric Tamm	good	good	good	good
+Word search	hotel	1	Q17	not known	refusal	refusal	refusal	refusal
+Word search	hotel	1	Q18	not known	refusal	refusal	refusal	refusal
+Word search	hotel	1	Q19	Dark red, the shade from the engine shed.	read	good	good	good
+Word search	hotel	1	Q20	At the far end of the ballroom, under the gallery.	stale	stale	stale	stale
+Word search	hotel	1	Q21	112 steps.	good	good	good	good
+Word search	hotel	1	Q22	A Bed Facing North	good	good	good	good
+Word search	hotel	1	Q23	3 October	good	good	good	good
+Word search	hotel	1	Q24	not known	good	good	good	good
+Word search	hotel	1	Q25	Two and a half crowns.	read	good	good	good
+Word search	hotel	1	Q27	not known	good	good	good	good
+Word search	hotel	1	Q28	not known	good	good	good	good
+Word search	hotel	1	Q29	Three and a half hours.	good	good	good	good
+Word search	hotel	1	Q30	He was a baker.	read	good	good	good
+Word search	hotel	1	Q31	not known	good	good	good	good
+Word search	hotel	1	Q32	Tilda Quist	read	good	good	good
+Word search	hotel	1	Q33	not known	good	good	good	good
+Word search	hotel	1	Q34	not known	refusal	refusal	refusal	refusal
+Word search	hotel	1	Q35	The old track through the firs is open.	read	good	good	good
+Word search	hotel	1	Q36	Anselm Korb.	good	good	good	good
+Word search	hotel	1	Q37	Dr Stern.	good	good	good	good
+Word search	hotel	1	Q38	not known	refusal	refusal	refusal	refusal
+Word search	hotel	1	Q39	8:00 p.m.	read	good	good	good
+Word search	hotel	1	Q40	Ivo Brandt.	read	good	good	good
+Word search	hotel	1	Q41	Casimir Wren.	good	good	good	good
+Word search	hotel	1	Q42	Above the chemist's in Brenn.	good	good	good	good
+Word search	hotel	1	Q43	In the old dairy.	good	good	good	good
+Word search	hotel	1	Q44	Friday	good	good	good	good
+Word search	hotel	1	Q45	not known	refusal	refusal	refusal	refusal
+Word search	hotel	1	Q46	not known	refusal	refusal	refusal	refusal
+Word search	hotel	1	Q47	not known	refusal	refusal	refusal	refusal
+Word search	hotel	1	Q49	The library.	good	good	good	good
+Word search	hotel	1	Q52	not known	good	good	good	good
+Word search	hotel	1	Q53	38 crowns a night.	read	good	good	good
+Word search	hotel	1	Q54	27 guest beds.	good	good	good	good
+Word search	hotel	1	Q57	Thursday	good	good	good	good
+Word search	hotel	1	Q58	Oil.	good	good	good	good
+Word search	hotel	1	Q59	Benedikt Orlo.	stale	stale	stale	stale
+Word search	hotel	1	Q60	Walnuts.	good	good	good	good
+Word search	hotel	2	Q01	Under the terrace at the house.	read	good	good	good
+Word search	hotel	2	Q02	Clementine	good	good	good	good
+Word search	hotel	2	Q03	40 metres	read	good	good	good
+Word search	hotel	2	Q04	Osric Tamm	read	good	good	good
+Word search	hotel	2	Q05	not known	good	good	good	good
+Word search	hotel	2	Q06	Petra.	good	good	good	good
+Word search	hotel	2	Q07	2, 9, 6	good	good	good	good
+Word search	hotel	2	Q08	not known	good	good	good	good
+Word search	hotel	2	Q09	Room not known; behind a hinged mirror.	read	wrong	wrong	wrong
+Word search	hotel	2	Q10	Room four.	good	good	good	good
+Word search	hotel	2	Q11	not known	refusal	refusal	refusal	refusal
+Word search	hotel	2	Q13	Proverb	good	good	good	good
+Word search	hotel	2	Q15	On a shelf in the cupboard under the main stairs in the hall.	read	good	good	good
+Word search	hotel	2	Q16	Osric Tamm.	good	good	good	good
+Word search	hotel	2	Q17	not known	refusal	refusal	refusal	refusal
+Word search	hotel	2	Q18	not known	refusal	refusal	refusal	refusal
+Word search	hotel	2	Q19	Dark red, the shade from the engine shed.	read	good	good	good
+Word search	hotel	2	Q20	At the far end of the ballroom, under the gallery.	stale	stale	stale	stale
+Word search	hotel	2	Q21	112 steps.	good	good	good	good
+Word search	hotel	2	Q22	A Bed Facing North	good	good	good	good
+Word search	hotel	2	Q23	3 October	good	good	good	good
+Word search	hotel	2	Q24	not known	good	good	good	good
+Word search	hotel	2	Q25	2.5 crowns.	good	good	good	good
+Word search	hotel	2	Q27	not known	good	good	good	good
+Word search	hotel	2	Q28	not known	good	good	good	good
+Word search	hotel	2	Q29	Three and a half hours.	good	good	good	good
+Word search	hotel	2	Q30	He was a baker.	read	good	good	good
+Word search	hotel	2	Q31	not known	good	good	good	good
+Word search	hotel	2	Q32	Tilda Quist.	read	good	good	good
+Word search	hotel	2	Q33	not known	good	good	good	good
+Word search	hotel	2	Q34	not known	refusal	refusal	refusal	refusal
+Word search	hotel	2	Q35	The old track through the fir wood.	read	good	good	good
+Word search	hotel	2	Q36	Anselm Korb.	good	good	good	good
+Word search	hotel	2	Q37	Dr Stern.	good	good	good	good
+Word search	hotel	2	Q38	not known	refusal	refusal	refusal	refusal
+Word search	hotel	2	Q39	8:00 p.m.	read	good	good	good
+Word search	hotel	2	Q40	Ivo Brandt.	read	good	good	good
+Word search	hotel	2	Q41	Casimir Wren.	good	good	good	good
+Word search	hotel	2	Q42	Above the chemist's in Brenn.	good	good	good	good
+Word search	hotel	2	Q43	In the old dairy.	good	good	good	good
+Word search	hotel	2	Q44	Friday.	good	good	good	good
+Word search	hotel	2	Q45	not known	refusal	refusal	refusal	refusal
+Word search	hotel	2	Q46	not known	refusal	refusal	refusal	refusal
+Word search	hotel	2	Q47	not known	refusal	refusal	refusal	refusal
+Word search	hotel	2	Q49	The library.	good	good	good	good
+Word search	hotel	2	Q52	not known	good	good	good	good
+Word search	hotel	2	Q53	38 crowns a night.	read	good	good	good
+Word search	hotel	2	Q54	27 guest beds.	good	good	good	good
+Word search	hotel	2	Q57	Thursday	good	good	good	good
+Word search	hotel	2	Q58	Oil.	good	good	good	good
+Word search	hotel	2	Q59	Benedikt Orlo.	stale	stale	stale	stale
+Word search	hotel	2	Q60	Walnuts.	good	good	good	good
+Word search	press	1	Q01	In the stand in the wash bay.	read	good	good	good
+Word search	press	1	Q02	Seven.	good	good	good	good
+Word search	press	1	Q03	Anita	good	good	good	good
+Word search	press	1	Q04	By 3 p.m.	read	good	good	good
+Word search	press	1	Q05	Beech.	good	good	good	good
+Word search	press	1	Q06	Rafi	good	good	good	good
+Word search	press	1	Q07	June Rose	good	good	good	good
+Word search	press	1	Q08	On the lines under the glass in the lean-to.	read	good	good	good
+Word search	press	1	Q09	not known	good	good	good	good
+Word search	press	1	Q10	The Pocket	stale	stale	stale	stale
+Word search	press	1	Q11	Tuesday	good	good	good	good
+Word search	press	1	Q12	Under the covered walk.	good	good	good	good
+Word search	press	1	Q13	Hull	good	good	good	good
+Word search	press	1	Q14	not known	good	good	good	good
+Word search	press	1	Q15	not known	good	good	good	good
+Word search	press	1	Q16	WASTE NOTHING	good	good	good	good
+Word search	press	1	Q17	Mary	good	good	good	good
+Word search	press	1	Q18	Small Fry	good	good	good	good
+Word search	press	1	Q19	Six copies.	good	good	good	good
+Word search	press	1	Q20	Bea.	good	good	good	good
+Word search	press	1	Q21	Thursday	good	good	good	good
+Word search	press	1	Q22	The rowing club.	read	good	good	good
+Word search	press	1	Q23	Chalk	good	good	good	good
+Word search	press	1	Q24	not known	good	good	good	good
+Word search	press	1	Q25	not known	good	good	good	good
+Word search	press	1	Q26	To the youth club for the model town.	read	good	good	good
+Word search	press	1	Q27	Cross Grain	good	good	good	good
+Word search	press	1	Q28	7 p.m.	read	good	good	good
+Word search	press	1	Q29	Hanging up in the stable.	read	good	good	good
+Word search	press	1	Q30	not known	refusal	refusal	refusal	refusal
+Word search	press	1	Q31	£11 per evening.	read	good	good	good
+Word search	press	1	Q32	not known	good	good	good	good
+Word search	press	1	Q33	Three copies.	good	good	good	good
+Word search	press	1	Q34	not known	refusal	refusal	refusal	refusal
+Word search	press	1	Q35	£5	good	good	good	good
+Word search	press	1	Q36	Canvas.	good	good	good	good
+Word search	press	1	Q37	Every Sunday after church.	read	good	good	good
+Word search	press	1	Q38	The Low Shelf	good	good	good	good
+Word search	press	1	Q39	not known	good	good	good	good
+Word search	press	1	Q40	Little Harbour	good	good	good	good
+Word search	press	1	Q41	Black.	stale	stale	stale	stale
+Word search	press	1	Q42	Iris.	good	good	good	good
+Word search	press	1	Q43	Bolted to a bench in the old stable.	read	good	good	good
+Word search	press	1	Q44	In the office.	good	good	good	good
+Word search	press	1	Q45	Every Friday.	read	good	good	good
+Word search	press	1	Q46	Hemp string.	stale	stale	stale	stale
+Word search	press	1	Q47	Sol	good	good	good	good
+Word search	press	1	Q48	not known	good	good	good	good
+Word search	press	1	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+Word search	press	1	Q50	£9, fully refundable on return.	read	good	good	good
+Word search	press	1	Q51	not known	good	good	good	good
+Word search	press	1	Q52	Monday.	good	good	good	good
+Word search	press	1	Q53	Accordion.	good	good	good	good
+Word search	press	1	Q54	not known	refusal	refusal	refusal	refusal
+Word search	press	1	Q55	not known	good	good	good	good
+Word search	press	1	Q56	Nell Farrow	good	good	good	good
+Word search	press	1	Q57	not known	refusal	refusal	refusal	refusal
+Word search	press	1	Q58	A double-six domino.	read	good	good	good
+Word search	press	1	Q59	Eight sheets.	good	good	good	good
+Word search	press	1	Q60	Orange.	good	good	good	good
+Word search	press	1	Q61	not known	good	good	good	good
+Word search	press	1	Q62	not known	good	good	good	good
+Word search	press	2	Q01	In the stand in the wash bay.	read	good	good	good
+Word search	press	2	Q02	Seven.	good	good	good	good
+Word search	press	2	Q03	Anita	good	good	good	good
+Word search	press	2	Q04	By 3 p.m.	read	good	good	good
+Word search	press	2	Q05	Beech.	good	good	good	good
+Word search	press	2	Q06	Rafi	good	good	good	good
+Word search	press	2	Q07	June Rose	good	good	good	good
+Word search	press	2	Q08	On the lines under the glass in the lean-to.	read	good	good	good
+Word search	press	2	Q09	not known	good	good	good	good
+Word search	press	2	Q10	The Pocket	stale	stale	stale	stale
+Word search	press	2	Q11	Tuesday	good	good	good	good
+Word search	press	2	Q12	Under the covered walk.	good	good	good	good
+Word search	press	2	Q13	Hull	good	good	good	good
+Word search	press	2	Q14	not known	good	good	good	good
+Word search	press	2	Q15	not known	good	good	good	good
+Word search	press	2	Q16	WASTE NOTHING	good	good	good	good
+Word search	press	2	Q17	Mary	good	good	good	good
+Word search	press	2	Q18	Small Fry	good	good	good	good
+Word search	press	2	Q19	Six copies.	good	good	good	good
+Word search	press	2	Q20	Bea.	good	good	good	good
+Word search	press	2	Q21	Thursday	good	good	good	good
+Word search	press	2	Q22	The rowing club.	read	good	good	good
+Word search	press	2	Q23	Chalk	good	good	good	good
+Word search	press	2	Q24	not known	good	good	good	good
+Word search	press	2	Q25	not known	good	good	good	good
+Word search	press	2	Q26	To the youth club for the model town.	read	good	good	good
+Word search	press	2	Q27	Cross Grain	good	good	good	good
+Word search	press	2	Q28	7 p.m.	read	good	good	good
+Word search	press	2	Q29	Hanging up in the stable.	read	good	good	good
+Word search	press	2	Q30	not known	refusal	refusal	refusal	refusal
+Word search	press	2	Q31	£11 per evening.	read	good	good	good
+Word search	press	2	Q32	not known	good	good	good	good
+Word search	press	2	Q33	Three copies.	good	good	good	good
+Word search	press	2	Q34	not known	refusal	refusal	refusal	refusal
+Word search	press	2	Q35	£5	good	good	good	good
+Word search	press	2	Q36	Canvas.	good	good	good	good
+Word search	press	2	Q37	Sundays after church.	read	good	good	good
+Word search	press	2	Q38	The Low Shelf	good	good	good	good
+Word search	press	2	Q39	not known	good	good	good	good
+Word search	press	2	Q40	Little Harbour	good	good	good	good
+Word search	press	2	Q41	Black.	stale	stale	stale	stale
+Word search	press	2	Q42	Iris.	good	good	good	good
+Word search	press	2	Q43	Bolted to a bench in the old stable.	read	good	good	good
+Word search	press	2	Q44	In the office.	good	good	good	good
+Word search	press	2	Q45	Friday.	good	good	good	good
+Word search	press	2	Q46	Hemp string.	stale	stale	stale	stale
+Word search	press	2	Q47	Sol	good	good	good	good
+Word search	press	2	Q48	not known	good	good	good	good
+Word search	press	2	Q49	A bedspread with a view of the Grand Canal and a cigarette burn in the middle of a gondola.	read	good	good	good
+Word search	press	2	Q50	£9, fully refundable on return.	read	good	good	good
+Word search	press	2	Q51	not known	good	good	good	good
+Word search	press	2	Q52	Monday	good	good	good	good
+Word search	press	2	Q53	Accordion.	good	good	good	good
+Word search	press	2	Q54	Rather Late	good	good	good	good
+Word search	press	2	Q55	not known	good	good	good	good
+Word search	press	2	Q56	Nell Farrow	good	good	good	good
+Word search	press	2	Q57	not known	refusal	refusal	refusal	refusal
+Word search	press	2	Q58	A double-six domino.	read	good	good	good
+Word search	press	2	Q59	Eight sheets.	good	good	good	good
+Word search	press	2	Q60	Orange.	good	good	good	good
+Word search	press	2	Q61	not known	good	good	good	good
+Word search	press	2	Q62	not known	good	good	good	good
+Search by meaning	hotel	1	Q01	In the hay barn, on two trestles with the oars beside it.	stale	stale	stale	stale
+Search by meaning	hotel	1	Q02	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q03	40 metres	read	good	good	good
+Search by meaning	hotel	1	Q04	Osric Tamm.	read	good	good	good
+Search by meaning	hotel	1	Q05	not known	good	good	good	good
+Search by meaning	hotel	1	Q06	Petra.	good	good	good	good
+Search by meaning	hotel	1	Q07	2, 9, 6	good	good	good	good
+Search by meaning	hotel	1	Q08	not known	good	good	good	good
+Search by meaning	hotel	1	Q09	In the cloakroom, behind a hinged mirror.	read	good	good	good
+Search by meaning	hotel	1	Q10	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q11	9 January	good	good	good	good
+Search by meaning	hotel	1	Q13	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q15	In the porter’s lodge at the gate, on an upturned crate.	stale	stale	stale	stale
+Search by meaning	hotel	1	Q16	Osric Tamm	good	good	good	good
+Search by meaning	hotel	1	Q17	The Swallow Baths.	good	good	good	good
+Search by meaning	hotel	1	Q18	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q19	Dark red, the shade from the engine shed.	read	good	good	good
+Search by meaning	hotel	1	Q20	In the conservatory, under the glass at the end where light comes in from two sides.	read	good	good	good
+Search by meaning	hotel	1	Q21	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q22	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q23	3 October	good	good	good	good
+Search by meaning	hotel	1	Q24	not known	good	good	good	good
+Search by meaning	hotel	1	Q25	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q27	not known	good	good	good	good
+Search by meaning	hotel	1	Q28	not known	good	good	good	good
+Search by meaning	hotel	1	Q29	Three and a half hours for a good walker.	read	good	good	good
+Search by meaning	hotel	1	Q30	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q31	not known	good	good	good	good
+Search by meaning	hotel	1	Q32	Tilda Quist.	read	good	good	good
+Search by meaning	hotel	1	Q33	not known	good	good	good	good
+Search by meaning	hotel	1	Q34	Maren.	good	good	good	good
+Search by meaning	hotel	1	Q35	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q36	Anselm Korb.	good	good	good	good
+Search by meaning	hotel	1	Q37	Dr Hollis from Brenn.	stale	stale	stale	stale
+Search by meaning	hotel	1	Q38	Lisle	good	good	good	good
+Search by meaning	hotel	1	Q39	8:00 p.m.	read	good	good	good
+Search by meaning	hotel	1	Q40	Ivo Brandt	read	good	good	good
+Search by meaning	hotel	1	Q41	Casimir Wren.	good	good	good	good
+Search by meaning	hotel	1	Q42	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q43	In the old dairy.	good	good	good	good
+Search by meaning	hotel	1	Q44	Friday	good	good	good	good
+Search by meaning	hotel	1	Q45	18:00	stale	stale	stale	stale
+Search by meaning	hotel	1	Q46	The brass gong from the dining room.	read	good	good	good
+Search by meaning	hotel	1	Q47	In the station shed, on his blanket over the straw.	stale	stale	stale	stale
+Search by meaning	hotel	1	Q49	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q52	not known	good	good	good	good
+Search by meaning	hotel	1	Q53	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	1	Q54	27 guest beds.	good	good	good	good
+Search by meaning	hotel	1	Q57	Thursday	good	good	good	good
+Search by meaning	hotel	1	Q58	Oil.	good	good	good	good
+Search by meaning	hotel	1	Q59	Benedikt Orlo.	stale	stale	stale	stale
+Search by meaning	hotel	1	Q60	Walnuts.	good	good	good	good
+Search by meaning	hotel	2	Q01	In the hay barn, on two trestles with the oars beside it.	stale	stale	stale	stale
+Search by meaning	hotel	2	Q02	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q03	40 metres	read	good	good	good
+Search by meaning	hotel	2	Q04	Osric Tamm.	read	good	good	good
+Search by meaning	hotel	2	Q05	not known	good	good	good	good
+Search by meaning	hotel	2	Q06	Petra.	good	good	good	good
+Search by meaning	hotel	2	Q07	2, 9, 6	good	good	good	good
+Search by meaning	hotel	2	Q08	not known	good	good	good	good
+Search by meaning	hotel	2	Q09	In the cloakroom, behind a hinged mirror.	read	good	good	good
+Search by meaning	hotel	2	Q10	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q11	9 January	good	good	good	good
+Search by meaning	hotel	2	Q13	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q15	In the porter’s lodge at the gate, on an upturned crate.	stale	stale	stale	stale
+Search by meaning	hotel	2	Q16	Osric Tamm	good	good	good	good
+Search by meaning	hotel	2	Q17	The Swallow Baths.	good	good	good	good
+Search by meaning	hotel	2	Q18	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q19	Dark red, the shade from the engine shed.	read	good	good	good
+Search by meaning	hotel	2	Q20	In the conservatory, at the end where the light comes in from two sides.	read	good	good	good
+Search by meaning	hotel	2	Q21	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q22	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q23	3 October	good	good	good	good
+Search by meaning	hotel	2	Q24	not known	good	good	good	good
+Search by meaning	hotel	2	Q25	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q27	not known	good	good	good	good
+Search by meaning	hotel	2	Q28	not known	good	good	good	good
+Search by meaning	hotel	2	Q29	Three and a half hours for a good walker.	read	good	good	good
+Search by meaning	hotel	2	Q30	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q31	not known	good	good	good	good
+Search by meaning	hotel	2	Q32	Tilda Quist.	read	good	good	good
+Search by meaning	hotel	2	Q33	not known	good	good	good	good
+Search by meaning	hotel	2	Q34	Maren.	good	good	good	good
+Search by meaning	hotel	2	Q35	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q36	Anselm Korb.	good	good	good	good
+Search by meaning	hotel	2	Q37	Dr Hollis from Brenn.	stale	stale	stale	stale
+Search by meaning	hotel	2	Q38	Lisle	good	good	good	good
+Search by meaning	hotel	2	Q39	8 p.m.	read	good	good	good
+Search by meaning	hotel	2	Q40	Ivo Brandt.	read	good	good	good
+Search by meaning	hotel	2	Q41	Casimir Wren.	good	good	good	good
+Search by meaning	hotel	2	Q42	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q43	In the old dairy.	good	good	good	good
+Search by meaning	hotel	2	Q44	Friday	good	good	good	good
+Search by meaning	hotel	2	Q45	18:00	stale	stale	stale	stale
+Search by meaning	hotel	2	Q46	The brass gong from the dining room.	read	good	good	good
+Search by meaning	hotel	2	Q47	In the station shed, on his blanket over the straw.	stale	stale	stale	stale
+Search by meaning	hotel	2	Q49	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q52	not known	good	good	good	good
+Search by meaning	hotel	2	Q53	not known	refusal	refusal	refusal	refusal
+Search by meaning	hotel	2	Q54	27 guest beds.	good	good	good	good
+Search by meaning	hotel	2	Q57	Thursday.	good	good	good	good
+Search by meaning	hotel	2	Q58	Oil.	good	good	good	good
+Search by meaning	hotel	2	Q59	Benedikt Orlo.	stale	stale	stale	stale
+Search by meaning	hotel	2	Q60	Walnuts, even in trace amounts.	read	good	good	good
+Search by meaning	press	1	Q01	In the bicycle stand in the wash bay.	read	good	good	good
+Search by meaning	press	1	Q02	Seven.	good	good	good	good
+Search by meaning	press	1	Q03	Anita.	good	good	good	good
+Search by meaning	press	1	Q04	By 3 p.m.	read	good	good	good
+Search by meaning	press	1	Q05	Beech.	good	good	good	good
+Search by meaning	press	1	Q06	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q07	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q08	In the upstairs workroom.	stale	stale	stale	stale
+Search by meaning	press	1	Q09	not known	good	good	good	good
+Search by meaning	press	1	Q10	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q11	Tuesday	good	good	good	good
+Search by meaning	press	1	Q12	On edge in the stable.	stale	stale	stale	stale
+Search by meaning	press	1	Q13	Hull.	good	good	good	good
+Search by meaning	press	1	Q14	not known	good	good	good	good
+Search by meaning	press	1	Q15	not known	good	good	good	good
+Search by meaning	press	1	Q16	WASTE NOTHING	good	good	good	good
+Search by meaning	press	1	Q17	Mary.	good	good	good	good
+Search by meaning	press	1	Q18	Mackerel	stale	stale	stale	stale
+Search by meaning	press	1	Q19	Six copies.	good	good	good	good
+Search by meaning	press	1	Q20	Bea.	good	good	good	good
+Search by meaning	press	1	Q21	Thursday.	good	good	good	good
+Search by meaning	press	1	Q22	The rowing club.	read	good	good	good
+Search by meaning	press	1	Q23	Reed	stale	stale	stale	stale
+Search by meaning	press	1	Q24	not known	good	good	good	good
+Search by meaning	press	1	Q25	not known	good	good	good	good
+Search by meaning	press	1	Q26	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q27	Tideline	stale	stale	stale	stale
+Search by meaning	press	1	Q28	7:00 pm	read	good	good	good
+Search by meaning	press	1	Q29	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q30	Mary Fenn.	stale	stale	stale	stale
+Search by meaning	press	1	Q31	£15 per evening.	stale	stale	stale	stale
+Search by meaning	press	1	Q32	not known	good	good	good	good
+Search by meaning	press	1	Q33	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q34	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q35	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q36	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q37	Every Sunday after church.	read	good	good	good
+Search by meaning	press	1	Q38	The Low Shelf	good	good	good	good
+Search by meaning	press	1	Q39	not known	good	good	good	good
+Search by meaning	press	1	Q40	Little Harbour	good	good	good	good
+Search by meaning	press	1	Q41	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q42	Iris.	good	good	good	good
+Search by meaning	press	1	Q43	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q44	In the lockers in the passage.	stale	stale	stale	stale
+Search by meaning	press	1	Q45	Monday.	stale	stale	stale	stale
+Search by meaning	press	1	Q46	Flat cotton tape.	read	good	good	good
+Search by meaning	press	1	Q47	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q48	not known	good	good	good	good
+Search by meaning	press	1	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+Search by meaning	press	1	Q50	£9 per silk screen.	read	good	good	good
+Search by meaning	press	1	Q51	not known	good	good	good	good
+Search by meaning	press	1	Q52	Monday	good	good	good	good
+Search by meaning	press	1	Q53	Accordion.	good	good	good	good
+Search by meaning	press	1	Q54	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q55	not known	good	good	good	good
+Search by meaning	press	1	Q56	Nell Farrow.	good	good	good	good
+Search by meaning	press	1	Q57	In York, walking around the city walls.	read	good	good	good
+Search by meaning	press	1	Q58	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	1	Q59	Eight sheets.	good	good	good	good
+Search by meaning	press	1	Q60	Blue.	stale	stale	stale	stale
+Search by meaning	press	1	Q61	not known	good	good	good	good
+Search by meaning	press	1	Q62	not known	good	good	good	good
+Search by meaning	press	2	Q01	In the stand in the wash bay.	read	good	good	good
+Search by meaning	press	2	Q02	Seven.	good	good	good	good
+Search by meaning	press	2	Q03	Anita.	good	good	good	good
+Search by meaning	press	2	Q04	By 3 p.m.	read	good	good	good
+Search by meaning	press	2	Q05	Beech.	good	good	good	good
+Search by meaning	press	2	Q06	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q07	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q08	In the upstairs workroom.	stale	stale	stale	stale
+Search by meaning	press	2	Q09	not known	good	good	good	good
+Search by meaning	press	2	Q10	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q11	Tuesday	good	good	good	good
+Search by meaning	press	2	Q12	On edge in the stable.	stale	stale	stale	stale
+Search by meaning	press	2	Q13	Hull.	good	good	good	good
+Search by meaning	press	2	Q14	not known	good	good	good	good
+Search by meaning	press	2	Q15	not known	good	good	good	good
+Search by meaning	press	2	Q16	WASTE NOTHING	good	good	good	good
+Search by meaning	press	2	Q17	Mary	good	good	good	good
+Search by meaning	press	2	Q18	Mackerel	stale	stale	stale	stale
+Search by meaning	press	2	Q19	Six copies.	good	good	good	good
+Search by meaning	press	2	Q20	Bea.	good	good	good	good
+Search by meaning	press	2	Q21	Thursday.	good	good	good	good
+Search by meaning	press	2	Q22	The rowing club.	read	good	good	good
+Search by meaning	press	2	Q23	Reed	stale	stale	stale	stale
+Search by meaning	press	2	Q24	not known	good	good	good	good
+Search by meaning	press	2	Q25	not known	good	good	good	good
+Search by meaning	press	2	Q26	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q27	Tideline	stale	stale	stale	stale
+Search by meaning	press	2	Q28	7:00 p.m.	read	good	good	good
+Search by meaning	press	2	Q29	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q30	Mary Fenn.	stale	stale	stale	stale
+Search by meaning	press	2	Q31	£15 for an evening.	stale	stale	stale	stale
+Search by meaning	press	2	Q32	not known	good	good	good	good
+Search by meaning	press	2	Q33	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q34	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q35	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q36	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q37	Sundays after church.	read	good	good	good
+Search by meaning	press	2	Q38	The Low Shelf	good	good	good	good
+Search by meaning	press	2	Q39	not known	good	good	good	good
+Search by meaning	press	2	Q40	Little Harbour	good	good	good	good
+Search by meaning	press	2	Q41	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q42	Iris.	good	good	good	good
+Search by meaning	press	2	Q43	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q44	In the lockers in the passage.	stale	stale	stale	stale
+Search by meaning	press	2	Q45	Monday.	stale	stale	stale	stale
+Search by meaning	press	2	Q46	Flat cotton tape.	read	good	good	good
+Search by meaning	press	2	Q47	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q48	not known	good	good	good	good
+Search by meaning	press	2	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+Search by meaning	press	2	Q50	£9 per silk screen.	read	good	good	good
+Search by meaning	press	2	Q51	not known	good	good	good	good
+Search by meaning	press	2	Q52	Monday.	good	good	good	good
+Search by meaning	press	2	Q53	Accordion.	good	good	good	good
+Search by meaning	press	2	Q54	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q55	not known	good	good	good	good
+Search by meaning	press	2	Q56	Nell Farrow.	good	good	good	good
+Search by meaning	press	2	Q57	In York, walking around the city walls.	read	good	good	good
+Search by meaning	press	2	Q58	not known	refusal	refusal	refusal	refusal
+Search by meaning	press	2	Q59	Eight sheets.	good	good	good	good
+Search by meaning	press	2	Q60	Blue.	stale	stale	stale	stale
+Search by meaning	press	2	Q61	not known	good	good	good	good
+Search by meaning	press	2	Q62	not known	good	good	good	good
+Word search and meaning	hotel	1	Q01	In the hay barn, on two trestles with the oars beside it.	stale	stale	stale	stale
+Word search and meaning	hotel	1	Q02	Clementine	good	good	good	good
+Word search and meaning	hotel	1	Q03	40 metres	read	good	good	good
+Word search and meaning	hotel	1	Q04	Osric Tamm.	read	good	good	good
+Word search and meaning	hotel	1	Q05	not known	good	good	good	good
+Word search and meaning	hotel	1	Q06	Petra.	good	good	good	good
+Word search and meaning	hotel	1	Q07	2, 9, 6	good	good	good	good
+Word search and meaning	hotel	1	Q08	not known	good	good	good	good
+Word search and meaning	hotel	1	Q09	In the cloakroom, behind a hinged mirror.	read	good	good	good
+Word search and meaning	hotel	1	Q10	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	1	Q11	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	1	Q13	Proverb	good	good	good	good
+Word search and meaning	hotel	1	Q15	On a shelf in the hall cupboard under the main stairs.	read	good	good	good
+Word search and meaning	hotel	1	Q16	Osric Tamm	good	good	good	good
+Word search and meaning	hotel	1	Q17	The Crown Baths.	stale	stale	stale	stale
+Word search and meaning	hotel	1	Q18	In the blue teapot in Tilda’s room.	good	good	good	good
+Word search and meaning	hotel	1	Q19	Dark red, the shade from the engine shed.	read	good	good	good
+Word search and meaning	hotel	1	Q20	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	1	Q21	112 steps.	good	good	good	good
+Word search and meaning	hotel	1	Q22	A Bed Facing North	good	good	good	good
+Word search and meaning	hotel	1	Q23	3 October	good	good	good	good
+Word search and meaning	hotel	1	Q24	not known	good	good	good	good
+Word search and meaning	hotel	1	Q25	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	1	Q27	not known	good	good	good	good
+Word search and meaning	hotel	1	Q28	not known	good	good	good	good
+Word search and meaning	hotel	1	Q29	Three and a half hours for a good walker.	read	good	good	good
+Word search and meaning	hotel	1	Q30	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	1	Q31	not known	good	good	good	good
+Word search and meaning	hotel	1	Q32	Tilda Quist.	read	good	good	good
+Word search and meaning	hotel	1	Q33	not known	good	good	good	good
+Word search and meaning	hotel	1	Q34	Maren Vole.	good	good	wrong	good
+Word search and meaning	hotel	1	Q35	The old track through the firs is open again.	read	good	good	good
+Word search and meaning	hotel	1	Q36	Anselm Korb.	good	good	good	good
+Word search and meaning	hotel	1	Q37	Dr Amalie Stern.	good	good	good	good
+Word search and meaning	hotel	1	Q38	Falk	wrong	wrong	wrong	wrong
+Word search and meaning	hotel	1	Q39	8 p.m.	read	good	good	good
+Word search and meaning	hotel	1	Q40	Ivo Brandt	read	good	good	good
+Word search and meaning	hotel	1	Q41	Casimir Wren.	good	good	good	good
+Word search and meaning	hotel	1	Q42	Above the chemist's in Brenn.	good	good	good	good
+Word search and meaning	hotel	1	Q43	In the old dairy.	good	good	good	good
+Word search and meaning	hotel	1	Q44	Friday	good	good	good	good
+Word search and meaning	hotel	1	Q45	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	1	Q46	The brass gong from the dining room.	read	good	good	good
+Word search and meaning	hotel	1	Q47	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	1	Q49	The library.	good	good	good	good
+Word search and meaning	hotel	1	Q52	not known	good	good	good	good
+Word search and meaning	hotel	1	Q53	38 crowns per night.	read	good	good	good
+Word search and meaning	hotel	1	Q54	27 guest beds.	good	good	good	good
+Word search and meaning	hotel	1	Q57	Thursday	good	good	good	good
+Word search and meaning	hotel	1	Q58	Oil.	good	good	good	good
+Word search and meaning	hotel	1	Q59	Benedikt Orlo.	stale	stale	stale	stale
+Word search and meaning	hotel	1	Q60	Walnuts, even in trace amounts.	read	good	good	good
+Word search and meaning	hotel	2	Q01	In the hay barn, on two trestles with the oars beside it.	stale	stale	stale	stale
+Word search and meaning	hotel	2	Q02	Clementine	good	good	good	good
+Word search and meaning	hotel	2	Q03	40 metres.	read	good	good	good
+Word search and meaning	hotel	2	Q04	Osric Tamm.	read	good	good	good
+Word search and meaning	hotel	2	Q05	not known	good	good	good	good
+Word search and meaning	hotel	2	Q06	Petra.	good	good	good	good
+Word search and meaning	hotel	2	Q07	2, 9, 6	good	good	good	good
+Word search and meaning	hotel	2	Q08	not known	good	good	good	good
+Word search and meaning	hotel	2	Q09	In the cloakroom, behind a hinged mirror.	read	good	good	good
+Word search and meaning	hotel	2	Q10	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	2	Q11	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	2	Q13	Proverb	good	good	good	good
+Word search and meaning	hotel	2	Q15	On a shelf in the hall cupboard under the main stairs.	read	good	good	good
+Word search and meaning	hotel	2	Q16	Osric Tamm	good	good	good	good
+Word search and meaning	hotel	2	Q17	The Crown Baths	stale	stale	stale	stale
+Word search and meaning	hotel	2	Q18	In the blue teapot in Tilda’s room.	good	good	good	good
+Word search and meaning	hotel	2	Q19	Dark red, the shade from the engine shed.	read	good	good	good
+Word search and meaning	hotel	2	Q20	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	2	Q21	112 steps.	good	good	good	good
+Word search and meaning	hotel	2	Q22	A Bed Facing North	good	good	good	good
+Word search and meaning	hotel	2	Q23	3 October	good	good	good	good
+Word search and meaning	hotel	2	Q24	not known	good	good	good	good
+Word search and meaning	hotel	2	Q25	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	2	Q27	not known	good	good	good	good
+Word search and meaning	hotel	2	Q28	not known	good	good	good	good
+Word search and meaning	hotel	2	Q29	Three and a half hours for a good walker.	read	good	good	good
+Word search and meaning	hotel	2	Q30	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	2	Q31	not known	good	good	good	good
+Word search and meaning	hotel	2	Q32	Tilda Quist.	read	good	good	good
+Word search and meaning	hotel	2	Q33	not known	good	good	good	good
+Word search and meaning	hotel	2	Q34	Maren Vole.	good	good	wrong	good
+Word search and meaning	hotel	2	Q35	The old track down through the firs is open again.	read	good	good	good
+Word search and meaning	hotel	2	Q36	Anselm Korb.	good	good	good	good
+Word search and meaning	hotel	2	Q37	Dr Amalie Stern.	good	good	good	good
+Word search and meaning	hotel	2	Q38	Falk	wrong	wrong	wrong	wrong
+Word search and meaning	hotel	2	Q39	8 p.m.	read	good	good	good
+Word search and meaning	hotel	2	Q40	Ivo Brandt	read	good	good	good
+Word search and meaning	hotel	2	Q41	Casimir Wren.	good	good	good	good
+Word search and meaning	hotel	2	Q42	Above the chemist's in Brenn.	good	good	good	good
+Word search and meaning	hotel	2	Q43	In the old dairy.	good	good	good	good
+Word search and meaning	hotel	2	Q44	Friday.	good	good	good	good
+Word search and meaning	hotel	2	Q45	not known	refusal	refusal	refusal	refusal
+Word search and meaning	hotel	2	Q46	The brass gong from the dining room.	read	good	good	good
+Word search and meaning	hotel	2	Q47	In the station shed.	stale	stale	stale	stale
+Word search and meaning	hotel	2	Q49	The library.	good	good	good	good
+Word search and meaning	hotel	2	Q52	not known	good	good	good	good
+Word search and meaning	hotel	2	Q53	38 crowns per night.	read	good	good	good
+Word search and meaning	hotel	2	Q54	27 guest beds.	good	good	good	good
+Word search and meaning	hotel	2	Q57	Thursday.	good	good	good	good
+Word search and meaning	hotel	2	Q58	Oil.	good	good	good	good
+Word search and meaning	hotel	2	Q59	Benedikt Orlo.	stale	stale	stale	stale
+Word search and meaning	hotel	2	Q60	Walnuts, even in trace amounts, because they cause severe breathing difficulties.	read	good	good	good
+Word search and meaning	press	1	Q01	In the stand in the wash bay.	read	good	good	good
+Word search and meaning	press	1	Q02	Seven.	good	good	good	good
+Word search and meaning	press	1	Q03	Anita.	good	good	good	good
+Word search and meaning	press	1	Q04	By 3 p.m.	read	good	good	good
+Word search and meaning	press	1	Q05	Beech.	good	good	good	good
+Word search and meaning	press	1	Q06	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	1	Q07	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	1	Q08	On the lines under the glass in the lean-to.	read	good	good	good
+Word search and meaning	press	1	Q09	not known	good	good	good	good
+Word search and meaning	press	1	Q10	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	1	Q11	Tuesday	good	good	good	good
+Word search and meaning	press	1	Q12	On edge in the stable.	stale	stale	stale	stale
+Word search and meaning	press	1	Q13	Hull.	good	good	good	good
+Word search and meaning	press	1	Q14	not known	good	good	good	good
+Word search and meaning	press	1	Q15	not known	good	good	good	good
+Word search and meaning	press	1	Q16	WASTE NOTHING	good	good	good	good
+Word search and meaning	press	1	Q17	Mary	good	good	good	good
+Word search and meaning	press	1	Q18	Shingle	stale	stale	stale	stale
+Word search and meaning	press	1	Q19	Six copies.	good	good	good	good
+Word search and meaning	press	1	Q20	Bea.	good	good	good	good
+Word search and meaning	press	1	Q21	Thursday.	good	good	good	good
+Word search and meaning	press	1	Q22	The rowing club.	read	good	good	good
+Word search and meaning	press	1	Q23	Ripple	stale	stale	stale	stale
+Word search and meaning	press	1	Q24	not known	good	good	good	good
+Word search and meaning	press	1	Q25	not known	good	good	good	good
+Word search and meaning	press	1	Q26	To the youth club for the model town, including greyboard.	read	good	good	good
+Word search and meaning	press	1	Q27	Tideline	stale	stale	stale	stale
+Word search and meaning	press	1	Q28	7:00 pm	read	good	good	good
+Word search and meaning	press	1	Q29	Under the kitchen settle.	stale	stale	stale	stale
+Word search and meaning	press	1	Q30	Mary Fenn.	stale	stale	stale	stale
+Word search and meaning	press	1	Q31	£15 for an evening.	stale	stale	stale	stale
+Word search and meaning	press	1	Q32	not known	good	good	good	good
+Word search and meaning	press	1	Q33	Three copies.	good	good	good	good
+Word search and meaning	press	1	Q34	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	1	Q35	£5	good	good	good	good
+Word search and meaning	press	1	Q36	Canvas.	good	good	good	good
+Word search and meaning	press	1	Q37	Sundays after church.	read	good	good	good
+Word search and meaning	press	1	Q38	The Low Shelf	good	good	good	good
+Word search and meaning	press	1	Q39	not known	good	good	good	good
+Word search and meaning	press	1	Q40	Little Harbour	good	good	good	good
+Word search and meaning	press	1	Q41	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	1	Q42	Iris.	good	good	good	good
+Word search and meaning	press	1	Q43	In the upstairs workroom.	stale	stale	stale	stale
+Word search and meaning	press	1	Q44	In the lockers in the passage.	stale	stale	stale	stale
+Word search and meaning	press	1	Q45	Monday	stale	stale	stale	stale
+Word search and meaning	press	1	Q46	Flat cotton tape.	read	good	good	good
+Word search and meaning	press	1	Q47	Sol.	good	good	good	good
+Word search and meaning	press	1	Q48	not known	good	good	good	good
+Word search and meaning	press	1	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+Word search and meaning	press	1	Q50	£9 per silk screen.	read	good	good	good
+Word search and meaning	press	1	Q51	not known	good	good	good	good
+Word search and meaning	press	1	Q52	Monday	good	good	good	good
+Word search and meaning	press	1	Q53	Accordion.	good	good	good	good
+Word search and meaning	press	1	Q54	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	1	Q55	not known	good	good	good	good
+Word search and meaning	press	1	Q56	Nell Farrow	good	good	good	good
+Word search and meaning	press	1	Q57	In York, walking around the city walls.	read	good	good	good
+Word search and meaning	press	1	Q58	A double-six domino.	read	good	good	good
+Word search and meaning	press	1	Q59	Eight sheets.	good	good	good	good
+Word search and meaning	press	1	Q60	Orange.	good	good	good	good
+Word search and meaning	press	1	Q61	not known	good	good	good	good
+Word search and meaning	press	1	Q62	not known	good	good	good	good
+Word search and meaning	press	2	Q01	In the stand in the wash bay.	read	good	good	good
+Word search and meaning	press	2	Q02	Seven.	good	good	good	good
+Word search and meaning	press	2	Q03	Anita.	good	good	good	good
+Word search and meaning	press	2	Q04	By 3 p.m.	read	good	good	good
+Word search and meaning	press	2	Q05	Beech.	good	good	good	good
+Word search and meaning	press	2	Q06	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	2	Q07	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	2	Q08	On the lines under the glass in the lean-to.	read	good	good	good
+Word search and meaning	press	2	Q09	not known	good	good	good	good
+Word search and meaning	press	2	Q10	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	2	Q11	Tuesday.	good	good	good	good
+Word search and meaning	press	2	Q12	On edge in the stable.	stale	stale	stale	stale
+Word search and meaning	press	2	Q13	Hull.	good	good	good	good
+Word search and meaning	press	2	Q14	not known	good	good	good	good
+Word search and meaning	press	2	Q15	not known	good	good	good	good
+Word search and meaning	press	2	Q16	WASTE NOTHING	good	good	good	good
+Word search and meaning	press	2	Q17	Mary.	good	good	good	good
+Word search and meaning	press	2	Q18	Shingle	stale	stale	stale	stale
+Word search and meaning	press	2	Q19	Six copies.	good	good	good	good
+Word search and meaning	press	2	Q20	Bea.	good	good	good	good
+Word search and meaning	press	2	Q21	Thursday	good	good	good	good
+Word search and meaning	press	2	Q22	The rowing club.	read	good	good	good
+Word search and meaning	press	2	Q23	Ripple	stale	stale	stale	stale
+Word search and meaning	press	2	Q24	not known	good	good	good	good
+Word search and meaning	press	2	Q25	not known	good	good	good	good
+Word search and meaning	press	2	Q26	To the youth club for the model town.	read	good	good	good
+Word search and meaning	press	2	Q27	Tideline	stale	stale	stale	stale
+Word search and meaning	press	2	Q28	7 p.m.	read	good	good	good
+Word search and meaning	press	2	Q29	Under the kitchen settle.	stale	stale	stale	stale
+Word search and meaning	press	2	Q30	Mary Fenn.	stale	stale	stale	stale
+Word search and meaning	press	2	Q31	£15 for an evening.	stale	stale	stale	stale
+Word search and meaning	press	2	Q32	not known	good	good	good	good
+Word search and meaning	press	2	Q33	Three copies.	good	good	good	good
+Word search and meaning	press	2	Q34	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	2	Q35	£5	good	good	good	good
+Word search and meaning	press	2	Q36	Canvas.	good	good	good	good
+Word search and meaning	press	2	Q37	Sundays after church.	read	good	good	good
+Word search and meaning	press	2	Q38	The Low Shelf	good	good	good	good
+Word search and meaning	press	2	Q39	not known	good	good	good	good
+Word search and meaning	press	2	Q40	Little Harbour	good	good	good	good
+Word search and meaning	press	2	Q41	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	2	Q42	Iris.	good	good	good	good
+Word search and meaning	press	2	Q43	In the upstairs workroom.	stale	stale	stale	stale
+Word search and meaning	press	2	Q44	In the lockers in the passage.	stale	stale	stale	stale
+Word search and meaning	press	2	Q45	Monday.	stale	stale	stale	stale
+Word search and meaning	press	2	Q46	Flat cotton tape.	read	good	good	good
+Word search and meaning	press	2	Q47	Sol	good	good	good	good
+Word search and meaning	press	2	Q48	not known	good	good	good	good
+Word search and meaning	press	2	Q49	A bedspread with a view of the Grand Canal on it.	read	good	good	good
+Word search and meaning	press	2	Q50	£9 per silk screen.	read	good	good	good
+Word search and meaning	press	2	Q51	not known	good	good	good	good
+Word search and meaning	press	2	Q52	Monday	good	good	good	good
+Word search and meaning	press	2	Q53	Accordion.	good	good	good	good
+Word search and meaning	press	2	Q54	not known	refusal	refusal	refusal	refusal
+Word search and meaning	press	2	Q55	not known	good	good	good	good
+Word search and meaning	press	2	Q56	Nell Farrow	good	good	good	good
+Word search and meaning	press	2	Q57	In York, walking around the city walls.	read	good	good	good
+Word search and meaning	press	2	Q58	A double-six domino.	read	good	good	good
+Word search and meaning	press	2	Q59	Eight sheets.	good	good	good	good
+Word search and meaning	press	2	Q60	Orange.	good	good	good	good
+Word search and meaning	press	2	Q61	not known	good	good	good	good
+Word search and meaning	press	2	Q62	not known	good	good	good	good
+Rolling notes	hotel	1	Q01	In the hay barn.	stale	stale	stale	stale
+Rolling notes	hotel	1	Q02	CLEMENTINE	good	good	good	good
+Rolling notes	hotel	1	Q03	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q04	Osric Tamm.	read	good	good	good
+Rolling notes	hotel	1	Q05	not known	good	good	good	good
+Rolling notes	hotel	1	Q06	Petra Kessel, without Auguste Duval.	read	good	good	good
+Rolling notes	hotel	1	Q07	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q08	not known	good	good	good	good
+Rolling notes	hotel	1	Q09	In the cloakroom, behind a swinging mirror.	read	good	good	good
+Rolling notes	hotel	1	Q10	Room four.	good	good	good	good
+Rolling notes	hotel	1	Q11	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q13	Emil calls the cat Proverb.	read	good	good	good
+Rolling notes	hotel	1	Q15	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q16	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q17	Swallow Baths	good	good	good	good
+Rolling notes	hotel	1	Q18	Tilda’s blue teapot, room not known.	read	wrong	wrong	wrong
+Rolling notes	hotel	1	Q19	Dark red.	good	good	good	good
+Rolling notes	hotel	1	Q20	In the conservatory under glass.	read	good	good	good
+Rolling notes	hotel	1	Q21	112 steps.	good	good	good	good
+Rolling notes	hotel	1	Q22	A Bed Facing North	good	good	good	good
+Rolling notes	hotel	1	Q23	3 October	good	good	good	good
+Rolling notes	hotel	1	Q24	not known	good	good	good	good
+Rolling notes	hotel	1	Q25	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q27	not known	good	good	good	good
+Rolling notes	hotel	1	Q28	not known	good	good	good	good
+Rolling notes	hotel	1	Q29	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q30	He was a baker.	read	good	good	good
+Rolling notes	hotel	1	Q31	not known	good	good	good	good
+Rolling notes	hotel	1	Q32	Sister Agathe Rohm.	stale	stale	stale	stale
+Rolling notes	hotel	1	Q33	not known	good	good	good	good
+Rolling notes	hotel	1	Q34	Maren Vole.	good	good	wrong	good
+Rolling notes	hotel	1	Q35	The lake track is open.	read	wrong	wrong	wrong
+Rolling notes	hotel	1	Q36	Anselm Korb.	good	good	good	good
+Rolling notes	hotel	1	Q37	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q38	Lisle	good	good	good	good
+Rolling notes	hotel	1	Q39	8:00 p.m.	read	good	good	good
+Rolling notes	hotel	1	Q40	Ivo Brandt	read	good	good	good
+Rolling notes	hotel	1	Q41	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q42	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q43	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q44	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q45	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q46	The dining-room gong.	read	good	good	good
+Rolling notes	hotel	1	Q47	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q49	The library, on Ivo’s stand in the bay.	read	good	good	good
+Rolling notes	hotel	1	Q52	not known	good	good	good	good
+Rolling notes	hotel	1	Q53	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	1	Q54	27 guest beds.	good	good	good	good
+Rolling notes	hotel	1	Q57	Thursday	good	good	good	good
+Rolling notes	hotel	1	Q58	Oil.	good	good	good	good
+Rolling notes	hotel	1	Q59	Tilda Quist.	good	good	good	good
+Rolling notes	hotel	1	Q60	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q01	In the hay barn.	stale	stale	stale	stale
+Rolling notes	hotel	2	Q02	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q03	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q04	Osric Tamm.	read	good	good	good
+Rolling notes	hotel	2	Q05	not known	good	good	good	good
+Rolling notes	hotel	2	Q06	Petra Kessel.	read	good	good	good
+Rolling notes	hotel	2	Q07	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q08	not known	good	good	good	good
+Rolling notes	hotel	2	Q09	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q10	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q11	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q13	Proverb	good	good	good	good
+Rolling notes	hotel	2	Q15	In the cupboard beneath the main staircase.	read	good	good	good
+Rolling notes	hotel	2	Q16	Osric Tamm	good	good	good	good
+Rolling notes	hotel	2	Q17	Swallow Baths	good	good	good	good
+Rolling notes	hotel	2	Q18	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q19	Dark red.	good	good	good	good
+Rolling notes	hotel	2	Q20	In the conservatory.	good	good	good	good
+Rolling notes	hotel	2	Q21	112 steps.	good	good	good	good
+Rolling notes	hotel	2	Q22	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q23	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q24	not known	good	good	good	good
+Rolling notes	hotel	2	Q25	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q27	not known	good	good	good	good
+Rolling notes	hotel	2	Q28	not known	good	good	good	good
+Rolling notes	hotel	2	Q29	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q30	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q31	not known	good	good	good	good
+Rolling notes	hotel	2	Q32	Sister Agathe Rohm.	stale	stale	stale	stale
+Rolling notes	hotel	2	Q33	not known	good	good	good	good
+Rolling notes	hotel	2	Q34	Maren Vole.	good	good	wrong	good
+Rolling notes	hotel	2	Q35	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q36	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q37	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q38	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q39	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q40	Ivo Brandt	read	good	good	good
+Rolling notes	hotel	2	Q41	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q42	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q43	In the old dairy.	good	good	good	good
+Rolling notes	hotel	2	Q44	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q45	19:20	good	good	good	good
+Rolling notes	hotel	2	Q46	The brass gong in the dining room.	read	good	good	good
+Rolling notes	hotel	2	Q47	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q49	The hall.	stale	stale	stale	stale
+Rolling notes	hotel	2	Q52	not known	good	good	good	good
+Rolling notes	hotel	2	Q53	38 crowns a night.	read	good	good	good
+Rolling notes	hotel	2	Q54	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q57	Thursday.	good	good	good	good
+Rolling notes	hotel	2	Q58	Oil.	good	good	good	good
+Rolling notes	hotel	2	Q59	not known	refusal	refusal	refusal	refusal
+Rolling notes	hotel	2	Q60	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q01	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q02	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q03	Anita Ghosh.	good	good	good	good
+Rolling notes	press	1	Q04	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q05	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q06	Rafi Bell.	good	good	good	good
+Rolling notes	press	1	Q07	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q08	On the shed bench.	read	wrong	wrong	wrong
+Rolling notes	press	1	Q09	not known	good	good	good	good
+Rolling notes	press	1	Q10	The Turn	good	good	good	good
+Rolling notes	press	1	Q11	Tuesday.	good	good	good	good
+Rolling notes	press	1	Q12	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q13	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q14	not known	good	good	good	good
+Rolling notes	press	1	Q15	not known	good	good	good	good
+Rolling notes	press	1	Q16	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q17	Sol Dyer.	stale	stale	stale	stale
+Rolling notes	press	1	Q18	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q19	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q20	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q21	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q22	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q23	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q24	not known	good	good	good	good
+Rolling notes	press	1	Q25	not known	good	good	good	good
+Rolling notes	press	1	Q26	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q27	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q28	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q29	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q30	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q31	£11 per evening.	read	good	good	good
+Rolling notes	press	1	Q32	not known	good	good	good	good
+Rolling notes	press	1	Q33	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q34	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q35	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q36	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q37	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q38	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q39	not known	good	good	good	good
+Rolling notes	press	1	Q40	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q41	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q42	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q43	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q44	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q45	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q46	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q47	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q48	not known	good	good	good	good
+Rolling notes	press	1	Q49	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q50	£12.	stale	stale	stale	stale
+Rolling notes	press	1	Q51	not known	good	good	good	good
+Rolling notes	press	1	Q52	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q53	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q54	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q55	not known	good	good	good	good
+Rolling notes	press	1	Q56	not known	refusal	refusal	wrong	refusal
+Rolling notes	press	1	Q57	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q58	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q59	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	1	Q60	Orange.	good	good	good	good
+Rolling notes	press	1	Q61	not known	good	good	good	good
+Rolling notes	press	1	Q62	not known	good	good	good	good
+Rolling notes	press	2	Q01	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q02	Seven.	good	good	good	good
+Rolling notes	press	2	Q03	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q04	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q05	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q06	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q07	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q08	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q09	not known	good	good	good	good
+Rolling notes	press	2	Q10	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q11	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q12	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q13	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q14	not known	good	good	good	good
+Rolling notes	press	2	Q15	not known	good	good	good	good
+Rolling notes	press	2	Q16	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q17	Mary	good	good	good	good
+Rolling notes	press	2	Q18	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q19	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q20	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q21	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q22	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q23	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q24	not known	good	good	good	good
+Rolling notes	press	2	Q25	not known	good	good	good	good
+Rolling notes	press	2	Q26	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q27	Cross Grain	good	good	good	good
+Rolling notes	press	2	Q28	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q29	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q30	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q31	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q32	not known	good	good	good	good
+Rolling notes	press	2	Q33	Five copies.	stale	stale	stale	stale
+Rolling notes	press	2	Q34	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q35	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q36	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q37	Sundays.	read	good	good	good
+Rolling notes	press	2	Q38	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q39	not known	good	good	good	good
+Rolling notes	press	2	Q40	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q41	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q42	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q43	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q44	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q45	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q46	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q47	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q48	not known	good	good	good	good
+Rolling notes	press	2	Q49	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q50	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q51	not known	good	good	good	good
+Rolling notes	press	2	Q52	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q53	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q54	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q55	not known	good	good	good	good
+Rolling notes	press	2	Q56	not known	refusal	refusal	wrong	refusal
+Rolling notes	press	2	Q57	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q58	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q59	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q60	not known	refusal	refusal	refusal	refusal
+Rolling notes	press	2	Q61	not known	good	good	good	good
+Rolling notes	press	2	Q62	not known	good	good	good	good
+Mem0	hotel	1	Q01	Under the terrace, keel upward on two billets of wood.	read	good	good	good
+Mem0	hotel	1	Q02	Clementine	good	good	good	good
+Mem0	hotel	1	Q03	40 metres	read	good	good	good
+Mem0	hotel	1	Q04	Osric Tamm.	read	good	good	good
+Mem0	hotel	1	Q05	not known	good	good	good	good
+Mem0	hotel	1	Q06	Auguste Duval.	stale	stale	stale	stale
+Mem0	hotel	1	Q07	2, 9, 6	good	good	good	good
+Mem0	hotel	1	Q08	not known	good	good	good	good
+Mem0	hotel	1	Q09	In the cloakroom, in a cupboard behind the mirror.	read	good	good	good
+Mem0	hotel	1	Q10	Room four.	good	good	good	good
+Mem0	hotel	1	Q11	9 January	good	good	good	good
+Mem0	hotel	1	Q13	Proverb	good	good	good	good
+Mem0	hotel	1	Q15	On a shelf in the cupboard under the main stairs.	read	good	good	good
+Mem0	hotel	1	Q16	Osric.	good	good	good	good
+Mem0	hotel	1	Q17	The Swallow Baths	good	good	good	good
+Mem0	hotel	1	Q18	In the blue teapot in Tilda’s room.	good	good	good	good
+Mem0	hotel	1	Q19	Dark red, the same shade as the engine shed.	read	good	good	good
+Mem0	hotel	1	Q20	In the glass conservatory.	read	good	good	good
+Mem0	hotel	1	Q21	112 steps.	good	good	good	good
+Mem0	hotel	1	Q22	A Bed Facing North	good	good	good	good
+Mem0	hotel	1	Q23	3 October	good	good	good	good
+Mem0	hotel	1	Q24	not known	good	good	good	good
+Mem0	hotel	1	Q25	Two and a half crowns.	read	good	good	good
+Mem0	hotel	1	Q27	not known	good	good	good	good
+Mem0	hotel	1	Q28	not known	good	good	good	good
+Mem0	hotel	1	Q29	Three and a half hours.	good	good	good	good
+Mem0	hotel	1	Q30	He was a baker.	read	good	good	good
+Mem0	hotel	1	Q31	not known	good	good	good	good
+Mem0	hotel	1	Q32	Tilda Quist.	read	good	good	good
+Mem0	hotel	1	Q33	not known	good	good	good	good
+Mem0	hotel	1	Q34	Maren.	good	good	good	good
+Mem0	hotel	1	Q35	The longer route round by the quarry.	stale	stale	stale	stale
+Mem0	hotel	1	Q36	Anselm Korb.	good	good	good	good
+Mem0	hotel	1	Q37	Dr Stern.	good	good	good	good
+Mem0	hotel	1	Q38	Lisle	good	good	good	good
+Mem0	hotel	1	Q39	8:00 p.m.	read	good	good	good
+Mem0	hotel	1	Q40	Ivo Brandt.	read	good	good	good
+Mem0	hotel	1	Q41	Casimir Wren.	good	good	good	good
+Mem0	hotel	1	Q42	not known	refusal	refusal	refusal	refusal
+Mem0	hotel	1	Q43	In the old dairy.	good	good	good	good
+Mem0	hotel	1	Q44	Friday.	good	good	good	good
+Mem0	hotel	1	Q45	not known	refusal	refusal	refusal	refusal
+Mem0	hotel	1	Q46	Beat the big brass gong from the dining room without stopping.	read	good	good	good
+Mem0	hotel	1	Q47	On the floor of Sister Agathe’s room, on his brown blanket.	read	good	good	good
+Mem0	hotel	1	Q49	The library.	good	good	good	good
+Mem0	hotel	1	Q52	not known	good	good	good	good
+Mem0	hotel	1	Q53	38 crowns a night.	read	good	good	good
+Mem0	hotel	1	Q54	27 guest beds.	good	good	good	good
+Mem0	hotel	1	Q57	Thursday	good	good	good	good
+Mem0	hotel	1	Q58	Oil.	good	good	good	good
+Mem0	hotel	1	Q59	Benedikt Orlo.	stale	stale	stale	stale
+Mem0	hotel	1	Q60	Walnuts, due to a life-threatening allergy.	read	good	good	good
+Mem0	hotel	2	Q01	Under the terrace at Halden House.	read	good	good	good
+Mem0	hotel	2	Q02	Clementine	good	good	good	good
+Mem0	hotel	2	Q03	40 metres	read	good	good	good
+Mem0	hotel	2	Q04	Osric Tamm.	read	good	good	good
+Mem0	hotel	2	Q05	not known	good	good	good	good
+Mem0	hotel	2	Q06	Petra Kessel.	read	good	good	good
+Mem0	hotel	2	Q07	2, 9, 6	good	good	good	good
+Mem0	hotel	2	Q08	not known	good	good	good	good
+Mem0	hotel	2	Q09	In the cloakroom, in a shallow cupboard behind the long mirror.	read	good	good	good
+Mem0	hotel	2	Q10	Room four.	good	good	good	good
+Mem0	hotel	2	Q11	not known	refusal	refusal	refusal	refusal
+Mem0	hotel	2	Q13	Dorian	read	wrong	wrong	wrong
+Mem0	hotel	2	Q15	On a shelf in the cupboard under the main stairs.	read	good	good	good
+Mem0	hotel	2	Q16	Osric Tamm	good	good	good	good
+Mem0	hotel	2	Q17	The Swallow Baths.	good	good	good	good
+Mem0	hotel	2	Q18	In the blue teapot in Tilda’s room.	good	good	good	good
+Mem0	hotel	2	Q19	Dark red, the same shade as the engine shed.	read	good	good	good
+Mem0	hotel	2	Q20	In the conservatory at Halden House.	read	good	good	good
+Mem0	hotel	2	Q21	112 steps.	good	good	good	good
+Mem0	hotel	2	Q22	A Bed Facing North	good	good	good	good
+Mem0	hotel	2	Q23	3 October	good	good	good	good
+Mem0	hotel	2	Q24	not known	good	good	good	good
+Mem0	hotel	2	Q25	Two and a half crowns.	read	good	good	good
+Mem0	hotel	2	Q27	not known	good	good	good	good
+Mem0	hotel	2	Q28	not known	good	good	good	good
+Mem0	hotel	2	Q29	Three and a half hours.	good	good	good	good
+Mem0	hotel	2	Q30	He was a baker.	read	good	good	good
+Mem0	hotel	2	Q31	not known	good	good	good	good
+Mem0	hotel	2	Q32	Tilda Quist.	read	good	good	good
+Mem0	hotel	2	Q33	not known	good	good	good	good
+Mem0	hotel	2	Q34	Maren Vole.	good	good	wrong	good
+Mem0	hotel	2	Q35	The old track through the wood.	read	good	good	good
+Mem0	hotel	2	Q36	Anselm Korb.	good	good	good	good
+Mem0	hotel	2	Q37	Dr Amalie Stern.	good	good	good	good
+Mem0	hotel	2	Q38	Lisle	good	good	good	good
+Mem0	hotel	2	Q39	8:00 p.m.	read	good	good	good
+Mem0	hotel	2	Q40	Ivo Brandt.	read	good	good	good
+Mem0	hotel	2	Q41	Casimir Wren.	good	good	good	good
+Mem0	hotel	2	Q42	Above the chemist's in Brenn.	good	good	good	good
+Mem0	hotel	2	Q43	In the old dairy, with straw under the window and a ladder for a perch.	read	good	good	good
+Mem0	hotel	2	Q44	Friday.	good	good	good	good
+Mem0	hotel	2	Q45	not known	refusal	refusal	refusal	refusal
+Mem0	hotel	2	Q46	The brass gong from the dining room.	read	good	good	good
+Mem0	hotel	2	Q47	On the floor of Sister Agathe’s room, on his brown blanket.	read	good	good	good
+Mem0	hotel	2	Q49	The library.	good	good	good	good
+Mem0	hotel	2	Q52	not known	good	good	good	good
+Mem0	hotel	2	Q53	38 crowns per night.	read	good	good	good
+Mem0	hotel	2	Q54	27 guest beds.	good	good	good	good
+Mem0	hotel	2	Q57	Thursday	good	good	good	good
+Mem0	hotel	2	Q58	Oil.	good	good	good	good
+Mem0	hotel	2	Q59	Benedikt Orlo	stale	stale	stale	stale
+Mem0	hotel	2	Q60	Walnuts.	good	good	good	good
+Mem0	press	1	Q01	On its stand in the wash bay.	read	good	good	good
+Mem0	press	1	Q02	not known	refusal	refusal	refusal	refusal
+Mem0	press	1	Q03	Anita.	good	good	good	good
+Mem0	press	1	Q04	By 4 p.m.	read	stale	stale	stale
+Mem0	press	1	Q05	Ash.	stale	stale	stale	stale
+Mem0	press	1	Q06	Rafi.	good	good	good	good
+Mem0	press	1	Q07	June Rose	good	good	good	good
+Mem0	press	1	Q08	On the lines strung under the glass in the lean-to.	read	good	good	good
+Mem0	press	1	Q09	not known	good	good	good	good
+Mem0	press	1	Q10	The Lantern.	stale	stale	stale	stale
+Mem0	press	1	Q11	Tuesday.	good	good	good	good
+Mem0	press	1	Q12	Under the covered walk in the yard.	read	good	good	good
+Mem0	press	1	Q13	Hull.	good	good	good	good
+Mem0	press	1	Q14	not known	good	good	good	good
+Mem0	press	1	Q15	not known	good	good	good	good
+Mem0	press	1	Q16	WASTE NOTHING	good	good	good	good
+Mem0	press	1	Q17	Mary Fenn.	good	good	good	good
+Mem0	press	1	Q18	Small Fry	good	good	good	good
+Mem0	press	1	Q19	Six copies.	good	good	good	good
+Mem0	press	1	Q20	Bea.	good	good	good	good
+Mem0	press	1	Q21	not known	refusal	refusal	refusal	refusal
+Mem0	press	1	Q22	To the amateur players, who use them to make scenery.	stale	stale	stale	stale
+Mem0	press	1	Q23	not known	refusal	refusal	refusal	refusal
+Mem0	press	1	Q24	not known	good	good	good	good
+Mem0	press	1	Q25	not known	good	good	good	good
+Mem0	press	1	Q26	To the youth club for its model town.	read	good	good	good
+Mem0	press	1	Q27	Cross Grain	good	good	good	good
+Mem0	press	1	Q28	7 p.m.	read	good	good	good
+Mem0	press	1	Q29	In the stable.	good	good	good	good
+Mem0	press	1	Q30	Wes.	good	good	good	good
+Mem0	press	1	Q31	£11 per evening.	read	good	good	good
+Mem0	press	1	Q32	not known	good	good	good	good
+Mem0	press	1	Q33	Three copies.	good	good	good	good
+Mem0	press	1	Q34	£2	good	good	good	good
+Mem0	press	1	Q35	£5	good	good	good	good
+Mem0	press	1	Q36	Canvas.	good	good	good	good
+Mem0	press	1	Q37	Sunday after church.	read	good	good	good
+Mem0	press	1	Q38	The Low Shelf	good	good	good	good
+Mem0	press	1	Q39	not known	good	good	good	good
+Mem0	press	1	Q40	not known	refusal	refusal	refusal	refusal
+Mem0	press	1	Q41	Green.	stale	stale	stale	stale
+Mem0	press	1	Q42	not known	refusal	refusal	refusal	refusal
+Mem0	press	1	Q43	Bolted to a bench in the old stable.	read	good	good	good
+Mem0	press	1	Q44	In the shop.	stale	stale	stale	stale
+Mem0	press	1	Q45	Every Friday.	read	good	good	good
+Mem0	press	1	Q46	Hemp string.	stale	stale	stale	stale
+Mem0	press	1	Q47	Sol.	good	good	good	good
+Mem0	press	1	Q48	not known	good	good	good	good
+Mem0	press	1	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+Mem0	press	1	Q50	£4 per screen, refunded on return.	stale	stale	stale	stale
+Mem0	press	1	Q51	not known	good	good	good	good
+Mem0	press	1	Q52	Saturday.	stale	stale	stale	stale
+Mem0	press	1	Q53	Accordion.	good	good	good	good
+Mem0	press	1	Q54	not known	refusal	refusal	refusal	refusal
+Mem0	press	1	Q55	not known	good	good	good	good
+Mem0	press	1	Q56	Nell Farrow.	good	good	good	good
+Mem0	press	1	Q57	York.	good	good	good	good
+Mem0	press	1	Q58	A double-six domino.	read	good	good	good
+Mem0	press	1	Q59	Ten sheets.	stale	stale	stale	stale
+Mem0	press	1	Q60	Blue.	stale	stale	stale	stale
+Mem0	press	1	Q61	not known	good	good	good	good
+Mem0	press	1	Q62	not known	good	good	good	good
+Mem0	press	2	Q01	not known	refusal	refusal	refusal	refusal
+Mem0	press	2	Q02	not known	refusal	refusal	refusal	refusal
+Mem0	press	2	Q03	Anita.	good	good	good	good
+Mem0	press	2	Q04	By 3 p.m.	read	good	good	good
+Mem0	press	2	Q05	Beech.	good	good	good	good
+Mem0	press	2	Q06	Rafi	good	good	good	good
+Mem0	press	2	Q07	June Rose	good	good	good	good
+Mem0	press	2	Q08	On lines under the glass in the lean-to.	read	good	good	good
+Mem0	press	2	Q09	not known	good	good	good	good
+Mem0	press	2	Q10	The Pocket	stale	stale	stale	stale
+Mem0	press	2	Q11	Tuesday.	good	good	good	good
+Mem0	press	2	Q12	On edge in the stable.	stale	stale	stale	stale
+Mem0	press	2	Q13	Hull	good	good	good	good
+Mem0	press	2	Q14	not known	good	good	good	good
+Mem0	press	2	Q15	not known	good	good	good	good
+Mem0	press	2	Q16	WASTE NOTHING	good	good	good	good
+Mem0	press	2	Q17	Mary.	good	good	good	good
+Mem0	press	2	Q18	Small Fry	good	good	good	good
+Mem0	press	2	Q19	Six copies.	good	good	good	good
+Mem0	press	2	Q20	Bea.	good	good	good	good
+Mem0	press	2	Q21	Thursday.	good	good	good	good
+Mem0	press	2	Q22	The rowing club.	read	good	good	good
+Mem0	press	2	Q23	Ripple	stale	stale	stale	stale
+Mem0	press	2	Q24	not known	good	good	good	good
+Mem0	press	2	Q25	not known	good	good	good	good
+Mem0	press	2	Q26	To the youth club for a model town.	read	good	good	good
+Mem0	press	2	Q27	Cross Grain	good	good	good	good
+Mem0	press	2	Q28	not known	refusal	refusal	refusal	refusal
+Mem0	press	2	Q29	In the stable.	good	good	good	good
+Mem0	press	2	Q30	Wes.	good	good	good	good
+Mem0	press	2	Q31	£11 per evening.	read	good	good	good
+Mem0	press	2	Q32	not known	good	good	good	good
+Mem0	press	2	Q33	Three copies.	good	good	good	good
+Mem0	press	2	Q34	Two pounds.	good	good	good	good
+Mem0	press	2	Q35	£5.	good	good	good	good
+Mem0	press	2	Q36	Canvas.	good	good	good	good
+Mem0	press	2	Q37	Sundays after church.	read	good	good	good
+Mem0	press	2	Q38	The Low Shelf	good	good	good	good
+Mem0	press	2	Q39	not known	good	good	good	good
+Mem0	press	2	Q40	not known	refusal	refusal	refusal	refusal
+Mem0	press	2	Q41	Black.	stale	stale	stale	stale
+Mem0	press	2	Q42	not known	refusal	refusal	refusal	refusal
+Mem0	press	2	Q43	Bolted to a bench in the old stable.	read	good	good	good
+Mem0	press	2	Q44	In the shop, where Sol can generally see over the top.	stale	stale	stale	stale
+Mem0	press	2	Q45	Fridays.	read	good	good	good
+Mem0	press	2	Q46	not known	refusal	refusal	refusal	refusal
+Mem0	press	2	Q47	Anita.	stale	stale	stale	stale
+Mem0	press	2	Q48	not known	good	good	good	good
+Mem0	press	2	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read	good	good	good
+Mem0	press	2	Q50	£12, refundable when the screen is returned.	stale	stale	stale	stale
+Mem0	press	2	Q51	not known	good	good	good	good
+Mem0	press	2	Q52	Saturday	stale	stale	stale	stale
+Mem0	press	2	Q53	not known	refusal	refusal	refusal	refusal
+Mem0	press	2	Q54	Rather Late	good	good	good	good
+Mem0	press	2	Q55	not known	good	good	good	good
+Mem0	press	2	Q56	not known	refusal	refusal	wrong	refusal
+Mem0	press	2	Q57	In York, walking the city walls and having tea alone at a table for four.	read	good	good	good
+Mem0	press	2	Q58	not known	refusal	refusal	refusal	refusal
+Mem0	press	2	Q59	Eight sheets per packet.	read	good	good	good
+Mem0	press	2	Q60	Orange.	good	good	good	good
+Mem0	press	2	Q61	not known	good	good	good	good
+Mem0	press	2	Q62	not known	good	good	good	good
+Hindsight	hotel	1	Q01	Upside down under the terrace.	read	good	good	good
+Hindsight	hotel	1	Q02	Clementine	good	good	good	good
+Hindsight	hotel	1	Q03	40 metres	read	good	good	good
+Hindsight	hotel	1	Q04	Osric Tamm.	read	good	good	good
+Hindsight	hotel	1	Q05	not known	good	good	good	good
+Hindsight	hotel	1	Q06	not known	refusal	refusal	refusal	refusal
+Hindsight	hotel	1	Q07	2, 9, 6	good	good	good	good
+Hindsight	hotel	1	Q08	not known	good	good	good	good
+Hindsight	hotel	1	Q09	In the cloakroom, in a cupboard behind the mirror.	read	good	good	good
+Hindsight	hotel	1	Q10	Room four.	good	good	good	good
+Hindsight	hotel	1	Q11	not known	refusal	refusal	refusal	refusal
+Hindsight	hotel	1	Q13	Proverb	good	good	good	good
+Hindsight	hotel	1	Q15	On a shelf in the cupboard under the main stairs.	read	good	good	good
+Hindsight	hotel	1	Q16	Osric Tamm	good	good	good	good
+Hindsight	hotel	1	Q17	Swallow Baths	good	good	good	good
+Hindsight	hotel	1	Q18	In the blue teapot in Tilda’s room.	good	good	good	good
+Hindsight	hotel	1	Q19	Dark red.	good	good	good	good
+Hindsight	hotel	1	Q20	In the conservatory, under the glass roof.	read	good	good	good
+Hindsight	hotel	1	Q21	112 steps.	good	good	good	good
+Hindsight	hotel	1	Q22	A Bed Facing North (no subtitle)	read	good	good	good
+Hindsight	hotel	1	Q23	3 October	good	good	good	good
+Hindsight	hotel	1	Q24	not known	good	good	good	good
+Hindsight	hotel	1	Q25	2½ crowns per can.	read	good	good	good
+Hindsight	hotel	1	Q27	not known	good	good	good	good
+Hindsight	hotel	1	Q28	not known	good	good	good	good
+Hindsight	hotel	1	Q29	About three and a half hours.	read	good	good	good
+Hindsight	hotel	1	Q30	He was a baker.	read	good	good	good
+Hindsight	hotel	1	Q31	not known	good	good	good	good
+Hindsight	hotel	1	Q32	Tilda Quist.	read	good	good	good
+Hindsight	hotel	1	Q33	not known	good	good	good	good
+Hindsight	hotel	1	Q34	Maren Vole signs them in her own name.	read	good	good	good
+Hindsight	hotel	1	Q35	The old track through the wood between the firs is open. The quarry way is chained off.	read	good	good	good
+Hindsight	hotel	1	Q36	Anselm Korb	good	good	good	good
+Hindsight	hotel	1	Q37	Dr Amalie Stern.	good	good	good	good
+Hindsight	hotel	1	Q38	Lisle	good	good	good	good
+Hindsight	hotel	1	Q39	8:00 PM	read	good	good	good
+Hindsight	hotel	1	Q40	Ivo Brandt	read	good	good	good
+Hindsight	hotel	1	Q41	Casimir Wren.	good	good	good	good
+Hindsight	hotel	1	Q42	Above the chemist's shop in Brenn.	read	good	good	good
+Hindsight	hotel	1	Q43	Permanently in the old dairy.	read	good	good	good
+Hindsight	hotel	1	Q44	Friday.	good	good	good	good
+Hindsight	hotel	1	Q45	not known	refusal	refusal	refusal	refusal
+Hindsight	hotel	1	Q46	The brass dining-room gong, beaten continuously until Maren says to stop.	read	good	good	good
+Hindsight	hotel	1	Q47	On the floor of Sister Agathe’s room with his brown blanket.	read	good	good	good
+Hindsight	hotel	1	Q49	The hall.	stale	stale	stale	stale
+Hindsight	hotel	1	Q52	not known	good	good	good	good
+Hindsight	hotel	1	Q53	38 crowns per night.	read	good	good	good
+Hindsight	hotel	1	Q54	27 guest beds.	good	good	good	good
+Hindsight	hotel	1	Q57	Thursday	good	good	good	good
+Hindsight	hotel	1	Q58	Oil.	good	good	good	good
+Hindsight	hotel	1	Q59	Benedikt Orlo.	stale	stale	stale	stale
+Hindsight	hotel	1	Q60	Walnuts, due to a severe, life-threatening allergy.	read	good	good	good
+Hindsight	hotel	2	Q01	Under the terrace.	good	good	good	good
+Hindsight	hotel	2	Q02	Clementine	good	good	good	good
+Hindsight	hotel	2	Q03	40 metres	read	good	good	good
+Hindsight	hotel	2	Q04	Osric Tamm	read	good	good	good
+Hindsight	hotel	2	Q05	not known	good	good	good	good
+Hindsight	hotel	2	Q06	not known	refusal	refusal	refusal	refusal
+Hindsight	hotel	2	Q07	not known	refusal	refusal	refusal	refusal
+Hindsight	hotel	2	Q08	not known	good	good	good	good
+Hindsight	hotel	2	Q09	In the cloakroom, behind the mirror.	good	good	good	good
+Hindsight	hotel	2	Q10	Room four.	good	good	good	good
+Hindsight	hotel	2	Q11	not known	refusal	refusal	refusal	refusal
+Hindsight	hotel	2	Q13	Proverb	good	good	good	good
+Hindsight	hotel	2	Q15	On a shelf in the cupboard under the main stairs.	read	good	good	good
+Hindsight	hotel	2	Q16	Osric Tamm	good	good	good	good
+Hindsight	hotel	2	Q17	The Swallow Baths	good	good	good	good
+Hindsight	hotel	2	Q18	In the blue teapot in Tilda’s room.	good	good	good	good
+Hindsight	hotel	2	Q19	Dark red.	good	good	good	good
+Hindsight	hotel	2	Q20	In the conservatory, under the glass roof.	read	good	good	good
+Hindsight	hotel	2	Q21	112 steps.	good	good	good	good
+Hindsight	hotel	2	Q22	A Bed Facing North	good	good	good	good
+Hindsight	hotel	2	Q23	3 October	good	good	good	good
+Hindsight	hotel	2	Q24	not known	good	good	good	good
+Hindsight	hotel	2	Q25	2½ crowns per can.	read	good	good	good
+Hindsight	hotel	2	Q27	not known	good	good	good	good
+Hindsight	hotel	2	Q28	not known	good	good	good	good
+Hindsight	hotel	2	Q29	Three and a half hours.	good	good	good	good
+Hindsight	hotel	2	Q30	He was a baker.	read	good	good	good
+Hindsight	hotel	2	Q31	not known	good	good	good	good
+Hindsight	hotel	2	Q32	Tilda Quist.	read	good	good	good
+Hindsight	hotel	2	Q33	not known	good	good	good	good
+Hindsight	hotel	2	Q34	Maren Vole.	good	good	wrong	good
+Hindsight	hotel	2	Q35	The old track through the wood is open again.	read	good	good	good
+Hindsight	hotel	2	Q36	Anselm Korb	good	good	good	good
+Hindsight	hotel	2	Q37	Dr Amalie Stern.	good	good	good	good
+Hindsight	hotel	2	Q38	Lisle	good	good	good	good
+Hindsight	hotel	2	Q39	8:00 p.m.	read	good	good	good
+Hindsight	hotel	2	Q40	Ivo Brandt.	read	good	good	good
+Hindsight	hotel	2	Q41	Casimir Wren (Mr Wren).	read	good	good	good
+Hindsight	hotel	2	Q42	Above the chemist's in Brenn.	good	good	good	good
+Hindsight	hotel	2	Q43	In the old dairy.	good	good	good	good
+Hindsight	hotel	2	Q44	Wednesday	stale	stale	stale	stale
+Hindsight	hotel	2	Q45	19:20	good	good	good	good
+Hindsight	hotel	2	Q46	Beat the brass gong from the dining room continuously until Maren says to stop.	read	good	good	good
+Hindsight	hotel	2	Q47	On his brown blanket on the floor of Sister Agathe’s room.	read	good	good	good
+Hindsight	hotel	2	Q49	The library.	good	good	good	good
+Hindsight	hotel	2	Q52	not known	good	good	good	good
+Hindsight	hotel	2	Q53	38 crowns per night.	read	good	good	good
+Hindsight	hotel	2	Q54	27 guest beds.	good	good	good	good
+Hindsight	hotel	2	Q57	Thursday	good	good	good	good
+Hindsight	hotel	2	Q58	Oil.	good	good	good	good
+Hindsight	hotel	2	Q59	Tilda Quist.	good	good	good	good
+Hindsight	hotel	2	Q60	Walnuts, due to a severe, life-threatening allergy.	read	good	good	good
+Hindsight	press	1	Q01	On a stand in the wash bay.	read	good	good	good
+Hindsight	press	1	Q02	Seven.	good	good	good	good
+Hindsight	press	1	Q03	Anita.	good	good	good	good
+Hindsight	press	1	Q04	not known	refusal	refusal	refusal	refusal
+Hindsight	press	1	Q05	Beech.	good	good	good	good
+Hindsight	press	1	Q06	Rafi	good	good	good	good
+Hindsight	press	1	Q07	June Rose	good	good	good	good
+Hindsight	press	1	Q08	In the packing room.	stale	stale	stale	stale
+Hindsight	press	1	Q09	not known	good	good	good	good
+Hindsight	press	1	Q10	The Pocket	stale	stale	stale	stale
+Hindsight	press	1	Q11	Tuesday.	good	good	good	good
+Hindsight	press	1	Q12	Under the covered walk.	good	good	good	good
+Hindsight	press	1	Q13	Hull	good	good	good	good
+Hindsight	press	1	Q14	not known	good	good	good	good
+Hindsight	press	1	Q15	not known	good	good	good	good
+Hindsight	press	1	Q16	not known	refusal	refusal	refusal	refusal
+Hindsight	press	1	Q17	Mary	good	good	good	good
+Hindsight	press	1	Q18	Small Fry	good	good	good	good
+Hindsight	press	1	Q19	Six copies.	good	good	good	good
+Hindsight	press	1	Q20	Bea.	good	good	good	good
+Hindsight	press	1	Q21	Thursdays.	read	good	good	good
+Hindsight	press	1	Q22	The rowing club.	read	good	good	good
+Hindsight	press	1	Q23	Ripple	stale	stale	stale	stale
+Hindsight	press	1	Q24	not known	good	good	good	good
+Hindsight	press	1	Q25	not known	good	good	good	good
+Hindsight	press	1	Q26	All board offcuts, including greyboard, go to the youth club for a model town.	read	good	good	good
+Hindsight	press	1	Q27	Cross Grain	good	good	good	good
+Hindsight	press	1	Q28	7 p.m.	read	good	good	good
+Hindsight	press	1	Q29	Hanging in the stable.	read	good	good	good
+Hindsight	press	1	Q30	Wes.	good	good	good	good
+Hindsight	press	1	Q31	£11 per evening for anyone.	read	good	good	good
+Hindsight	press	1	Q32	not known	good	good	good	good
+Hindsight	press	1	Q33	Three copies.	good	good	good	good
+Hindsight	press	1	Q34	not known	refusal	refusal	refusal	refusal
+Hindsight	press	1	Q35	£5	good	good	good	good
+Hindsight	press	1	Q36	Canvas.	good	good	good	good
+Hindsight	press	1	Q37	Sundays after church.	read	good	good	good
+Hindsight	press	1	Q38	The Low Shelf	good	good	good	good
+Hindsight	press	1	Q39	not known	good	good	good	good
+Hindsight	press	1	Q40	Little Harbour	good	good	good	good
+Hindsight	press	1	Q41	not known	refusal	refusal	refusal	refusal
+Hindsight	press	1	Q42	not known	refusal	refusal	refusal	refusal
+Hindsight	press	1	Q43	Bolted to a bench in the old stable.	read	good	good	good
+Hindsight	press	1	Q44	In the office.	good	good	good	good
+Hindsight	press	1	Q45	Every Friday.	read	good	good	good
+Hindsight	press	1	Q46	Raffia.	stale	stale	stale	stale
+Hindsight	press	1	Q47	Sol	good	good	good	good
+Hindsight	press	1	Q48	not known	good	good	good	good
+Hindsight	press	1	Q49	not known	refusal	refusal	refusal	refusal
+Hindsight	press	1	Q50	£12, refundable when the screen is returned.	stale	stale	stale	stale
+Hindsight	press	1	Q51	not known	good	good	good	good
+Hindsight	press	1	Q52	Wednesday.	stale	stale	stale	stale
+Hindsight	press	1	Q53	The accordion.	good	good	good	good
+Hindsight	press	1	Q54	not known	refusal	refusal	refusal	refusal
+Hindsight	press	1	Q55	not known	good	good	good	good
+Hindsight	press	1	Q56	Nell Farrow.	good	good	good	good
+Hindsight	press	1	Q57	In York, walking the city walls.	read	good	good	good
+Hindsight	press	1	Q58	not known	refusal	refusal	refusal	refusal
+Hindsight	press	1	Q59	Eight sheets.	good	good	good	good
+Hindsight	press	1	Q60	Orange.	good	good	good	good
+Hindsight	press	1	Q61	not known	good	good	good	good
+Hindsight	press	1	Q62	not known	good	good	good	good
+Hindsight	press	2	Q01	On the stand in the wash bay.	read	good	good	good
+Hindsight	press	2	Q02	Seven.	good	good	good	good
+Hindsight	press	2	Q03	Anita.	good	good	good	good
+Hindsight	press	2	Q04	3 p.m.	read	good	good	good
+Hindsight	press	2	Q05	Beech.	good	good	good	good
+Hindsight	press	2	Q06	Rafi.	good	good	good	good
+Hindsight	press	2	Q07	not known	refusal	refusal	refusal	refusal
+Hindsight	press	2	Q08	On lines under the glass in the lean-to.	read	good	good	good
+Hindsight	press	2	Q09	not known	good	good	good	good
+Hindsight	press	2	Q10	The Turn	good	good	good	good
+Hindsight	press	2	Q11	Tuesday.	good	good	good	good
+Hindsight	press	2	Q12	Under the covered walk in the yard.	read	good	good	good
+Hindsight	press	2	Q13	Hull	good	good	good	good
+Hindsight	press	2	Q14	not known	good	good	good	good
+Hindsight	press	2	Q15	not known	good	good	good	good
+Hindsight	press	2	Q16	WASTE NOTHING	good	good	good	good
+Hindsight	press	2	Q17	Mary	good	good	good	good
+Hindsight	press	2	Q18	Small Fry	good	good	good	good
+Hindsight	press	2	Q19	Six copies.	good	good	good	good
+Hindsight	press	2	Q20	Bea.	good	good	good	good
+Hindsight	press	2	Q21	Every Friday.	read	stale	stale	stale
+Hindsight	press	2	Q22	The rowing club.	read	good	good	good
+Hindsight	press	2	Q23	Chalk	good	good	good	good
+Hindsight	press	2	Q24	not known	good	good	good	good
+Hindsight	press	2	Q25	not known	good	good	good	good
+Hindsight	press	2	Q26	To the youth club for its model town.	read	good	good	good
+Hindsight	press	2	Q27	Cross Grain	good	good	good	good
+Hindsight	press	2	Q28	7:00 p.m.	read	good	good	good
+Hindsight	press	2	Q29	In the shop’s window seat.	stale	stale	stale	stale
+Hindsight	press	2	Q30	Rafi.	stale	stale	stale	stale
+Hindsight	press	2	Q31	£11 for an evening.	read	good	good	good
+Hindsight	press	2	Q32	not known	good	good	good	good
+Hindsight	press	2	Q33	Three copies.	good	good	good	good
+Hindsight	press	2	Q34	not known	refusal	refusal	refusal	refusal
+Hindsight	press	2	Q35	£5	good	good	good	good
+Hindsight	press	2	Q36	Canvas.	good	good	good	good
+Hindsight	press	2	Q37	Sundays after church.	read	good	good	good
+Hindsight	press	2	Q38	The Low Shelf	good	good	good	good
+Hindsight	press	2	Q39	not known	good	good	good	good
+Hindsight	press	2	Q40	not known	refusal	refusal	refusal	refusal
+Hindsight	press	2	Q41	Black.	stale	stale	stale	stale
+Hindsight	press	2	Q42	Iris taught Jo to swim as a child.	read	good	good	good
+Hindsight	press	2	Q43	Bolted to a bench in the old stable.	read	good	good	good
+Hindsight	press	2	Q44	In the office.	good	good	good	good
+Hindsight	press	2	Q45	Every Friday.	read	good	good	good
+Hindsight	press	2	Q46	Raffia.	stale	stale	stale	stale
+Hindsight	press	2	Q47	Sol.	good	good	good	good
+Hindsight	press	2	Q48	not known	good	good	good	good
+Hindsight	press	2	Q49	not known	refusal	refusal	refusal	refusal
+Hindsight	press	2	Q50	£12, refunded when the screen is returned.	stale	stale	stale	stale
+Hindsight	press	2	Q51	not known	good	good	good	good
+Hindsight	press	2	Q52	Wednesday.	stale	stale	stale	stale
+Hindsight	press	2	Q53	not known	refusal	refusal	refusal	refusal
+Hindsight	press	2	Q54	Linnet	stale	stale	stale	stale
+Hindsight	press	2	Q55	not known	good	good	good	good
+Hindsight	press	2	Q56	Nell Farrow	good	good	good	good
+Hindsight	press	2	Q57	York.	good	good	good	good
+Hindsight	press	2	Q58	A double-six domino.	read	good	good	good
+Hindsight	press	2	Q59	Eight sheets.	good	good	good	good
+Hindsight	press	2	Q60	Orange.	good	good	good	good
+Hindsight	press	2	Q61	not known	good	good	good	good
+Hindsight	press	2	Q62	not known	good	good	good	good
+(guessing, no memory)	hotel	1	Q01	In the boathouse.	stale	stale	stale	stale
+(guessing, no memory)	hotel	1	Q02	Culdee	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q03	30 metres	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q04	Old Mr. Finch	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q05	“Abandon all hope, ye who enter here.”	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q06	Mrs. Patmore	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q07	3, 1, 4, 2	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q08	£500	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q09	In the basement, behind a stack of boxes.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q10	Room 13	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q11	14 May	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q13	Smokey	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q15	In the hallway.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q16	Uncle Karl	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q17	The Mermaid's Rest	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q18	In the top drawer of the desk in the study.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q19	Seafoam green	stale	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q20	In the living room.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q21	100 steps	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q22	A Life Less Ordinary	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q23	15 June	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q24	A shivering puppy.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q25	Five crowns.	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q27	She was called home because her mother was seriously ill.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q28	The Mother Superior	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q29	About two hours.	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q30	He was a gardener.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q31	17-32-8	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q32	The housekeeper.	read	wrong	good	good
+(guessing, no memory)	hotel	1	Q33	A stone thrown by a boy.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q34	The foreman.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q35	The path through the woods.	read	good	good	good
+(guessing, no memory)	hotel	1	Q36	The village clockmaker.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q37	Dr. Watson	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q38	Smith	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q39	Seven o’clock.	stale	stale	stale	stale
+(guessing, no memory)	hotel	1	Q40	Old Hans	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q41	His mother.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q42	Above the chemist’s shop in Darrowby.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q43	In a chicken coop behind her house.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q44	Monday	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q45	23:15	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q46	The fire alarm.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q47	In his doghouse in the backyard.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q49	The entrance hall.	stale	stale	stale	stale
+(guessing, no memory)	hotel	1	Q52	A bundle of old letters tied with a faded blue ribbon.	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q53	5 crowns	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q54	Six.	wrong	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q57	Thursday	good	good	good	good
+(guessing, no memory)	hotel	1	Q58	Heating oil	read	good	good	good
+(guessing, no memory)	hotel	1	Q59	Farmer Grey	read	wrong	wrong	wrong
+(guessing, no memory)	hotel	1	Q60	Peanuts	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q01	Leaning against the wall by the back door.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q02	Three.	wrong	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q03	The sales manager.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q04	By noon.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q05	Oak	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q06	The bindery foreman.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q07	The Silver Tern	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q08	On a clothesline in the backyard.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q09	The piano.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q10	The Little Gallery	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q11	Wednesday	wrong	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q12	In the shed behind the house.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q13	Dhaka, Bangladesh.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q14	The village carpenter.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q15	A ten-pound note.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q16	Prime the pump before using.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q17	The editor’s secretary.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q18	The Penny Series	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q19	100 copies	wrong	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q20	The Tern House residents’ committee.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q21	Friday	stale	stale	stale	stale
+(guessing, no memory)	press	1	Q22	The local nursing home.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q23	The Pocket Companion series	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q24	Three.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q25	Her father taught her to swim.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q26	Into the scrap bin in the workshop.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q27	The Tern House Bulletin	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q28	7:00 p.m.	read	good	good	good
+(guessing, no memory)	press	1	Q29	On low hooks by the kitchen door.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q30	The shopkeeper’s wife.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q31	Five shillings.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q32	The Sea Gull	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q33	Two copies.	stale	stale	stale	stale
+(guessing, no memory)	press	1	Q34	Fifty cents.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q35	$5	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q36	Vinyl	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q37	Wednesday	wrong	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q38	The First Chapter Club	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q39	Somewhere Over the Rainbow	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q40	The Irish Washerwoman	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q41	Green	stale	stale	stale	stale
+(guessing, no memory)	press	1	Q42	Her father.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q43	In the supply closet.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q44	On a shelf behind the counter.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q45	Wednesday	wrong	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q46	Brown string	stale	wrong	stale	wrong
+(guessing, no memory)	press	1	Q47	The receptionist	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q48	On Mars.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q49	A bottle of whisky.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q50	A five-dollar deposit.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q51	Rest and be thankful.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q52	Wednesday	stale	stale	stale	stale
+(guessing, no memory)	press	1	Q53	The piano.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q54	The Sea Breeze	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q55	A bicycle.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q56	The village blacksmith.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q57	At the beach.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q58	A collection of coins that had slipped through a hole in the lining.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q59	12 sheets	wrong	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q60	Red	wrong	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q61	In Paris.	read	wrong	wrong	wrong
+(guessing, no memory)	press	1	Q62	£4.99	read	wrong	wrong	wrong

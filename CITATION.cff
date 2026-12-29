@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: Novel memory benchmark
+message: If you use this benchmark or its texts, please cite it.
+type: dataset
+authors:
+  - alias: krapcys1-maker
+date-released: 2026-12-29
+version: 1.0.0
+url: https://github.com/krapcys1-maker/novel-memory-benchmark
+license:
+  - MIT
+  - CC-BY-4.0
