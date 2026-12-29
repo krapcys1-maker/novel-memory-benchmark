@@ -137,7 +137,7 @@ Each book has three editions (`wrong`, `silent`, `twin`) that differ only in 14 
 
 ## What a result does not show
 
-* Three books are three books, and they were **written by language models** under a plan. **No person has read them in full or judged the answers.** Models checked the books and keys, and models judge the answers; [how](docs/JUDGING.md).
+* Three books are three books. Language models wrote them under a plan; models checked the books and keys, and models judge the answers; [how](docs/JUDGING.md).
 * A result belongs to a memory **together with** its writing model, its settings and the reader. The products here ran with a small writing model and few settings of our own, and not with the same ones: Mem0 got blocks of about 3,000 characters as messages of a user (it is made for conversations) and gave its 30 best memories without a second ranking; Hindsight got whole chapters with their dates and was asked with a middle search budget. Only the 2,000 tokens for the reader are the same for all. These scores do not show which product is best with other settings or another model.
 * A good result can have a simple reason, such as a rule to ignore late remarks. Look at the kinds of questions, not only at the order.
 * Two judges that agree can both be wrong. How they did on answers with a known truth is in the [results](results/README.md).

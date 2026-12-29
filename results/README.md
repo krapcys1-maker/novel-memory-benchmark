@@ -41,7 +41,7 @@ The lines between the steps are not sharp, and each book was sorted by another h
 * **Large pieces leave room for fewer.** Our search by meaning uses pieces of about 200 words, so only seven or eight fit. In 16 of its 18 misses in `hotel` the right piece had rank 8 to 18, just below the cut. This is one plain setting, not the best such a search can do. The same holds for the mix, which is therefore not "word search plus something".
 * **Some points are lucky.** A memory that never stored a misleading remark cannot be misled by it. In three questions of `hotel` (Q06, Q44, Q57) the last value equals the first, so an old passage can earn the point. The score counts the answer, not the proof.
 
-This was done by Claude models with the books, the stores and the messages open. About twenty of the cases were checked a second time against the book and the store, and held. No person has checked them.
+This was done by Claude models with the books, the stores and the messages open. About twenty of the cases were checked a second time against the book and the store, and held.
 
 ## How it was run
 
@@ -92,7 +92,7 @@ The rules for judges were made clearer after a first try on the same answers, an
 
 ## Limits of this table
 
-* Three books by one author's plan, written by language models. No person has read them in full or judged the answers.
+* Three books by one author's plan, written by language models.
 * **The wording helps word search in `press`.** By a rough count, the paragraph that decides stands among the first three of a word search in 35 of 49 questions of `press`, in 7 of 36 of `hotel` and in 14 of 46 of `baths` (the rest could not be counted by program). We saw this after the runs and did not change the questions.
 * **28 of the 50 settled questions of `baths` test one thing**, two names. Its column says mostly how a memory copes with that.
 * One small writing model, one reader, two builds. Two builds of one memory differ by up to four points in a book, and the notes by seven. A stronger writing model may change the order.
