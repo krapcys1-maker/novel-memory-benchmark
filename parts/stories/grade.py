@@ -1,4 +1,10 @@
-"""Marks short answers to a story without a model and without a person.
+"""Historical pattern format for short answers, separate from run.py.
+
+In kit 1.2.0 patterns can nominate a value for review. Automatic credit
+additionally requires a complete literal match in the declared order.
+For example, "2 9 6" accepts those three digits in order with spaces.
+A spelling change, sign or extra field can require human review. For exact
+replay of the previous pattern grader, use the earlier kit.
 
     python -m stories.grade rules.json answers.json
 
@@ -54,6 +60,17 @@ def fits(pattern, have):
     return all(not has(p[1:]) if p[0] == "!" else any(map(has, p.split("|"))) for p in pattern.lower().split())
 
 
+def whole(pattern, answer):
+    """Match complete ordered alternatives without discarding signs or qualifiers."""
+    groups = []
+    for token in pattern.casefold().split():
+        if token.startswith("!"):
+            continue  # fits() already checked this exclusion
+        options = [re.escape(option).replace(r"\+", " ") for option in token.split("|")]
+        groups.append("(?:" + "|".join(options) + ")")
+    return bool(groups) and re.fullmatch(" ".join(groups), answer) is not None
+
+
 def mark(rule, answer):
     have, found = words(answer), []
     if any(fits(p, have) for p in rule["right"]):
@@ -62,10 +79,16 @@ def mark(rule, answer):
         found.append("old")
     if ABSTAIN.search(plain(answer)):
         found.append("none")
+    literal = " ".join(answer.casefold().split()).removesuffix(".")
     if not rule["right"]:
-        return "right" if found == ["none"] else "mixed" if "none" in found else "old" if found else "other"
-    if found == ["right"] and HEDGE.search(plain(answer)):
-        return "mixed"
+        if found == ["none"] and literal in {"not known", "unknown"}:
+            return "right"
+        return "mixed" if "none" in found else "old" if found else "other"
+    if found == ["right"]:
+        if HEDGE.search(plain(answer)) or not any(
+            fits(p, have) and whole(p, literal) for p in rule["right"]
+        ):
+            return "mixed"
     return "other" if not found else found[0] if len(found) == 1 else "mixed"
 
 

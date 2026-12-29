@@ -72,9 +72,9 @@ class Kit(unittest.TestCase):
             for j in ("good", "wrong"): go("judge.py", "ask", J, j, R[-1], "--", *PY, self.T / "no2.py", j)
             go("judge.py", "settle", J, "good", "wrong", R[-1], ok=False)
             with open(J / "differ.tsv", encoding="utf-8-sig", newline="") as fd: lines = list(csv.reader(fd, "excel-tab"))
-            with open(J / "settled.tsv", "w", encoding="utf-8-sig", newline="") as fd: csv.writer(fd, "excel-tab").writerows([lines[0]] + [[l[0], l[1] or "refusal", *l[2:]] for l in lines[1:]])
+            with open(J / "settled.tsv", "w", encoding="utf-8-sig", newline="") as fd: csv.writer(fd, "excel-tab").writerows([lines[0]] + [[l[0], l[1] or ("wrong" if run.bare(l[5]) == "not known" else "refusal"), *l[2:]] for l in lines[1:]])
             go("judge.py", "settle", J, "good", "wrong", R[-1])
-        self.assertIn("0 of these are still open", go("judge.py", "settle", J, "good", "wrong", *R)); self.assertEqual({m["state"] for m in run.get(self.T / "h0/readings/r/marks.json") if m["kind"] == "not in the book" and m["by"] == "judge"}, {"good"})
+        self.assertIn("0 of these are still open", go("judge.py", "settle", J, "good", "wrong", *R)); self.assertEqual({m["state"] for m in run.get(self.T / "h0/readings/r/marks.json") if m["kind"] == "not in the book" and m["by"] == "judge"}, {"wrong"})
 
     def test_the_key_takes_no_point_it_is_not_sure_about(self):
         """Right answers that also name a former value, or say the right one in other words: a judge must decide."""

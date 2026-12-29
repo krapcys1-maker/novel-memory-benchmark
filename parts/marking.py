@@ -1,4 +1,4 @@
-"""New marks for short answers. Frozen before the first answer of this study. The old stories/grade.py is untouched.
+"""First pass for short answers. run.py applies the remaining checks before awarding a point.
 
 States: good, stale, wrong, refusal, unreadable, read.
 "read" is for the judges: it is never counted as good until they have read it beside the passages.

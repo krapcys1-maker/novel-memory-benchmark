@@ -229,6 +229,8 @@ def mark(out, name):
         for n, l in enumerate(lines[1:], 2):
             if not any(l) or len(l) > 1 and not l[1].strip(): continue
             need(len(l) >= 5 and l[0] in ask and l[1].strip() in STATES, f"decisions.tsv, line {n}: the decision is one of " + ", ".join(STATES)); need(l[0] not in person, f"decisions.tsv, line {n}: {l[0]} is there twice"); need([flat(bare(x)) for x in l[2:5]] == [flat(plain(x)) for x in (ask[l[0]], key["questions"][l[0]]["answer"], said[l[0]])], f"decisions.tsv, line {n}: this decision was made about another question or answer"); person[l[0]] = l[1].strip(); reasons[l[0]] = bare(l[lines[0].index("reason")]) if "reason" in lines[0] and len(l) > lines[0].index("reason") else ""
+            need(person[l[0]] != "refusal" or key["questions"][l[0]]["answer"] != "not known",
+                 f"decisions.tsv, line {n}: the story has no answer. Use good for a clear non-answer or wrong for a proposed value")
             was = first[l[0]]["state"]; need(was != "unreadable", f"decisions.tsv, line {n}: {l[0]} is unreadable and stays so"); need(was in ("read", person[l[0]]) or reasons[l[0]], f"decisions.tsv, line {n}: {l[0]} overrules the program ({was}). Say why in the last column, reason")
     marks, counts, lines = [], collections.defaultdict(collections.Counter), []
     for l, m in first.items():

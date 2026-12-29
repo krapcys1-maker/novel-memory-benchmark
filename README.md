@@ -6,7 +6,7 @@ A memory system reads a whole novel once, chapter by chapter, about 100,000 word
 
 So this measures what an assistant with a memory needs most: the **present** state, not just something similar that was said once.
 
-**Kit 1.1.0** separates two excerpts in Hotel Q06. The ranking below predates that correction. [Which inputs changed and how to reproduce the original table](docs/VERSIONS.md).
+**Kit 1.2.0** requires an explicit decision when the story has no answer and a judge votes `refusal`. A person reviews answers over 4,000 characters in full. The ranking below predates both this change and the Hotel Q06 excerpt correction in 1.1.0. [Which files changed and how to reproduce the original table](docs/VERSIONS.md).
 
 ## Ranking, 29 December 2026
 

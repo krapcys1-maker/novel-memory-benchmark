@@ -144,7 +144,7 @@ def check_rules(book, rules):
 
 
 def decision(mode, rule, answer):
-    """Replay an exposed grader, or route all unfamiliar forms to a person."""
+    """Use the legacy pattern format or the review format for exact short forms."""
     if mode == "legacy":
         return grade.mark(rule, answer)
     if mode != "review":
