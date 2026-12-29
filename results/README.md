@@ -2,6 +2,8 @@
 
 Edition `wrong` of all three books. Everything was run by the author of the benchmark.
 
+These are the original results, before the Hotel Q06 excerpt correction in kit 1.1.0. The stored messages, marks and table remain unchanged. [Reproduce the table or recover earlier inputs](../docs/VERSIONS.md).
+
 <!-- TABLE -->
 | Place | Memory | Right, mean of the books | 95 of 100 | baths, of 50 | hotel, of 44 | press, of 49 | late remark, of 42 | one name, of 10 | two names, of 28 | not in the book, of 32 |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|

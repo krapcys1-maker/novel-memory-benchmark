@@ -3,17 +3,29 @@
   python rank.py add   STATES.tsv "ENTRY" OUT/NAME [OUT/NAME ...]      adds marked readings of one entry (one book each; the same number in every book)
   python rank.py table STATES.tsv [BOOK ...]                             prints the table, of these books only if any are named
 
-STATES.tsv has one line for each entry, book, reading and question: no question, no answer, only its label, its kind and the state. `add` takes only readings that `judge.py settle` has finished.
+STATES.tsv has one line per entry, book, reading and question. New tables include the kit digest from run.json. Older tables can still be displayed. Use the original kit to extend one. `add` takes only readings that `judge.py settle` has finished.
 Place = 1 + how many entries are clearly better. Clearly better means: the questions of each book are drawn again 10,000 times, and at least 97.5 of 100 draws must give the same sign for the difference of the mean over the books.
 Two entries with different places need not differ clearly from each other; the last line of the output names every clear difference. Questions about one book share people and events, so the ranges may be too narrow; they do not cover other books, other builds of a memory or another reader. Entries whose name starts with "(" are limits, not competitors, and get no place."""
-import collections, csv, random, sys
+import collections, csv, random, re, sys
 from pathlib import Path
 HEAD = ["entry", "book", "edition", "reading", "answers", "label", "kind", "state"]; STATES = {"good", "stale", "wrong", "refusal", "unreadable"}; APART = ("not in the book", "kept apart (disputed)"); SIZE = {"hotel": 52, "press": 62, "baths": 62}      # questions of each book
+VERSIONED = HEAD + ["kit"]
+
+
 def load(path):
     """Reads the file and stops at everything that would make a comparison unfair."""
-    with open(path, encoding="utf8", newline="") as fd: rows = list(csv.DictReader(fd, delimiter="\t"))
+    with open(path, encoding="utf8", newline="") as fd:
+        reader = csv.DictReader(fd, delimiter="\t")
+        header = reader.fieldnames
+        rows = list(reader)
     def need(ok, text): ok or sys.exit("STOPPED: " + text)
-    need(rows and all(list(r) == HEAD and None not in r.values() for r in rows), f"{path}: the columns are " + ", ".join(HEAD)); need(all(r["state"] in STATES for r in rows), "a state that does not exist")
+    need(header in (HEAD, VERSIONED) and rows and all(list(r) == header and None not in r.values() for r in rows),
+         f"{path}: expected " + ", ".join(HEAD) + " and optionally kit")
+    if header == VERSIONED:
+        kits = {r["kit"] for r in rows}
+        need(len(kits) == 1, "readings from different kits cannot share a table")
+        need(re.fullmatch(r"[a-f0-9]{64}", rows[0]["kit"]), "invalid kit digest")
+    need(all(r["state"] in STATES for r in rows), "a state that does not exist")
     need(len({r["edition"] for r in rows}) == 1, "readings of different editions cannot stand in one table"); seen = collections.Counter((r["entry"], r["book"], r["reading"], r["label"]) for r in rows); need(max(seen.values()) == 1, f"twice: {seen.most_common(1)[0][0]}")
     asked, kinds, files = {}, {}, collections.defaultdict(set)
     for r in rows: asked.setdefault((r["book"], r["entry"], r["reading"]), set()).add(r["label"]); need(kinds.setdefault((r["book"], r["label"]), r["kind"]) == r["kind"], f"{r['book']} {r['label']} has two kinds"); files[r["answers"]].add((r["entry"], r["book"], r["reading"]))
@@ -24,13 +36,29 @@ def load(path):
 
 def add(path, entry, readings):
     import run; run.need(entry.strip() and not any(c in entry for c in "\t\n|"), "a simple name for the entry"); rows = load(path) if Path(path).exists() else []; run.need(all(r["entry"] != entry for r in rows), f"{entry} is there already"); n = collections.Counter()
+    kit = run.check()
+    if rows:
+        run.need("kit" in rows[0], "the table has no kit digest. Start a new table or use the original release")
+        run.need(rows[0]["kit"] == kit, "the table belongs to another kit")
     for r in readings:
-        base, name = Path(r).parent, Path(r).name; base = base.parent if base.name == "readings" else base; book = run.get(base / "run.json")["book"]; place = base / "readings" / name; edition = run.get(base / "run.json")["edition"].split(",")[0]; edition = edition if edition in run.EDITIONS else "wrong"; marks = run.get(place / "marks.json"); n[book] += 1; left = [m["label"] for m in marks if m["state"] == "read"]; run.need(not left, f"{r}: {len(left)} answers are not decided"); sha = lambda f: run.sha((place / f).read_bytes()); judged = run.get(place / "judged.json") if (place / "judged.json").exists() else {}
+        base, name = Path(r).parent, Path(r).name
+        base = base.parent if base.name == "readings" else base
+        receipt, _, place = run.opened(base, name)
+        run.need(receipt["kit"] == kit, "the kit changed while adding readings")
+        book = receipt["book"]
+        edition = receipt["edition"].split(",")[0]
+        edition = edition if edition in run.EDITIONS else "wrong"
+        marks = run.get(place / "marks.json")
+        n[book] += 1
+        left = [m["label"] for m in marks if m["state"] == "read"]
+        run.need(not left, f"{r}: {len(left)} answers are not decided")
+        sha = lambda f: run.sha((place / f).read_bytes())
+        judged = run.get(place / "judged.json") if (place / "judged.json").exists() else {}
         run.need(judged and judged.get("answers") == sha("answers.jsonl") and judged["decisions"] == sha("decisions.tsv") and judged.get("marks") == sha("marks.json"), f"{r}: judge.py settle has not finished this reading, or something was changed afterwards (run settle also when nothing is open; then it needs no judges)")
-        rows += [dict(entry=entry, book=book, edition=edition, reading=str(n[book]), answers=run.sha(f"{base.resolve().name}/{name} {sha('answers.jsonl')}".encode())[:16], label=m["label"], kind=m["kind"], state=m["state"]) for m in marks]
+        rows += [dict(entry=entry, book=book, edition=edition, reading=str(n[book]), answers=run.sha(f"{base.resolve().name}/{name} {sha('answers.jsonl')}".encode())[:16], label=m["label"], kind=m["kind"], state=m["state"], kit=kit) for m in marks]
     run.need(len(set(n.values())) == 1, f"not the same number of readings in every book: {dict(n)}")
     new = Path(str(path) + ".new")
-    with open(new, "w", encoding="utf8", newline="") as fd: w = csv.DictWriter(fd, HEAD, delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(rows)
+    with open(new, "w", encoding="utf8", newline="") as fd: w = csv.DictWriter(fd, VERSIONED, delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(rows)
     try: load(new); new.replace(path)                                              # the old table stays if the new one is not fair
     finally: new.unlink(missing_ok=True)
 

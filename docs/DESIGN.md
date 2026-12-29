@@ -19,6 +19,14 @@
 
 **The same frame for everyone.** The reader gets the same short instruction, the question and the material. The label is always Q01, so it tells nothing.
 
+## Order within a chapter
+
+The memory interface accepts a chapter number and text. First the kit spends the token budget in retrieval order. It then groups retained items by ascending chapter number, preserving retrieval order inside each chapter. Both `run.py memory` and `isolated.py` do this. Even the word search sends text, so a later passage can precede an earlier one from the same chapter.
+
+The internal `display.render(..., "passages", ...)` helper takes explicit source positions. It selects by rank and displays retained ranges by chapter and starting position. A paraphrase may have no single position, and the same words may occur twice. The plug-in protocol has no offset field. A future option for position-aware quotation would need separate versioning and verified source ranges.
+
+The reader check `run.py passages` uses preselected excerpts in their supplied order. Each chapter heading starts a new excerpt, even when two consecutive headings have the same date and chapter number. Text may be omitted between excerpts.
+
 ## How the books were made
 
 Language models wrote them in 2026 under a plan by one author, chapter by chapter. Then models of two makers (Claude and GPT) looked for contradictions and answered the questions from the full text without the key. Faults found that way were mended before the first run. One question of `press` stays disputed and is not counted.

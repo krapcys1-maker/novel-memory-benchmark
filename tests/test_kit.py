@@ -106,6 +106,45 @@ class Kit(unittest.TestCase):
     def test_nothing_open_needs_no_judge(self):
         out = self.T / "none"; go("run.py", "guess", out, "press"); go("run.py", "read", out, "r", "--", *PY, "readers/refusing.py"); go("run.py", "mark", out, "r"); R = f"{out.as_posix()}/r"; go("judge.py", "settle", self.T / "nobody", "one", "two", R); go("rank.py", "add", self.T / "n.tsv", "Refusing", R)
 
+    def test_table_versions(self):
+        out = self.T / "versioned"
+        reading = out / "first"
+        table = self.T / "versioned.tsv"
+        go("run.py", "guess", out, "hotel")
+        go("run.py", "read", out, "first", "--", *PY, "readers/refusing.py")
+        go("judge.py", "settle", self.T / "version-judges", "first", "second", reading)
+        go("rank.py", "add", table, "Refusing", reading)
+        kit = run.check()
+        other = "0" * 64
+        self.assertEqual({row["kit"] for row in rank.load(table)}, {kit})
+        original = table.read_bytes()
+        lines = original.decode().splitlines()
+        old = self.T / "old.tsv"
+        old.write_bytes(("\n".join(line.rsplit("\t", 1)[0] for line in lines) + "\n").encode())
+        self.assertEqual(go("rank.py", "table", old), go("rank.py", "table", table))
+        before = old.read_bytes()
+        self.assertIn("no kit digest", go("rank.py", "add", old, "More", reading, ok=False))
+        self.assertEqual(old.read_bytes(), before)
+
+        mixed = self.T / "mixed.tsv"
+        for value in (other, "", "bad"):
+            mixed.write_bytes(original.replace(kit.encode(), value.encode(), 1))
+            self.assertIn("STOPPED", go("rank.py", "table", mixed, ok=False))
+        mixed.write_bytes(original.replace(kit.encode(), b"bad"))
+        self.assertIn("invalid kit digest", go("rank.py", "table", mixed, ok=False))
+        mixed.write_bytes(original.replace(kit.encode(), other.encode()))
+        before = mixed.read_bytes()
+        self.assertIn("another kit", go("rank.py", "add", mixed, "More", reading, ok=False))
+        self.assertEqual(mixed.read_bytes(), before)
+
+        receipt = out / "run.json"
+        receipt.write_bytes(receipt.read_bytes().replace(kit.encode(), other.encode()))
+        self.assertIn("another kit", go("rank.py", "add", table, "More", reading, ok=False))
+        self.assertEqual(table.read_bytes(), original)
+        new = self.T / "foreign.tsv"
+        self.assertIn("another kit", go("rank.py", "add", new, "More", reading, ok=False))
+        self.assertFalse(new.exists())
+
     def test_a_memory_that_breaks_the_rules_is_stopped(self):
         for n, body in enumerate(('print("hello", flush=True)', 'import sys; sys.stdin.readline()', 'import sys\nfor l in sys.stdin: print(\'{"ok": true}\' if "ask" not in l[:12] else \'{"items": [{"chapter": 31, "text": "x"}]}\', flush=True)')):
             p = self.T / f"bad{n}.py"; p.write_text(body, encoding="utf8"); self.assertIn("STOPPED", go("run.py", "memory", self.T / f"bad{n}", run.BOOKS[0], "wrong", "--", *PY, p, ok=False))

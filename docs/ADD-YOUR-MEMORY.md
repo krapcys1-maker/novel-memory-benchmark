@@ -34,21 +34,21 @@ python judge.py ask judged two out/mine/first out/mine-hotel/first -- python rea
 python judge.py third judged last one two out/mine/first out/mine-hotel/first -- python readers/openai_compatible.py THIRD-MODEL
 ```
 
-Then put it beside the published ones, on the two public books:
+Start a fresh table for this kit. Use a new entry name and the same two books when adding another memory.
 
 ```sh
-python -c "import shutil; shutil.copy('results/states.tsv', 'out/states.tsv')"
 python rank.py add out/states.tsv "My memory" out/mine/first out/mine-hotel/first
 python rank.py table out/states.tsv hotel press
 ```
 
-The published memories were read by GPT-6.3 Astra. With another reader, let it read them too: what each memory showed is in `results/messages/`.
+Keep the reader and judges fixed across entries. The published table predates kit 1.1.0. To work with that table, use [the earlier kit](VERSIONS.md). The published memories were read by GPT-6.3 Astra. You can inspect their original messages in `results/messages/`.
 
 ## Rules
 
 * The questions come only after `finish`. Keep nothing from one question for the next: questions of one book can tell about each other. `run.py` cannot check this; `isolated.py` prevents it.
 * An item is a passage or a note in your own words. A note may already be the answer. It may not give the reader orders. You can see what was shown in `messages.json`.
 * Items are taken best first until 2,000 tokens are full. The one that no longer fits is cut at a space and marked `[cut]`, or left out if fewer than seven words remain. Nothing after it is shown. Then everything is shown in the order of the chapters, each with its date.
+* Within a chapter, items keep the order in which you returned them. This applies even to exact quotations. If you send the later event first, the reader sees it first. [How ordering works](DESIGN.md#order-within-a-chapter).
 * An empty list is allowed. The reader then sees that there is nothing.
 * One chapter or answer may take 15 minutes; `--wait SECONDS` before `--` allows more.
 * Say what your memory uses: model, settings, version. The command and the digests of the files named in it are saved in `run.json`.

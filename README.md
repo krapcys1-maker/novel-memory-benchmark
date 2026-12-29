@@ -6,6 +6,8 @@ A memory system reads a whole novel once, chapter by chapter, about 100,000 word
 
 So this measures what an assistant with a memory needs most: the **present** state, not just something similar that was said once.
 
+**Kit 1.1.0** separates two excerpts in Hotel Q06. The ranking below predates that correction. [Which inputs changed and how to reproduce the original table](docs/VERSIONS.md).
+
 ## Ranking, 29 December 2026
 
 <!-- TABLE -->
@@ -123,7 +125,7 @@ python run.py memory out/mem0 press wrong --wait 21600 -- python engines/mem0_os
 | `engines/mem0_oss.py` | [Mem0](https://github.com/mem0ai/mem0), the open library | a model, `pip install mem0ai==2.0.18 sentence-transformers fastembed qdrant-client` |
 | `engines/hindsight.py` | [Hindsight](https://github.com/vectorize-io/hindsight), the open server | a model, Docker |
 
-**Add your own:** copy `engines/words.py`. It is short: one JSON line in, one JSON line out. [How to, and how to compare it with this ranking](docs/ADD-YOUR-MEMORY.md).
+**Add your own** by copying `engines/words.py`. It reads and writes one JSON line at a time. [How to compare memories on the same kit](docs/ADD-YOUR-MEMORY.md).
 
 ## The books
 
