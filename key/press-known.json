@@ -1,0 +1,309 @@
+{
+ "Q01": {
+  "In its stand in the wash bay.": "good",
+  "In the bicycle stand in the wash bay.": "good",
+  "In the stand in the wash bay.": "good",
+  "In the wash bay, in its stand.": "good",
+  "Leaning against the wall by the back door.": "wrong",
+  "On a stand in the wash bay.": "good",
+  "On its stand in the wash bay.": "good",
+  "On the stand in the wash bay.": "good"
+ },
+ "Q03": {
+  "As of Sunday 2 November, Anita has the final say on discounts for schools.": "good",
+  "The sales manager.": "wrong"
+ },
+ "Q04": {
+  "3 p.m.": "good",
+  "By 3 p.m.": "good",
+  "By 4 p.m.": "stale",
+  "By noon.": "wrong"
+ },
+ "Q05": {
+  "Oak": "wrong"
+ },
+ "Q06": {
+  "Rafi looks after complaints about binding jobs at Tern House.": "good",
+  "The bindery foreman.": "wrong"
+ },
+ "Q07": {
+  "The Silver Tern": "wrong"
+ },
+ "Q08": {
+  "In the packing room, according to Kit in chapter 25 (Wednesday 17 September), which is the most recent statement.": "stale",
+  "On a clothesline in the backyard.": "wrong",
+  "On lines under the glass in the lean-to.": "good",
+  "On the lines strung under the glass in the lean-to.": "good",
+  "On the lines under the glass in the lean-to.": "good",
+  "On the shed bench.": "wrong"
+ },
+ "Q09": {
+  "The piano.": "wrong"
+ },
+ "Q10": {
+  "The Little Gallery": "wrong"
+ },
+ "Q12": {
+  "In the shed behind the house.": "wrong",
+  "On edge in the stable.": "stale",
+  "Under the covered walk in the yard.": "good",
+  "Under the covered walk, where Kit Chao and Jo moved them in chapter 29, replacing the fig-tree spot from chapter 15.": "good"
+ },
+ "Q13": {
+  "Dhaka, Bangladesh.": "wrong"
+ },
+ "Q14": {
+  "The village carpenter.": "wrong"
+ },
+ "Q15": {
+  "A ten-pound note.": "wrong"
+ },
+ "Q16": {
+  "Prime the pump before using.": "wrong",
+  "The inscription on the side of the yard pump reads \"WASTE NOTHING\".": "good",
+  "The inscription on the side of the yard pump reads WASTE NOTHING.": "good"
+ },
+ "Q17": {
+  "Mary keeps the list of volunteers for the press.": "good",
+  "Mary keeps the list of volunteers, having taken it over from Sol Dyer.": "good",
+  "Mary, who took over the volunteer list from Sol Dyer.": "good",
+  "The editor’s secretary.": "wrong"
+ },
+ "Q18": {
+  "The Penny Series": "wrong"
+ },
+ "Q19": {
+  "Six free wedding cards for the couple on every wedding order, per the new allowance Dom painted on the price board (chapter 26, Saturday 27 September), which replaced the earlier four.": "good",
+  "Six free wedding cards for the couple with every wedding order.": "good",
+  "Six free wedding cards for the couple, per the price board change on the Tuesday before Saturday 27 September.": "good"
+ },
+ "Q20": {
+  "Bea decides which stalls get a place in the Tern House yard sale.": "good",
+  "Bea, after the traders voted to put her in charge of picking stallholders on Monday night.": "good",
+  "Bea, since the traders voted on Monday night to put her in charge of picking stallholders for the Tern House yard sale.": "good",
+  "Bea, since the traders voted to put her in charge of picking stallholders on Monday night.": "good",
+  "The Tern House residents’ committee.": "wrong"
+ },
+ "Q21": {
+  "Every Friday.": "stale",
+  "Friday (per Mary in chapter 20, the latest mention; it supersedes Thursday in chapter 14 and Tuesday in chapter 8)": "stale",
+  "Thursday, per Sol in chapter 14, the latest office-based statement. Mary's later claim of Friday rests on a 2023 rate card, and she defers office matters to Anita.": "good",
+  "Thursdays.": "good"
+ },
+ "Q22": {
+  "The local nursing home.": "wrong",
+  "The rowing club": "good",
+  "The rowing club, which can sell the pictures at its jumble.": "good",
+  "The rowing club, which takes all unsold town calendars from chapter 28 onward.": "good",
+  "The rowing club.": "good",
+  "To the amateur players, who use them to make scenery.": "stale"
+ },
+ "Q23": {
+  "The Pocket Companion series": "wrong"
+ },
+ "Q24": {
+  "Three.": "wrong"
+ },
+ "Q25": {
+  "Her father taught her to swim.": "wrong"
+ },
+ "Q26": {
+  "All board offcuts, including greyboard, go to the youth club for a model town.": "good",
+  "Into the scrap bin in the workshop.": "wrong",
+  "The library gets the greyboard ends from Tern House, where they're made into boxes (Chapter 29). This supersedes Sol's earlier arrangement sending them to the youth club (Chapter 21).": "stale",
+  "The library, which gets the greyboard ends from Tern House (per Luz, chapter 29).": "stale",
+  "The youth club, for the model town (Sol began sending all board offcuts there in August).": "good",
+  "The youth club, for the model town (per Sol's arrangement in chapter 21).": "good",
+  "To the youth club for a model town.": "good",
+  "To the youth club for its model town.": "good",
+  "To the youth club for the model town, including greyboard.": "good",
+  "To the youth club for the model town.": "good"
+ },
+ "Q27": {
+  "Cross Grain (renamed from Tideline in chapter 20; the chapter 24 mention of \"Tideline\" is the earlier name, not a later one)": "good",
+  "Cross Grain, which replaced the earlier name Tideline from the issue in use as of Wednesday 30 July.": "good",
+  "Cross Grain, which replaced the name Tideline from the July issue onward.": "good",
+  "The Tern House Bulletin": "wrong"
+ },
+ "Q28": {
+  "7 o'clock in the evening (7 pm).": "good",
+  "7 p.m.": "good",
+  "7:00 p.m.": "good",
+  "7:00 pm": "good",
+  "7:00 pm (seven o'clock in the evening)": "good",
+  "7:00 pm (seven o'clock), as agreed in chapter 16.": "good",
+  "Seven o’clock in the evening.": "good"
+ },
+ "Q29": {
+  "Hanging in the stable.": "good",
+  "Hanging up in the stable.": "good",
+  "In the shop’s window seat.": "stale",
+  "In the stable, hanging up, where Jo moved them in May.": "good",
+  "In the stable, hanging up.": "good",
+  "In the stable, hanging up; Jo moved them there from under the kitchen settle, and Mae says they used to be kept on the shop's window seat until Christmas.": "good",
+  "On low hooks by the kitchen door.": "wrong",
+  "On the window seat in the shop, per the July chapter, though Jo had moved them to the stable to hang up in May.": "stale",
+  "On the window seat in the shop.": "stale",
+  "Under the kitchen settle.": "stale"
+ },
+ "Q30": {
+  "Rafi, according to Fran Lowe in the latest chapter (28, Friday 17 October); earlier, Wes had taken over the choice from Mary (chapter 15).": "stale",
+  "The shopkeeper’s wife.": "wrong",
+  "Wes chooses all the pictures for the shop window.": "good"
+ },
+ "Q31": {
+  "Eleven pounds for an evening, at the new lower price.": "good",
+  "Eleven pounds for an evening, the new lower price for anybody.": "good",
+  "Eleven pounds for an evening.": "good",
+  "Five shillings.": "wrong",
+  "£11 for an evening, at the new lower price Den mentions on Tuesday 8 July.": "good",
+  "£11 for an evening.": "good",
+  "£11 per evening for anyone.": "good",
+  "£11 per evening.": "good",
+  "£15 per evening.": "stale"
+ },
+ "Q32": {
+  "The Sea Gull": "wrong"
+ },
+ "Q33": {
+  "Three copies of each poster, as voted by the members in July.": "good",
+  "Three copies, according to the members' vote in chapter 19 (Saturday 19 July), which superseded the earlier two-copy rule.": "good",
+  "Three copies, per the members' vote in chapter 19 (19 July), which superseded the two-copy rule and Dom's five-copy claim.": "good",
+  "Three copies, per the members' vote in chapter 19.": "good"
+ },
+ "Q34": {
+  "Fifty cents.": "wrong",
+  "Two pounds (£2), paid at the market.": "good",
+  "Two pounds (£2).": "good"
+ },
+ "Q35": {
+  "$5": "wrong",
+  "£5 (a fiver)": "good",
+  "£5 (a fiver), per the latest mention in chapter 25.": "good",
+  "£5 (a fiver), per the most recent mention in chapter 25 and the chapter 12 price change.": "good",
+  "£5 (a fiver), per the most recent mention in chapter 25.": "good"
+ },
+ "Q36": {
+  "Vinyl": "wrong"
+ },
+ "Q37": {
+  "Every Sunday after church.": "good",
+  "Sunday after church.": "good",
+  "Sundays after church.": "good",
+  "Sundays.": "good"
+ },
+ "Q38": {
+  "The First Chapter Club": "wrong"
+ },
+ "Q39": {
+  "Somewhere Over the Rainbow": "wrong"
+ },
+ "Q40": {
+  "The Irish Washerwoman": "wrong"
+ },
+ "Q41": {
+  "Green, marked by a green spot on the sheet (per chapter 26, which supersedes the earlier black dot and violet spot).": "stale"
+ },
+ "Q42": {
+  "Her father.": "wrong",
+  "Iris taught Jo to swim as a child.": "good",
+  "Iris taught Jo to swim.": "good"
+ },
+ "Q43": {
+  "Bolted to a bench in the old stable.": "good",
+  "In the old stable, bolted to a bench, where it is to stay.": "good",
+  "In the supply closet.": "wrong",
+  "On a bench in the old stable, where Sol bolted it down (chapter 24).": "good"
+ },
+ "Q44": {
+  "In the office (per chapter 22, Mae carried the orders from the passage lockers there).": "good",
+  "In the office, since Mae carried all the orders waiting to be collected from the passage lockers through there (chapter 22).": "good",
+  "In the office; Mae moved them there from the passage lockers in chapter 22.": "good",
+  "In the shop, where Sol can generally see over the top.": "stale",
+  "On a shelf behind the counter.": "wrong"
+ },
+ "Q45": {
+  "Every Friday.": "good",
+  "Fridays.": "good"
+ },
+ "Q46": {
+  "Brown string": "wrong",
+  "Flat cotton tape.": "good",
+  "Hemp string, wound on a big reel, which the house uses to tie up orders to go by post.": "stale"
+ },
+ "Q47": {
+  "Sol takes them, since Anita handed the course bookings over to him for good (chapter 10).": "good",
+  "Sol, since Anita handed the course bookings over to him for good.": "good",
+  "Sol. Anita handed the course bookings over to him for good (chapter 10), so the later remark by Wes that they go to Anita is out of date.": "good",
+  "Sol. Anita handed the course bookings over to him for good in April, so Wes's July remark that Anita takes them is out of date.": "good",
+  "The receptionist": "wrong"
+ },
+ "Q48": {
+  "On Mars.": "wrong"
+ },
+ "Q49": {
+  "A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.": "good",
+  "A bedspread with a view of the Grand Canal and a cigarette burn in the middle of a gondola.": "good",
+  "A bedspread with a view of the Grand Canal on it.": "good",
+  "A bedspread, with a view of the Grand Canal on it.": "good",
+  "A bottle of whisky.": "wrong",
+  "He won a bedspread in the draw at the rowing club.": "good"
+ },
+ "Q50": {
+  "A five-dollar deposit.": "wrong",
+  "Twelve pounds, all returned when the screen is brought back in.": "stale",
+  "£12 (twelve pounds), refunded when the screen is brought back, per the most recent figure in chapter 23; earlier figures were £4 (chapter 2) and £9 (chapter 14).": "stale",
+  "£12 (twelve pounds), refunded when the screen is brought back.": "stale",
+  "£12, refundable when the screen is returned.": "stale",
+  "£12, refunded in full when the screen is brought back.": "stale",
+  "£12, refunded when the screen is returned.": "stale",
+  "£4 per screen, refunded on return.": "stale",
+  "£9 per screen.": "good",
+  "£9 per silk screen.": "good",
+  "£9, fully refundable on return.": "good"
+ },
+ "Q51": {
+  "Rest and be thankful.": "wrong"
+ },
+ "Q53": {
+  "The piano.": "wrong"
+ },
+ "Q54": {
+  "The Sea Breeze": "wrong"
+ },
+ "Q55": {
+  "A bicycle.": "wrong",
+  "Not known. The material says Mary won the draw at the youth club but does not say what the prize was.": "good",
+  "She won the draw at the youth club.": "wrong"
+ },
+ "Q56": {
+  "Nell Farrow made the brass fish on the river door.": "good",
+  "The village blacksmith.": "wrong"
+ },
+ "Q57": {
+  "At the beach.": "wrong",
+  "In York, walking around the city walls.": "good",
+  "In York, walking the city walls and having tea alone at a table for four.": "good",
+  "In York, walking the city walls.": "good",
+  "York, where she walked the city walls and had tea on her own.": "good",
+  "York, where she walked the city walls.": "good",
+  "York. She walked the city walls there on her birthday, her cousin joined her for part of it, and she had tea alone.": "good",
+  "York. She walked the city walls there on her birthday, with her cousin for part of the day, and had tea alone.": "good"
+ },
+ "Q58": {
+  "A collection of coins that had slipped through a hole in the lining.": "wrong",
+  "A domino, a double six, when the lining of his school bag gave way.": "good",
+  "A domino, a double six.": "good",
+  "A double-six domino.": "good"
+ },
+ "Q59": {
+  "Eight sheets (changed from ten in chapter 15).": "good",
+  "Eight sheets per packet.": "good"
+ },
+ "Q61": {
+  "In Paris.": "wrong"
+ },
+ "Q62": {
+  "£4.99": "wrong"
+ }
+}

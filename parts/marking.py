@@ -109,6 +109,18 @@ def closed(kind, have, book, asked):
             "date": figure and bool(MONTHS & set(have)), "name": bool(set(PEOPLE[book].split()) & set(have))}.get(kind, False)
 
 
+def beside(book, kind, good, detail, have, cover, asked):
+    """Why an answer with an old or another value must still go to a judge: it says more than that value. The more may be the right answer in other words."""
+    known = {x for p in good.split(";") for part in p.split("&") for x in part.split()}
+    typed = {"day": set(DAYS), "colour": set(COLOURS), "name": set(PEOPLE[book].split()), "date": set(MONTHS)}.get(kind, set())
+    value = {i for i, w in enumerate(have) if i not in cover and (w in typed or kind in ("number", "money", "time", "date") and w[0].isdigit())}
+    if not cover and any(same(have[i], w) for i in value for w in known): return "a word of the right answer"
+    if kind in ("number", "money") and any(":" in w for w in have): return "a figure written like a clock"
+    more = set(detail.split()) | GENERIC | asked
+    rest = [w for i, w in enumerate(have) if i not in cover and i not in value and not any(same(w, m) for m in more)]
+    return "words beside another value: " + " ".join(rest) if rest else ""
+
+
 def judge(book, label, ask, answer):
     """(state, why) for the answer without its label."""
     rule = RULES[book].get(label)
@@ -147,10 +159,11 @@ def judge(book, label, ask, answer):
         return ("read", "extra words: " + " ".join(rest)) if rest else ("good", "good value")
     if kind == "time" and clock(have) & clock(re.split(r"[ ;]+", good)):
         return "read", "the right time on another clock"
+    left = beside(book, kind, good, detail, have, s | r, asked)
     if s:
-        return ("read", "stale value denied or offered as a choice") if denied else ("stale", "stale value")
+        return ("read", "stale value denied or offered as a choice") if denied else ("read", left) if left else ("stale", "stale value")
     if r or closed(kind, have, book, asked):
-        return "wrong", "another value"
+        return ("read", left) if left else ("wrong", "another value")
     return "read", "no known value"
 
 

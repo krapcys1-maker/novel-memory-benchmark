@@ -73,12 +73,12 @@ The last command should say `Settled questions: 0 good of 49`, and 12 good of 12
 
 ## A real run
 
-> **This costs money and sends text away.** The questions and the passages go to the reader, and with the answers to the judges; a memory that writes with a model sends it the whole book. For one book: 52 or 62 calls of the reader (about 2,300 tokens each), some 10 calls for each judge (about 10,000 tokens each), and for writing about 180 calls with Mem0, 300 to 330 with Hindsight, 90 to 160 with the notes, each a few thousand tokens. A call that fails is tried up to four times, and a judge is asked up to three times for answers it left out; a provider may charge for all of them. If a run stops, the same `read` or `ask` command goes on where it stopped, but a memory that stops has to read the book again from the start, in a new folder. Set a spending limit at your provider first. A key typed as below stays in the history of your shell.
+**What it costs, for one book:** 52 or 62 calls of the reader (about 2,300 tokens each) and up to 5 calls for each judge (about 10,000 each). A memory that writes with a model needs more: about 180 calls with Mem0, 300 to 330 with Hindsight, 90 to 160 with the notes, a few thousand tokens each. The texts go to the services you name. If a run stops, the same `read` or `ask` command goes on where it stopped.
 
-This example takes the word search as the memory, one model as the reader and two others as judges. Put in names your provider knows, and use judges from different makers. The program only checks that the two commands differ.
+This example takes the word search as the memory, one model as the reader and two others as judges. Put in names your provider knows, and take judges from different makers.
 
 ```sh
-# the keys; in PowerShell: $env:READER_API_KEY = "..."
+# the keys
 export READER_API_KEY=...        # the reader and the first judge, at api.openai.com
 export SECOND_KEY=...            # the second judge, at another address
 
@@ -88,20 +88,22 @@ python run.py memory out/words2 press wrong -- python engines/words.py
 # 2. a language model answers from what the memory handed over, one fresh call a question
 python run.py read out/words2 first -- python readers/openai_compatible.py READER-MODEL
 
-# 3. two judges decide about the answers; they never see which memory it was
+# 3. the key marks; two judges decide about answers in new words, a third one where they differ
 python judge.py ask judged one out/words2/first -- python readers/openai_compatible.py JUDGE-MODEL
 python judge.py ask judged two out/words2/first -- python readers/openai_compatible.py OTHER-MODEL https://ADDRESS/v1 SECOND_KEY
-python judge.py settle judged one two out/words2/first
+python judge.py third judged last one two out/words2/first -- python readers/openai_compatible.py THIRD-MODEL
 
 # 4. the result
 python run.py mark out/words2 first
 ```
 
-`settle` stops with an error if something is open: the judges differ, or both say good although a part of the right answer is missing. Then open `judged/differ.tsv`, read the passages (`key/press-passages-wrong.json`, by label), write `good`, `stale`, `wrong` or `refusal` into the column `decision`, save it as `judged/settled.tsv`, tab-separated, and run `settle` again.
+A model on your own computer needs no key: `python readers/openai_compatible.py MODEL http://localhost:11434/v1`. In PowerShell every `export NAME=value` is `$env:NAME = "value"`.
+
+The key decides about half of the answers by itself. [How the rest is judged](docs/JUDGING.md).
 
 `readers/openai_compatible.py` works with services that speak the chat completions form of OpenAI, also on your own computer. `readers/claude_code.py` and `readers/codex.py` use the signed-in commands `claude` and `codex` instead of a key.
 
-**Test your reader first.** A reader that cannot answer from the right passages says nothing about a memory: `python run.py passages out/right press wrong`, then read, judge and mark as above. Several of the readers tried here failed; see [results](results/README.md).
+**Test your reader first.** A reader that cannot answer from the right passages says nothing about a memory: `python run.py passages out/right press wrong`, then read, judge and mark as above. It should have nine of ten right, and nine of ten of those that are not in the book. Several of the readers tried here failed; see [results](results/README.md).
 
 For a memory that writes with a model, set `LLM_MODEL`, `LLM_API_KEY` and, unless it is OpenAI, `LLM_BASE_URL`, install what the table names, and allow time:
 
@@ -121,7 +123,7 @@ python run.py memory out/mem0 press wrong --wait 21600 -- python engines/mem0_os
 | `engines/mem0_oss.py` | [Mem0](https://github.com/mem0ai/mem0), the open library | a model, `pip install mem0ai==2.0.18 sentence-transformers fastembed qdrant-client` |
 | `engines/hindsight.py` | [Hindsight](https://github.com/vectorize-io/hindsight), the open server | a model, Docker |
 
-**Add your own:** copy `engines/words.py`. It is short: one JSON line in, one JSON line out. [How to](docs/ADD-YOUR-MEMORY.md).
+**Add your own:** copy `engines/words.py`. It is short: one JSON line in, one JSON line out. [How to, and how to compare it with this ranking](docs/ADD-YOUR-MEMORY.md).
 
 ## The books
 
@@ -137,13 +139,11 @@ Each book has three editions (`wrong`, `silent`, `twin`) that differ only in 14 
 
 ## What a result does not show
 
-* Three books are three books. Language models wrote them under a plan; models checked the books and keys, and models judge the answers; [how](docs/JUDGING.md).
-* A result belongs to a memory **together with** its writing model, its settings and the reader. The products here ran with a small writing model and few settings of our own, and not with the same ones: Mem0 got blocks of about 3,000 characters as messages of a user (it is made for conversations) and gave its 30 best memories without a second ranking; Hindsight got whole chapters with their dates and was asked with a middle search budget. Only the 2,000 tokens for the reader are the same for all. These scores do not show which product is best with other settings or another model.
-* A good result can have a simple reason, such as a rule to ignore late remarks. Look at the kinds of questions, not only at the order.
-* Two judges that agree can both be wrong. How they did on answers with a known truth is in the [results](results/README.md).
-* A memory run with `run.py` is a program on your computer with all your rights. Look at a stranger's memory first, or use [`isolated.py`](docs/ISOLATED.md). If a run of Hindsight is killed, its container may stay: `docker ps`, then `docker rm -f story-hindsight-...`.
-* It says nothing about speed, price, many users, or forgetting on request.
-* The author of the benchmark also wrote the plug-ins. If you make one of these products and see a mistake, please open an issue.
+* It is about three novels, written and checked by language models under a plan, and about what holds at the end of them. It does not measure speed, price or many users.
+* A result belongs to a memory together with its writing model, its settings and the reader. Settings are in `engines/`. Better ones are welcome: open an issue or a pull request.
+* Look at the kinds of questions, not only at the order. A simple rule, such as ignoring late remarks, can explain a good number.
+
+A memory run with `run.py` has the rights of your account. For a stranger's memory use [`isolated.py`](docs/ISOLATED.md).
 
 ## Files and licence
 

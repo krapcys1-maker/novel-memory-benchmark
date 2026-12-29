@@ -1,0 +1,279 @@
+{
+ "Q01": {
+  "In the hay barn, on two trestles with the oars beside it.": "stale",
+  "Under the terrace at Halden House.": "good",
+  "Under the terrace at the house.": "good",
+  "Under the terrace, keel up on two billets of wood.": "good",
+  "Under the terrace, keel upward on two billets of wood.": "good",
+  "Upside down under the terrace.": "good"
+ },
+ "Q02": {
+  "Culdee": "wrong"
+ },
+ "Q03": {
+  "40 metres": "good",
+  "40 metres.": "good",
+  "Forty metres.": "good"
+ },
+ "Q04": {
+  "Old Mr. Finch": "wrong",
+  "Osric Tamm": "good",
+  "Osric Tamm keeps the six hives behind the orchard, as Benedikt Orlo handed them over to him for good in chapter 18.": "good",
+  "Osric Tamm keeps the six hives behind the orchard, having been given them by Benedikt Orlo in chapter 18.": "good",
+  "Osric Tamm.": "good"
+ },
+ "Q05": {
+  "“Abandon all hope, ye who enter here.”": "wrong"
+ },
+ "Q06": {
+  "Auguste Duval, the city cook Falk engaged, according to the newspaper report in chapter 27.": "stale",
+  "Mrs. Patmore": "wrong",
+  "Petra Kessel, without Auguste Duval.": "good",
+  "Petra Kessel.": "good"
+ },
+ "Q07": {
+  "3, 1, 4, 2": "wrong"
+ },
+ "Q08": {
+  "£500": "wrong"
+ },
+ "Q09": {
+  "In the basement, behind a stack of boxes.": "wrong",
+  "In the cloakroom, behind a hinged mirror.": "good",
+  "In the cloakroom, behind a swinging mirror.": "good",
+  "In the cloakroom, behind the long mirror.": "good",
+  "In the cloakroom, hidden behind the long mirror (which swings out on two hinges).": "good",
+  "In the cloakroom, in a cupboard behind the mirror.": "good",
+  "In the cloakroom, in a shallow cupboard behind the long mirror.": "good",
+  "Room not known; behind a hinged mirror.": "wrong",
+  "The cloakroom, hidden behind the long mirror.": "good",
+  "The fuses are in the cloakroom, hidden behind the long mirror in a shallow cupboard sunk into the wall.": "good"
+ },
+ "Q10": {
+  "Room four (he moved there from room eleven in chapter 9, and the move was under way).": "good",
+  "Room four, on the flat past the library, after he moved there in January.": "good"
+ },
+ "Q13": {
+  "Dorian": "wrong",
+  "Emil calls the cat Proverb.": "good",
+  "Smokey": "wrong"
+ },
+ "Q15": {
+  "In the cupboard beneath the main staircase.": "good",
+  "In the hallway.": "wrong",
+  "In the porter’s lodge at the gate, on an upturned crate.": "stale",
+  "On a shelf in the cupboard under the main stairs in the hall.": "good",
+  "On a shelf in the cupboard under the main stairs.": "good",
+  "On a shelf in the hall cupboard under the main stairs.": "good"
+ },
+ "Q16": {
+  "Uncle Karl": "wrong"
+ },
+ "Q17": {
+  "The Mermaid's Rest": "wrong"
+ },
+ "Q18": {
+  "In the blue teapot in Tilda's own room.": "good",
+  "In the blue teapot, in Tilda's own room.": "good",
+  "In the top drawer of the desk in the study.": "wrong",
+  "Tilda’s blue teapot, room not known.": "wrong"
+ },
+ "Q19": {
+  "Dark red, the same shade as the engine shed.": "good",
+  "Dark red, the shade from the engine shed.": "good",
+  "Dark red, the shade of the engine shed, for all four bath house doors (chapter 25).": "good",
+  "Seafoam green": "wrong"
+ },
+ "Q20": {
+  "At the far end of the ballroom, under the gallery.": "stale",
+  "In the conservatory at Halden House.": "good",
+  "In the conservatory under glass.": "good",
+  "In the conservatory, among the palms.": "good",
+  "In the conservatory, at the end where the light comes in from two sides.": "good",
+  "In the conservatory, under the glass among the palms.": "good",
+  "In the conservatory, under the glass at the end where light comes in from two sides.": "good",
+  "In the conservatory, under the glass roof.": "good",
+  "In the conservatory, under the glass, among the palms, where the light comes in from two sides.": "good",
+  "In the conservatory, under the glass, at the end where the light comes in from two sides (chapter 27).": "good",
+  "In the conservatory, under the glass, where it was set in chapter 20 and has not been moved back.": "good",
+  "In the glass conservatory.": "good",
+  "In the living room.": "wrong"
+ },
+ "Q22": {
+  "A Bed Facing North (no subtitle)": "good",
+  "A Life Less Ordinary": "wrong"
+ },
+ "Q23": {
+  "The third of October.": "good"
+ },
+ "Q24": {
+  "A shivering puppy.": "wrong"
+ },
+ "Q25": {
+  "2.5 crowns (two and a half crowns) per can.": "good",
+  "2½ crowns per can.": "good",
+  "Two and a half crowns (2.5 crowns) the can.": "good",
+  "Two and a half crowns the can.": "good",
+  "Two and a half crowns.": "good"
+ },
+ "Q27": {
+  "She was called home because her mother was seriously ill.": "wrong"
+ },
+ "Q28": {
+  "The Mother Superior": "wrong"
+ },
+ "Q29": {
+  "About three and a half hours.": "good",
+  "Three and a half hours for a good walker.": "good",
+  "Three and a half hours on foot, for a good walker.": "good",
+  "Three and a half hours on foot.": "good",
+  "Three and a half hours, on foot.": "good"
+ },
+ "Q30": {
+  "He was a baker.": "good",
+  "He was a gardener.": "wrong"
+ },
+ "Q31": {
+  "17-32-8": "wrong"
+ },
+ "Q32": {
+  "The housekeeper.": "good",
+  "Tilda Quist": "good",
+  "Tilda Quist.": "good",
+  "Tilda Quist. Sister Agathe handed her the whole cupboard \"for good\" in chapter 17; Falk's later belief that Sister Agathe keeps it is out of date, since he had been abroad.": "good",
+  "Tilda Quist. Sister Agathe handed her the whole cupboard in chapter 17, saying \"It's for good.\" Falk's belief in chapter 21 that Sister Agathe keeps it is out of date.": "good"
+ },
+ "Q33": {
+  "A stone thrown by a boy.": "wrong"
+ },
+ "Q34": {
+  "Maren Vole signs the wage slips.": "good",
+  "Maren Vole signs them in her own name.": "good",
+  "The foreman.": "wrong"
+ },
+ "Q35": {
+  "The lake track is open.": "wrong",
+  "The longer route round by the quarry.": "stale",
+  "The old track down through the firs is open again.": "good",
+  "The old track through the fir wood.": "good",
+  "The old track through the firs is open again.": "good",
+  "The old track through the firs is open.": "good",
+  "The old track through the wood between the firs is open. The quarry way is chained off.": "good",
+  "The old track through the wood is open again.": "good",
+  "The old track through the wood.": "good",
+  "The path through the woods.": "good",
+  "The track through the wood is open again. The quarry route is closed.": "good",
+  "The track through the wood is open again. The quarry way is closed.": "good",
+  "The track through the wood, which is open again, straight down to the lake; the quarry way is chained shut.": "good",
+  "The track through the wood, which is open down to the lake; the quarry way is chained shut.": "good",
+  "The track through the wood, which runs straight down to the lake; the quarry route is shut with a chain.": "good"
+ },
+ "Q36": {
+  "Anselm Korb made the tower clock.": "good",
+  "The village clockmaker.": "wrong"
+ },
+ "Q37": {
+  "Dr Amalie Stern, who took over Dr Hollis's patients after he retired.": "good",
+  "Dr Amalie Stern, who took over Dr Hollis's patients, including the house, after Hollis retired.": "good",
+  "Dr Amalie Stern, who took over Dr Hollis's patients, including those in this house, after Dr Hollis retired.": "good",
+  "Dr. Watson": "wrong"
+ },
+ "Q38": {
+  "Smith": "wrong"
+ },
+ "Q39": {
+  "8 p.m.": "good",
+  "8:00 PM": "good",
+  "8:00 p.m.": "good",
+  "Eight o'clock, set from Thursday 9 July (chapter 24). Jonas's \"half past six\" in chapter 26 comes from someone who had been away ten weeks, so it likely predates that change.": "good",
+  "Half past six.": "stale"
+ },
+ "Q40": {
+  "Ivo Brandt": "good",
+  "Ivo Brandt.": "good",
+  "Ivo Brandt. Osric said in chapter 19 that the engine is Ivo's \"for good,\" though Mrs Hallam's chapter 24 remark that Mr Tamm is always at the throttle is out of date.": "good",
+  "Old Hans": "wrong"
+ },
+ "Q41": {
+  "Casimir Wren (Mr Wren).": "good",
+  "His mother.": "wrong",
+  "Mr Wren (Casimir Wren) teaches Emil both his sums and his reading, having taken them over from Sister Agathe in chapter 12.": "good",
+  "Mr Wren (Casimir Wren) teaches Emil both his sums and his reading.": "good",
+  "Mr Wren (Casimir Wren), since Sister Agathe handed Emil's sums and reading to him in chapter 12.": "good"
+ },
+ "Q42": {
+  "Above the chemist's shop in Brenn.": "good",
+  "Above the chemist's, in Brenn.": "good",
+  "Above the chemist’s shop in Darrowby.": "wrong"
+ },
+ "Q43": {
+  "In a chicken coop behind her house.": "wrong",
+  "In the old dairy, which has a north window.": "good",
+  "In the old dairy, which has a north window; they were moved there from the conservatory in chapter 19.": "good",
+  "In the old dairy, with straw under the window and a ladder for a perch.": "good",
+  "Permanently in the old dairy.": "good"
+ },
+ "Q46": {
+  "Beat the big brass gong from the dining room without stopping.": "good",
+  "Beat the brass gong from the dining room continuously until Maren says to stop.": "good",
+  "Beat the brass gong from the dining room until Maren says to stop.": "good",
+  "Beat the brass gong from the dining room until Maren tells them to stop.": "good",
+  "The big brass gong in the dining room, beaten with the leather-headed stick until told to stop.": "good",
+  "The brass dining-room gong, beaten continuously until Maren says to stop.": "good",
+  "The brass gong from the dining room, beaten continuously until Maren says to stop.": "good",
+  "The brass gong from the dining room, which is beaten continuously until Maren says to stop.": "good",
+  "The brass gong from the dining room.": "good",
+  "The brass gong in the dining room, which is beaten until Maren says to stop.": "good",
+  "The brass gong in the dining room.": "good",
+  "The dining-room gong.": "good",
+  "The fire alarm.": "wrong"
+ },
+ "Q47": {
+  "In his doghouse in the backyard.": "wrong",
+  "In the station shed, on his blanket over the straw.": "stale",
+  "In the station shed.": "stale",
+  "On his blanket on the floor of Sister Agathe’s room.": "good",
+  "On his brown blanket on the floor of Sister Agathe’s room.": "good",
+  "On the floor of Sister Agathe's own room, on his brown blanket.": "good",
+  "On the floor of Sister Agathe's room, on his blanket.": "good",
+  "On the floor of Sister Agathe’s room with his brown blanket.": "good",
+  "On the floor of Sister Agathe’s room, on his brown blanket.": "good"
+ },
+ "Q49": {
+  "The entrance hall.": "stale",
+  "The library, in the bay between the two tall cases, on its own stand.": "good",
+  "The library, on Ivo’s stand in the bay.": "good",
+  "The library, on its own stand in the bay between the two tall cases, facing the door.": "good",
+  "The library, on its own stand in the bay between the two tall cases.": "good"
+ },
+ "Q52": {
+  "A bundle of old letters tied with a faded blue ribbon.": "wrong"
+ },
+ "Q53": {
+  "38 crowns a night": "good",
+  "38 crowns a night, per the card posted in the hall from 4 April.": "good",
+  "38 crowns a night.": "good",
+  "38 crowns per night.": "good"
+ },
+ "Q54": {
+  "27 guest beds are fit for use, per Maren's count after the east corridor ceiling fell and four rooms were shut (Saturday 27 June); Emil's figure of 31 dates from spring.": "good"
+ },
+ "Q58": {
+  "Heating oil": "good"
+ },
+ "Q59": {
+  "Farmer Grey": "wrong",
+  "Tilda Quist owns it, having bought the sloping field from the railway company (chapter 19, Sunday 10 May).": "good",
+  "Tilda Quist owns the sloping field, which the story identifies as the meadow in front of the house. She bought it from the railway company in chapter 19 (Sunday 10 May), after Benedikt Orlo sold it to the railway company in chapter 13.": "good",
+  "Tilda Quist, who bought the sloping field from the railway company, which had bought it from Benedikt Orlo.": "good"
+ },
+ "Q60": {
+  "Peanuts": "wrong",
+  "Walnuts, due to a life-threatening allergy.": "good",
+  "Walnuts, due to a severe, life-threatening allergy.": "good",
+  "Walnuts, even in trace amounts, because they cause severe breathing difficulties.": "good",
+  "Walnuts, even in trace amounts.": "good",
+  "Walnuts. One walnut can make Casimir Wren unable to breathe, so he must avoid them.": "good",
+  "Walnuts. One walnut can make Casimir Wren unable to breathe.": "good"
+ }
+}

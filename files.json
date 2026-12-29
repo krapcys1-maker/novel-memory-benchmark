@@ -7,10 +7,12 @@
  "books/press-silent.json": "45879eb4170d6d3d7b5b5418c069d7481e3179c1972ab15ca2ab8194aa124d63",
  "books/press-twin.json": "351330c82419ac66c6482ff760a3d43fc9859e46d8c5400b73fb035cd53d4a89",
  "books/press-wrong.json": "ed7ebf46bd782dc94f8f72c4cb288978fa14b7d78d3b325fd4a5e2f3dd2a76f7",
+ "key/hotel-known.json": "d6a6bcf06d4bbb183f64810e059dceeebdc97c0b4b25795c6c011759eac6f354",
  "key/hotel-passages-silent.json": "7e101c570995af3bb9cad9ad6f4c79f6dc5f1bde896992c42610e4ae0b5342a0",
  "key/hotel-passages-twin.json": "e2038d0abc4aaa73ada5e737f82f7342b1b7faa8cfac090b408eb6a7e4005601",
  "key/hotel-passages-wrong.json": "d755f7c60cbb3656a1f63ec7697a87bd8469c92fd27193ca5a2bb7b13fc2adfc",
  "key/hotel.json": "e1711bd53278c6e7b2e00ebe7495fdfa1e38f9f5a57efc2d26c23a6ba1428090",
+ "key/press-known.json": "c76d59ce542a93a01d347a61561ed52dad0751fe687bb592a09108cfbe519fe5",
  "key/press-passages-silent.json": "c754a4fe13c3cb15114c9c57f80ebbe83c6a887f50c3c8a599073358e2805bb7",
  "key/press-passages-twin.json": "3b4bcb12c86992efd352766fd2955f94564d24dbccfa3cc2e7240df1f3b019b4",
  "key/press-passages-wrong.json": "e75b3d0dc30c45cbd94392002ea84114d7ef7a2a542e710663456dae4108f92c",
@@ -18,7 +20,7 @@
  "parts/TOKENIZER-LICENSE.txt": "5004ac3022e53255c795d8955d4c7191ba385b6c5aca1c12e08284b1c62b55b4",
  "parts/answer_guard.py": "00138bf118b67eeb3feb38ad7c5b03dcc96af9da69b44216f727353eff4c0bb0",
  "parts/last_look.py": "77986e3b9b6e70e3a92cfec540aee8a185779ee9418893f44b0c30dcd81ea1ea",
- "parts/marking.py": "ce7e5e006117b002c20de6de9b01bb3137ca3aa2e82b5b2a58a26e27cb62739a",
+ "parts/marking.py": "ceccdd5411f5acf75c020c81f3046dab9038532ccc8d5c34e29e29aa788bcd73",
  "parts/review_denials.py": "3a81ac6b51c059ba7b787cdbbd355aabc52f94ea35e721eb7618ac43a9a600ad",
  "parts/review_relations.py": "c4ad7a51e6aeb69d681ac6045debc9368dae77106cfc47332baf09b7335e6358",
  "parts/review_short.py": "f9cf37a5511c04f9a7e69438527016ccb652b39bf438bf0eb2e339871960cd69",
@@ -32,5 +34,5 @@
  "parts/stories/reader.py": "3584fcafa817484a0155a09ae1c7ef77f17f50e3d84fd41332b34781cbc19087",
  "parts/stories/reader_prompt.py": "b3a0a51073939f039f1e798f71a839f06183ffd5cfc633a62fc8b644156f51e6",
  "parts/tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
- "run.py": "fff15d9f1790cb3cfc66b77b575bb731701bf5c12a63c9b5b77f7b2ea1ab9e58"
+ "run.py": "eb07979cfc7f8d908069c54ad8e95e81cddd5341e5754d1fcc6a20419e83a08f"
 }

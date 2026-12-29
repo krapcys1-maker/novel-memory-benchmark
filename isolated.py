@@ -2,7 +2,7 @@
 
   python isolated.py memory OUT BOOK EDITION FOLDER     FOLDER: the participant's files, with memory.py
   python isolated.py reader FOLDER                      prints the command to put after "--" in: python run.py read
-  python isolated.py clean                              removes the images made here, and containers left over
+  python isolated.py clean                              removes what this copy of the kit has left in Docker, nothing else
 You may add --wait SECONDS (900, for one chapter or one answer), --total SECONDS (21600, for the whole run) and
 --base IMAGE (python:3.12-slim, must be on this computer).
 
@@ -17,14 +17,14 @@ from pathlib import Path
 sys.dont_write_bytecode = True; sys.stdout.reconfigure(encoding="utf8")
 import run
 from run import need, get, put, sha
-LABEL = "three-books-isolated"; RUN = "three-books-run=" + uuid.uuid4().hex; TESTED = "sha256:09f7da3bc104798d0afb40bc08d23ab2da20a76130cec1f2ef170848f5d85217"; END = [None]; LEFT = []
+LABEL = "novel-memory-benchmark=" + sha(str(run.HERE).lower().encode())[:16]; RUN = "novel-memory-run=" + uuid.uuid4().hex; NAME = "novel-memory-box:" + uuid.uuid4().hex[:16]; TESTED = "sha256:09f7da3bc104798d0afb40bc08d23ab2da20a76130cec1f2ef170848f5d85217"; END = [None]; LEFT = []
 MIB = 1024 * 1024; REPLY, STORE, ERRORS = 4 * MIB, 256 * MIB, MIB      # one answer; all files of the store; what one container may write as errors
 FENCE = ["--network", "none", "--read-only", "--cap-drop", "ALL", "--security-opt", "no-new-privileges", "--pids-limit", "70", "--memory", "768m", "--memory-swap", "768m", "--cpus", "1",
          "--ulimit", "core=1:1",                                                # 1, not 0: with 0 Docker Desktop still saves the memory of a crashed program on Windows
          "--tmpfs", "/tmp:rw,nosuid,nodev,size=64m,nr_inodes=10000", "--hostname", "box", "--log-driver", "none", "--label", LABEL, "--pull", "never"]
 HOLD = ["--tmpfs", f"/store:rw,nosuid,nodev,size={STORE},nr_inodes=20010,uid=65534,gid=65534,mode=0700"]
 SETUP = "FROM {base}\nCOPY --chown=0:0 app/ /app/\nRUN mkdir /store && chown 65534:65534 /store && chmod 700 /store\nENV HOME=/tmp http_proxy= https_proxy= no_proxy= HTTP_PROXY= HTTPS_PROXY= NO_PROXY=\nUSER 65534:65534\nWORKDIR /store\n"
-PYTHON = ["python", "-I", "-B", "-X", "utf8"]
+PYTHON = ["python", "-I", "-B", "-X", "utf8"]; THEIRS = ["python", "-E", "-s", "-B", "-X", "utf8"]      # the submitted program may import the files beside it
 # These three run inside, as the same powerless user as the memory. The first keeps the container, and with it the store, alive.
 KEEP = "import time\nwhile True: time.sleep(3600)"
 FILL = "import sys, tarfile\nt = tarfile.open(fileobj=sys.stdin.buffer, mode='r|'); t.extraction_filter = lambda m, p: m; t.extractall('/store')"
@@ -55,10 +55,10 @@ def pack(folder, main):
 
 def image(files, base):
     """The base and the submitted files. Nothing else of this computer is sent."""
-    found = json.loads(docker("image", "inspect", base))[0]["Id"]; stream = io.BytesIO()
+    seen = json.loads(docker("image", "inspect", base))[0]; found = TESTED if any(d.endswith("@" + TESTED) for d in seen.get("RepoDigests") or []) else seen["Id"]; stream = io.BytesIO()
     with tarfile.open(fileobj=stream, mode="w") as tar:
         for name, raw in {"Dockerfile": SETUP.format(base=base).encode(), **{"app/" + n: r for n, r in files.items()}}.items(): i = tarfile.TarInfo(name); i.size = len(raw); i.mode = 0o644; tar.addfile(i, io.BytesIO(raw))
-    return docker("build", "-q", "--network", "none", "--label", LABEL, "-", data=stream.getvalue()).decode().strip(), found
+    return docker("build", "-q", "--network", "none", "--label", LABEL, "-t", NAME, "-", data=stream.getvalue()).decode().strip(), found
 
 def inner(raw):
     """The files below store/. Plain files and folders only."""
@@ -75,7 +75,7 @@ class Box:
         self.wait, self.log = wait, log; self.trouble = None; self.id = docker("run", "-d", "--label", RUN, *FENCE, *HOLD, img, *PYTHON, "-c", KEEP).decode().strip()
         try:
             if store is not None: docker("exec", "-i", self.id, *PYTHON, "-c", FILL, data=store)
-            self.child = subprocess.Popen(["docker", "exec", "-i", self.id, *PYTHON, f"/app/{main}", "/store"], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE); self.lines = queue.Queue(2); self.errors = threading.Thread(target=self.complain, daemon=True); threading.Thread(target=self.listen, daemon=True).start(); self.errors.start()
+            self.child = subprocess.Popen(["docker", "exec", "-i", self.id, *THEIRS, f"/app/{main}", "/store"], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE); self.lines = queue.Queue(2); self.errors = threading.Thread(target=self.complain, daemon=True); threading.Thread(target=self.listen, daemon=True).start(); self.errors.start()
         except BaseException: self.remove(); raise
     def __enter__(self): return self
     def __exit__(self, kind, *_):
@@ -134,8 +134,12 @@ class Box:
         except subprocess.TimeoutExpired: p.kill(); code = None
         need(code == 0, "the store could not be taken out"); return inner(raw)
 
-def memory(out, book, edition, folder, base, wait, total):
-    END[0] = time.monotonic() + total; need(book in run.BOOKS and edition in run.EDITIONS, "which book, which edition?"); kit = run.check(); files = pack(folder, "memory.py"); chapters = get(run.HERE / f"books/{book}-{edition}.json"); questions = get(run.HERE / f"books/{book}-questions.json"); count = run.counter(); img, found = image(files, base); print("note: this is not the image that was tested, see README.md") if found != TESTED else None; out = run.new(out); rows, boxes = [], []
+def memory(*a):
+    try: memory_(*a)
+    finally: subprocess.run(["docker", "rmi", NAME], capture_output=True)         # only the name of this run; an image that another run uses stays
+
+def memory_(out, book, edition, folder, base, wait, total):
+    END[0] = time.monotonic() + total; need(book in run.BOOKS and edition in run.EDITIONS, "which book, which edition?"); kit = run.check(); files = pack(folder, "memory.py"); chapters = get(run.HERE / f"books/{book}-{edition}.json"); questions = get(run.HERE / f"books/{book}-questions.json"); count = run.counter(); img, found = image(files, base); print("note: this is not the image that was tested, see docs/ISOLATED.md") if found != TESTED else None; out = run.new(out); rows, boxes = [], []
     with open(out / "stderr.txt", "xb") as log, open(out / "traffic.jsonl", "x", encoding="utf8", newline="\n") as traffic:
         def note(box, sent, back): traffic.write(json.dumps(dict(box=box.id[:12], sent={k: v for k, v in sent.items() if k != "text"}, back=back)) + "\n"); traffic.flush()
         with Box(img, "memory.py", wait, log) as box:
@@ -152,12 +156,12 @@ def memory(out, book, edition, folder, base, wait, total):
     put(out / "run.json", dict(kit=kit, book=book, edition=edition, memory=["isolated.py", img], files={n: sha(r) for n, r in files.items()}, messages=sha((out / "messages.json").read_bytes()), isolation=dict(base=base, base_id=found, fence=FENCE + HOLD, store=seal, files_in_store=inside[:50], containers=len(boxes) + 1)))
     t = sorted(r["tokens"] for r in rows); print(f"{len(rows)} questions, {len(boxes)} containers, one sealed store {seal[:16]}; tokens shown {t[0]} to {t[-1]}, middle {t[len(t) // 2]}; next: python run.py read")
 
-def reader(folder, base): img, _ = image(pack(folder, "reader.py"), base); print(" ".join(["docker", "run", "--rm", "-i", *FENCE, img, *PYTHON, "/app/reader.py"]))
+def reader(folder, base): img, _ = image(pack(folder, "reader.py"), base); print(" ".join(["docker", "run", "--rm", "-i", *FENCE, img, *THEIRS, "/app/reader.py"]))
 
 def clean():
     ids = docker("images", "-aq", "--no-trunc", "--filter", f"label={LABEL}").decode().split(); rest = docker("ps", "-aq", "--filter", f"label={LABEL}").decode().split()
     if rest: docker("rm", "-f", "-v", *rest)
-    for i in sorted(set(ids)): docker("rmi", i)
+    for i in sorted(set(ids)): docker("rmi", "-f", i)
     print(len(set(ids)), "images and", len(rest), "containers removed")
 
 if __name__ == "__main__":

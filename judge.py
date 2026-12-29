@@ -1,11 +1,12 @@
-"""Two independent judges, usually language models, decide about the answers. They never see which memory or which reader an answer comes from.
+"""The key decides first. Only answers in words that neither the key nor the list of known answers covers go to two judges, usually language models. They never see which memory or which reader an answer comes from.
 
-  python judge.py ask    FOLDER JUDGE OUT/NAME [OUT/NAME ...] -- COMMAND ...     one judge decides about every answer of these readings
-  python judge.py settle FOLDER JUDGE1 JUDGE2 OUT/NAME [OUT/NAME ...]            compares them and writes decisions.tsv into every reading, once nothing is open
+  python judge.py ask    FOLDER JUDGE OUT/NAME [OUT/NAME ...] -- COMMAND ...                   one judge decides about the open answers of these readings
+  python judge.py settle FOLDER JUDGE1 JUDGE2 OUT/NAME [OUT/NAME ...]                          compares them and writes decisions.tsv into every reading, once nothing is open
+  python judge.py third  FOLDER JUDGE3 JUDGE1 JUDGE2 OUT/NAME [OUT/NAME ...] -- COMMAND ...    a third judge decides what settle left open, and settles
 
-FOLDER keeps the decisions of all judges. An answer that was judged once is not asked again, whatever memory gives it. One JUDGE is one command; another model needs another name.
+Known answers are in key/BOOK-known.json: answers of earlier readings that are settled already. FOLDER keeps the decisions of all judges. An answer that was judged once is not asked again, whatever memory gives it. One JUDGE is one command; another model needs another name.
 COMMAND is called like a reader: one line {"system", "prompt"} comes in, the reply goes out. So the programs in readers/ can be judges too. Take two models of different makers, and not the reader.
-Where the two differ, and where both say good although a word or number of the right answer is missing ("thin"), `settle` writes FOLDER/differ.tsv. Fill its column `decision` after reading the passages, or let a third judge do it, save it as FOLDER/settled.tsv and run `settle` again. Until then no reading gets decisions, so a dispute cannot slip into a result.
+Where the two differ, and where both say good although a word or number of the right answer is missing ("thin"), `settle` writes FOLDER/differ.tsv. `third` lets another model decide these. By hand: fill the column `decision` after reading the passages, save it as FOLDER/settled.tsv and run `settle` again. Until then no reading gets decisions, so a dispute cannot slip into a result.
 Then run `python run.py mark OUT NAME` once more for every reading."""
 import contextlib, csv, hashlib, io, json, random, re, subprocess, sys
 from pathlib import Path
@@ -28,17 +29,18 @@ Reply with one line for each answer and nothing else: the number, one space, the
 17 good"""
 
 def items(readings):
-    """Every different answer once: id -> book, label, question, right answer, answer."""
+    """Every different answer once: id -> book, label, question, right answer, answer, and its state if the key or the list of known answers decides it."""
     out, where, views = {}, {}, {}
     for r in readings:
         folder = Path(r); need((folder / "answers.jsonl").exists() and folder.parent.name == "readings" or "/" in r.replace("\\", "/"), f"{r}: write OUT/NAME"); base, name = (folder.parent.parent, folder.name) if folder.parent.name == "readings" else (folder.parent, folder.name)
         kit, sent, place = run.opened(base, name); book, edition = kit["book"], (kit["edition"] or "wrong").split(",")[0]; edition = edition if edition in run.EDITIONS else "wrong"; views.setdefault((book, edition), run.get(run.HERE / f"key/{book}-passages-{edition}.json")); key = run.get(run.HERE / f"key/{book}.json")["questions"]; asks = {q["label"]: q["ask"] for q in run.get(run.HERE / f"books/{book}-questions.json")}
         given = run.answers(place / "answers.jsonl", sent); need(len(given) == len(sent), f"{r}: the reading is not complete"); where[r] = (base, name, place, {})
+        program = {l: m["state"] for l, m in run.by_key(book, given).items()}; known = run.get(run.HERE / f"key/{book}-known.json") if edition == "wrong" and (run.HERE / f"key/{book}-known.json").exists() else {}
         for a in given:
             said = run.plain(run.marking.parse(a["reply"]) or "").strip()
             if not said: continue                                                 # unreadable, not one line with the label; nothing to judge
             i = hashlib.sha256(json.dumps([book, edition, views[book, edition][a["label"]]["view"], a["label"], asks[a["label"]], key[a["label"]]["answer"], said]).encode()).hexdigest()[:16]
-            out[i] = dict(book=book, edition=edition, view=views[book, edition][a["label"]]["view"], label=a["label"], question=asks[a["label"]], right=key[a["label"]]["answer"] or "not known", said=said); where[r][3][a["label"]] = i
+            out[i] = dict(book=book, edition=edition, view=views[book, edition][a["label"]]["view"], label=a["label"], question=asks[a["label"]], right=key[a["label"]]["answer"] or "not known", said=said, known=program[a["label"]] if program[a["label"]] != "read" else known.get(a["label"], {}).get(run.flat(said))); where[r][3][a["label"]] = i
     return out, where
 
 def load(folder, judge):
@@ -46,12 +48,12 @@ def load(folder, judge):
     for l in p.read_text(encoding="utf8").split("\n") if p.exists() else []:
         try: r = json.loads(l); i, d = r["id"], r["decision"]
         except (ValueError, KeyError, TypeError): continue                         # half a line of a run that was stopped; that answer is asked again
-        need(d in run.STATES and out.get(i, d) == d, f"{p.name}: {i} has an unknown decision or two different ones"); out[i] = d
+        need(d in run.STATES, f"{p.name}: {i} has an unknown decision"); out.setdefault(i, d)      # the first one counts, should the same judge have been started twice at once
     return out
 
-def ask(folder, judge, readings, command, most=60):
-    need(re.fullmatch(r"[A-Za-z0-9][\w.-]*", judge) and command, "judge.py ask FOLDER JUDGE OUT/NAME ... -- COMMAND"); all_, _ = items(readings); Path(folder).mkdir(parents=True, exist_ok=True); path = Path(folder) / f"{judge}.jsonl"; replies = Path(folder) / f"{judge}-replies.jsonl"; who = Path(folder) / f"{judge}.json"; me = dict(judge=judge, command=command, files=run.files_of(command), rules=run.sha(RULES.encode()))
-    need(not who.exists() or run.get(who) == me, f"{judge} has judged here with another command, program or set of rules; take another name"); need(who.exists() or not path.exists() or not path.stat().st_size, f"{judge}.jsonl holds decisions, but {judge}.json, which says who made them, is gone; take another name"); who.exists() or run.put(who, me)
+def ask(folder, judge, readings, command, only=None, most=60):
+    need(re.fullmatch(r"[A-Za-z0-9][\w.-]*", judge) and command, "judge.py ask FOLDER JUDGE OUT/NAME ... -- COMMAND"); all_ = {i: x for i, x in items(readings)[0].items() if (i in only if only is not None else not x["known"])}; Path(folder).mkdir(parents=True, exist_ok=True); path = Path(folder) / f"{judge}.jsonl"; replies = Path(folder) / f"{judge}-replies.jsonl"; who = Path(folder) / f"{judge}.json"; me = dict(judge=judge, command=command, files=run.files_of(command), rules=run.sha(RULES.encode()))
+    empty = not path.exists() or not path.stat().st_size; need(empty or not who.exists() or run.get(who) == me, f"{judge} has judged here with another command, program or set of rules; take another name"); need(empty or who.exists(), f"{judge}.jsonl holds decisions, but {judge}.json, which says who made them, is gone; take another name"); who.unlink(missing_ok=True) if empty else None; who.exists() or run.put(who, me)      # a judge that has decided nothing yet may be corrected
     if path.exists() and not path.read_bytes().endswith(b"\n"): path.write_bytes(path.read_bytes() + b"\n")
     for round_ in range(3):
         todo = {i: x for i, x in all_.items() if i not in load(folder, judge)}
@@ -70,7 +72,9 @@ def ask(folder, judge, readings, command, most=60):
                 ids = sorted(groups[g]); rnd.shuffle(ids); x = all_[ids[0]]; view = x["view"]
                 text.append(f"\n=== Question: {x['question']}\nRight answer: {x['right']}\nPassages:\n{view if x['right'] != 'not known' else '(the story does not say)'}\nAnswers:")
                 for i in ids: number[len(number) + 1] = i; text.append(f"{len(number)}: {json.dumps(all_[i]['said'][:4000], ensure_ascii=False)}")
-            r = subprocess.run(run.program(command), input=(json.dumps(dict(system="You judge answers. You reply only in the form asked for.", prompt="\n".join(text))) + "\n").encode("utf8"), capture_output=True, timeout=1800); need(r.returncode == 0, f"the judge failed; the same command goes on from here. {r.stderr.decode('utf8', 'replace')[-300:]}"); said = r.stdout.decode("utf8", "replace")
+            try: r = subprocess.run(run.program(command), input=(json.dumps(dict(system="You judge answers. You reply only in the form asked for.", prompt="\n".join(text))) + "\n").encode("utf8"), capture_output=True, timeout=1800)
+            except (OSError, subprocess.TimeoutExpired) as e: need(False, f"the judge could not be run or did not answer in 30 minutes; the same command goes on from here. {str(e)[:300]}")
+            need(r.returncode == 0, f"the judge failed; the same command goes on from here. {r.stderr.decode('utf8', 'replace')[-300:]}"); said = r.stdout.decode("utf8", "replace")
             with open(replies, "a", encoding="utf8", newline="\n") as fd: fd.write(json.dumps(dict(command=command, prompt="\n".join(text), reply=said), ensure_ascii=False) + "\n")
             found = {}
             for m in re.finditer(r"^[ \t]*(\d+)[.:)]?[ \t]+(good|stale|wrong|refusal)[ \t\r]*$", said, re.M | re.I): found.setdefault(int(m[1]), set()).add(m[2].lower())
@@ -88,14 +92,14 @@ def mark(base, name):
     with contextlib.redirect_stdout(io.StringIO()): run.mark(base, name)
 
 def settle(folder, one, two, readings):
-    need(one.lower() != two.lower(), "two different judges, please"); J = [run.get(Path(folder) / f"{j}.json") if (Path(folder) / f"{j}.json").exists() else None for j in (one, two)]; need(all(J) and J[0]["command"] != J[1]["command"], "both judges must have judged here, each with its own command"); at = lambda r: run.sha(((Path(r) if Path(r).parent.name == "readings" else Path(r).parent / "readings" / Path(r).name) / "answers.jsonl").read_bytes()); before = {r: at(r) for r in readings}; all_, where = items(readings); A, B = load(folder, one), load(folder, two); left = [i for i in all_ if i not in A or i not in B]; need(not left, f"{len(left)} answers are not judged by both"); look = {i for i in all_ if A[i] == B[i] == "good" and thin(all_[i]) or len(all_[i]["said"]) > 4000}; final = {i: A[i] for i in all_ if A[i] == B[i] and i not in look}; third = {}
+    need(one.lower() != two.lower(), "two different judges, please"); Path(folder).mkdir(parents=True, exist_ok=True); J = [run.get(Path(folder) / f"{j}.json") if (Path(folder) / f"{j}.json").exists() else None for j in (one, two)]; at = lambda r: run.sha(((Path(r) if Path(r).parent.name == "readings" else Path(r).parent / "readings" / Path(r).name) / "answers.jsonl").read_bytes()); before = {r: at(r) for r in readings}; every, where = items(readings); all_ = {i: x for i, x in every.items() if not x["known"]}; need(not all_ or all(J) and J[0]["command"] != J[1]["command"], "both judges must have judged here, each with its own command"); A, B = load(folder, one), load(folder, two); left = [i for i in all_ if i not in A or i not in B]; need(not left, f"{len(left)} answers are not judged by both"); look = {i for i in all_ if A[i] == B[i] == "good" and thin(all_[i]) or len(all_[i]["said"]) > 4000}; final = {i: A[i] for i in all_ if A[i] == B[i] and i not in look}; third, earlier = {}, {}
     if (Path(folder) / "settled.tsv").exists():
         with open(Path(folder) / "settled.tsv", encoding="utf-8-sig", newline="") as fd:
             lines = [l for l in csv.reader(fd, "excel-tab") if "".join(l).strip()]; need(lines and lines[0][:7] == COLUMNS[:7], "settled.tsv: keep the first line and the columns of differ.tsv")
         for l in lines[1:]:
             if len(l) < 2 or not l[1].strip(): continue
-            need(len(l) >= 7 and l[1].strip() in run.STATES, f"settled.tsv, {l[0]}: the decision is one of " + ", ".join(run.STATES)); need(l[0] not in third, f"settled.tsv: {l[0]} is there twice"); third[l[0]] = l[1].strip()
-            if l[0] in all_: x = all_[l[0]]; need([l[2], l[3]] == [x["book"], x["label"]] and [run.flat(run.bare(c)) for c in l[4:7]] == [run.flat(run.plain(str(x[k]))) for k in ("question", "right", "said")], f"settled.tsv, {l[0]}: this decision was made about another question or answer")
+            need(len(l) >= 7 and l[1].strip() in run.STATES, f"settled.tsv, {l[0]}: the decision is one of " + ", ".join(run.STATES)); need(l[0] not in third, f"settled.tsv: {l[0]} is there twice"); third[l[0]] = l[1].strip(); earlier[l[0]] = l
+            if l[0] in all_: x = all_[l[0]]; need([l[2], l[3]] == [x["book"], x["label"]] and [run.flat(run.bare(c)) for c in l[4:7]] == [run.flat(run.plain(str(x[k]))) for k in ("question", "right", "said")], f"settled.tsv, {l[0]}: this decision was made about another question or answer"); third[l[0]] = "good" if third[l[0]] == "refusal" and x["right"] == "not known" else third[l[0]]
     differ = sorted((i for i in all_ if i not in final), key=lambda i: (all_[i]["book"], all_[i]["label"], i)); final.update({i: third[i] for i in differ if i in third})
     old = Path(folder) / "differ.tsv"
     if old.exists():
@@ -103,7 +107,8 @@ def settle(folder, one, two, readings):
     with open(Path(folder) / "differ.tsv", "w", encoding="utf-8-sig", newline="") as fd:
         w = csv.writer(fd, "excel-tab"); w.writerow(COLUMNS)
         for i in differ: x = all_[i]; w.writerow([i, third.get(i, ""), x["book"], x["label"], *(run.cell(run.flat(x[k])) for k in ("question", "right", "said")), A[i], B[i]])
-    apart = sum(A[i] != B[i] for i in all_); point = sum((A[i] == "good") != (B[i] == "good") for i in differ); against = []; open_ = [i for i in differ if i not in third]
+        w.writerows(l for i, l in earlier.items() if i not in differ)                # decisions about other readings stay when this file is saved as settled.tsv
+    apart = sum(A[i] != B[i] for i in all_); key = len(every) - len(all_); point = sum((A[i] == "good") != (B[i] == "good") for i in differ); open_ = [i for i in differ if i not in third]
     for r, (base, name, place, ids) in where.items():
         need(not (place / "decisions.tsv").exists() or (place / "judged.json").exists(), f"{r} has a decisions.tsv that settle did not write; move it away first")
         for f in ("decisions.tsv", "judged.json"): (place / f).unlink(missing_ok=True)
@@ -112,15 +117,29 @@ def settle(folder, one, two, readings):
         with open(place / "all-answers.tsv", encoding="utf-8-sig", newline="") as fd: old = {l[0]: l for l in list(csv.reader(fd, "excel-tab"))[1:]}
         rows = []
         for l, i in ids.items():
-            if i not in final: continue
-            o = old[l]; clash = o[5] not in ("read", final[i]); rows.append([l, final[i], *o[2:7], run.cell("both judges" if A[i] == B[i] else "settled after the judges differed") if clash else ""])
-            if clash: against.append((all_[i]["book"], l, o[5], final[i], all_[i]["said"][:100]))
-        need(at(r) == before[r], f"{r}: the answers changed while this ran"); run.table(place / "decisions.tsv", rows); mark(base, name); run.put(place / "judged.json", dict(judges=J, answers=before[r], decisions=run.sha((place / "decisions.tsv").read_bytes()), marks=run.sha((place / "marks.json").read_bytes())))
-    print(f"{len(all_)} different answers; the judges agree on {len(all_) - apart} and differ on {apart}, {point} of them about a point; {len(differ) - apart} more are looked at again because something of the right answer is missing or the answer is very long; {len(open_)} of these are still open (differ.tsv)"); open_ or print(f"{len(set(against))} different answers where the program had decided otherwise; decisions.tsv and marks.json are written:"); [print("  ", *a) for a in sorted(set(against))]
-    if open_: sys.exit("STOPPED: fill in differ.tsv, save it as settled.tsv and run settle again; until then these readings have no decisions")
+            if old[l][5] == "read": rows.append([l, final.get(i) or every[i]["known"], *old[l][2:7], ""])                # everything else the key has decided
+        need(at(r) == before[r], f"{r}: the answers changed while this ran"); run.put(place / "judged.json", dict(unfinished=True)); run.table(place / "decisions.tsv", rows); mark(base, name); (place / "judged.json").unlink(); run.put(place / "judged.json", dict(judges=J, answers=before[r], decisions=run.sha((place / "decisions.tsv").read_bytes()), marks=run.sha((place / "marks.json").read_bytes())))
+    print(f"{len(every)} different answers, {key} decided by the key and the known answers; of the other {len(all_)} the judges agree on {len(all_) - apart} and differ on {apart}, {point} of them about a point; {len(differ) - apart} more are looked at again because something of the right answer is missing or the answer is very long; {len(open_)} of these are still open (differ.tsv)"); open_ or print("decisions.tsv and marks.json are written")
+    return open_, all_
+
+def stop(open_): need(not open_, "let a third judge decide them (judge.py third), or fill in differ.tsv, save it as settled.tsv and run settle again; until then these readings have no decisions")
+
+def third(folder, judge, one, two, readings, command):
+    need(judge.lower() not in (one.lower(), two.lower()) and command, "judge.py third FOLDER JUDGE3 JUDGE1 JUDGE2 OUT/NAME ... -- COMMAND"); need(all(run.get(Path(folder) / f"{j}.json")["command"] != command for j in (one, two) if (Path(folder) / f"{j}.json").exists()), "the third judge needs a command of its own")
+    open_, _ = settle(folder, one, two, readings)
+    if not open_: return
+    ask(folder, judge, readings, command, set(open_)); said = load(folder, judge)
+    with open(Path(folder) / "differ.tsv", encoding="utf-8-sig", newline="") as fd: lines = list(csv.reader(fd, "excel-tab"))
+    keep = []
+    if (Path(folder) / "settled.tsv").exists():
+        with open(Path(folder) / "settled.tsv", encoding="utf-8-sig", newline="") as fd: keep = [l for l in list(csv.reader(fd, "excel-tab"))[1:] if len(l) > 1 and l[1].strip()]
+    new = Path(folder) / "settled.tsv.new"
+    with open(new, "w", encoding="utf-8-sig", newline="") as fd: w = csv.writer(fd, "excel-tab"); w.writerow(COLUMNS); w.writerows(keep); w.writerows([l[0], said[l[0]], *l[2:]] for l in lines[1:] if l[0] in open_)
+    new.replace(Path(folder) / "settled.tsv"); stop(settle(folder, one, two, readings)[0])
 
 if __name__ == "__main__":
     a = sys.argv[1:]; tail = a[a.index("--") + 1:] if "--" in a else []; a = a[:a.index("--")] if "--" in a else a
     if a[:1] == ["ask"] and len(a) > 3: ask(a[1], a[2], a[3:], tail)
-    elif a[:1] == ["settle"] and len(a) > 4: settle(a[1], a[2], a[3], a[4:])
+    elif a[:1] == ["settle"] and len(a) > 4: stop(settle(a[1], a[2], a[3], a[4:])[0])
+    elif a[:1] == ["third"] and len(a) > 5: third(a[1], a[2], a[3], a[4], a[5:], tail)
     else: sys.exit(__doc__)

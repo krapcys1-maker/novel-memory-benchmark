@@ -122,7 +122,7 @@ def guess(out, book):
 REPLY = 1024 * 1024
 def ask_once(command, data, wait):
     """One process, one question. It is stopped when it has not ended in `wait` seconds or says more than 1 MiB. A container is removed too: stopping `docker run` alone leaves it running."""
-    box = "three-books-reader-" + uuid.uuid4().hex if Path(command[0]).stem.lower() == "docker" and command[1:2] == ["run"] and "--name" not in command else None
+    box = "novel-memory-reader-" + uuid.uuid4().hex if Path(command[0]).stem.lower() == "docker" and command[1:2] == ["run"] and "--name" not in command else None
     if box: command = [*command[:2], "--name", box, *command[2:]]
     try: return _ask(command, data, wait)
     except BaseException:
@@ -200,17 +200,23 @@ def brief(t):
 def decide(book, label, ask, reply, right):
     """The decision of the program with every step kept. Each step after the first can only send the answer to the judges."""
     rule = marking.RULES[book].get(label); said = marking.parse(reply)
+    if said and not plain(said).strip(): return dict(answer=None, state="unreadable", why="nothing that can be seen", steps=[["length", "unreadable", "0"]])
     if said and (len(said) > 1000 or re.search(r"\d{10}", said)): return dict(answer=said, state="read", why="far longer than a short answer; the program does not judge it", steps=[["length", "read", str(len(said))]])
     m = marking.mark(book, label, ask, reply); steps = [["marking", m["state"], m["why"]]]
     for step, look in (("second look", lambda m: second_look.look(m, rule, ask, marking.tokens)), ("answer guard", answer_guard.escalate), ("last look", lambda m: last_look.look(m, rule, ask, right, marking)), ("relation review", lambda m: review_relations.look(m, rule, ask, right, marking.PEOPLE[book])), ("whole value", lambda m: review_short.look(m, rule, ask, right)), ("denial review", lambda m: review_denials.look(m, rule, ask, right))):
         n = look(m); need(n == m or n["state"] == "read" and n["answer"] == m["answer"] and m["state"] != "unreadable", f"{label}: the {step} did more than ask the judges"); steps.append([step, n["state"], n["why"]]) if n != m else None; m = n
     return dict(m, steps=steps)
 
+def by_key(book, given):
+    """What the key alone decides about answers; "read" is what it leaves open."""
+    key = get(HERE / f"key/{book}.json"); ask = {q["label"]: q["ask"] for q in get(HERE / f"books/{book}-questions.json")}; marking.RULES[book] = {l: tuple(k["marking"]) for l, k in key["questions"].items() if k["marking"]}; marking.PEOPLE[book] = key["people"]; review_short.FORMS = key["forms"]
+    return {a["label"]: decide(book, a["label"], ask[a["label"]], a["reply"], key["questions"][a["label"]]["answer"]) for a in given}
+
 def mark(out, name):
     """good, stale, wrong, refusal, unreadable, or read: the judges must decide. Their decisions are read from decisions.tsv."""
     run, sent, folder = opened(out, name); book = run["book"]; key = get(HERE / f"key/{book}.json"); ask = {q["label"]: q["ask"] for q in get(HERE / f"books/{book}-questions.json")}; given = answers(folder / "answers.jsonl", sent)
-    marking.RULES[book] = {l: tuple(k["marking"]) for l, k in key["questions"].items() if k["marking"]}; marking.PEOPLE[book] = key["people"]; review_short.FORMS = key["forms"]; need([a["label"] for a in given] == list(ask), f"{len(given)} of {len(ask)} questions are answered")
-    first = {a["label"]: decide(book, a["label"], ask[a["label"]], a["reply"], key["questions"][a["label"]]["answer"]) for a in given}; said = {a["label"]: brief(flat(first[a["label"]]["answer"] or a["reply"])) for a in given}; person = {}; reasons = {}
+    need([a["label"] for a in given] == list(ask), f"{len(given)} of {len(ask)} questions are answered")
+    first = by_key(book, given); said = {a["label"]: brief(flat(first[a["label"]]["answer"] or a["reply"])) for a in given}; person = {}; reasons = {}
     if (folder / "decisions.tsv").exists():
         csv.field_size_limit(10 ** 9)
         try:

@@ -8,6 +8,8 @@ Your program is started once for a book. It reads one JSON line at a time from s
 | `{"op": "finish"}` | `{"ok": true}` |
 | `{"op": "ask", "question": "..."}` | `{"items": [{"chapter": 3, "text": "..."}]}`, best first |
 
+Paragraphs in `text` are separated by an empty line. An item has these two fields and no others.
+
 `engines/words.py` is the shortest complete example. `engines/_shared.py` takes care of the lines and of a library that prints; with it a memory is three functions:
 
 ```python
@@ -18,6 +20,29 @@ _shared.serve(add, finish, ask)      # add(number, date, text), finish(), ask(qu
 ```sh
 python run.py memory out/mine press wrong -- python engines/my_memory.py
 ```
+
+`out/mine/messages.json` shows what the reader will see for each question. Look at a few before you pay for a reader.
+
+## Read, judge, compare
+
+Do this for `press` and `hotel` (`out/mine-hotel`), with the reader and the judges of [the real run](../README.md#a-real-run):
+
+```sh
+python run.py read out/mine first -- python readers/openai_compatible.py READER-MODEL
+python judge.py ask judged one out/mine/first out/mine-hotel/first -- python readers/openai_compatible.py JUDGE-MODEL
+python judge.py ask judged two out/mine/first out/mine-hotel/first -- python readers/openai_compatible.py OTHER-MODEL https://ADDRESS/v1 SECOND_KEY
+python judge.py third judged last one two out/mine/first out/mine-hotel/first -- python readers/openai_compatible.py THIRD-MODEL
+```
+
+Then put it beside the published ones, on the two public books:
+
+```sh
+python -c "import shutil; shutil.copy('results/states.tsv', 'out/states.tsv')"
+python rank.py add out/states.tsv "My memory" out/mine/first out/mine-hotel/first
+python rank.py table out/states.tsv hotel press
+```
+
+The published memories were read by GPT-6.3 Astra. With another reader, let it read them too: what each memory showed is in `results/messages/`.
 
 ## Rules
 
