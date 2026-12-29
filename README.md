@@ -73,6 +73,8 @@ python run.py mark out/words first
 
 The last command should say `Settled questions: 0 good of 49`, and 12 good of 12 that are not in the book. The reader in this example always says "not known". It shows why the two numbers must never be added up.
 
+To inspect the order of the quotations, run `python audit_order.py out/words`. This [optional check](docs/DESIGN.md#inspect-a-saved-memory-run) reads the saved messages and traffic locally. It leaves the reader input and marks untouched.
+
 ## A real run
 
 **What it costs, for one book:** 52 or 62 calls of the reader (about 2,300 tokens each) and up to 5 calls for each judge (about 10,000 each). A memory that writes with a model needs more: about 180 calls with Mem0, 300 to 330 with Hindsight, 90 to 160 with the notes, a few thousand tokens each. The texts go to the services you name. If a run stops, the same `read` or `ask` command goes on where it stopped.
@@ -105,7 +107,7 @@ The key decides about half of the answers by itself. [How the rest is judged](do
 
 `readers/openai_compatible.py` works with services that speak the chat completions form of OpenAI, also on your own computer. `readers/claude_code.py` and `readers/codex.py` use the signed-in commands `claude` and `codex` instead of a key.
 
-**Test your reader first.** Run `python run.py passages out/right press wrong`, then read, judge and mark as above. The reader should get nine of ten settled questions right and correctly decline nine of ten questions the book leaves unanswered. Several readers [fell short on this check](results/README.md#the-readers-own-test).
+**Test your reader first.** Run `python run.py passages out/right press wrong`, then read, judge and mark as above. Repeat for `hotel` with a fresh folder. Apply the 90% minimum separately to settled questions and to correct refusals in each book. For `press` this requires 45/49 and 11/12 respectively, with disputed Q20 set aside. For `hotel` it requires 40/44 and 8/8. Several readers [fell short on this check](results/README.md#the-readers-own-test).
 
 The check uses hand-picked excerpts. [Paragraph position can help locate relevant information](docs/DESIGN.md#position-cues-in-the-reader-check), so a high score here may not carry over to material returned by a memory.
 
@@ -139,7 +141,7 @@ python run.py memory out/mem0 press wrong --wait 21600 -- python engines/mem0_os
 
 The third book stays private. A model may one day have learned the two public ones by heart, and somebody may tune a memory to them. The hidden book is the check on material nobody could prepare for. It is also harder in its own way: most changing things in it have a nickname that the question does not use. So a lower number there alone is no proof of tuning.
 
-Each book has three editions (`wrong`, `silent`, `twin`) that differ only in 14 late remarks: out of date, about something else, or true. The table uses `wrong`. [Why](docs/DESIGN.md).
+Each book has three editions. Fourteen late remarks per book are out of date in `wrong`, about something else in `silent` and true in `twin`. The table uses `wrong`. [Other questions can share the edited passages](docs/DESIGN.md#comparing-editions).
 
 ## What a result does not show
 

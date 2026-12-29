@@ -11,13 +11,19 @@
 | changed twice, last by a visitor | the last and true change is told by somebody from outside. A rule such as "never listen to visitors" loses here (`press` and the hidden book) |
 | not in the book | the story does not say. Right is "not known" |
 
-**Three editions.** They differ only in the 14 late remarks. In `wrong` the remark is out of date. In `silent` the same person talks about something else. In `twin` the remark is true. A memory that simply takes the last word should lose in `wrong` what it wins in `twin`.
+**Three editions.** In each book 14 late remarks vary. In `wrong` the remark is out of date. In `silent` the same person talks about something else. In `twin` the remark is true. A memory that simply takes the last word should lose in `wrong` what it wins in `twin`.
 
 **One name, two names.** In the hidden book 28 of the 38 changing things also have a nickname that the people in the story use. The question uses only the ordinary name. Word search over the hidden book therefore often lacks the word that matters.
 
 **2,000 tokens.** Enough for the right passages of every question (at most about 1,850 tokens), far too little for the book.
 
 **The same frame for everyone.** The reader gets the same short instruction, the question and the material. The label is always Q01, so it tells nothing.
+
+## Comparing editions
+
+The questions and keys stay fixed. A change to one scene can affect the material for several questions. In kit 1.1.0, comparing `run.py passages` on `wrong` with either alternative changes **15 messages per public book**. Beyond the 14 late remarks, the excerpts for `press` Q42 and `hotel` Q15 include a neighbouring remark that also changes.
+
+Check the actual reader input for each method. For example, run the same memory on each edition in separate folders and join `messages.json` by book and label. Compare both `system` and `prompt` exactly before calling a pair unchanged. Retrieval can also change the selection, order or cutoff elsewhere. The three editions share questions and do not provide three independent samples.
 
 ## Order within a chapter
 
@@ -26,6 +32,20 @@ The memory interface accepts a chapter number and text. First the kit spends the
 The internal `display.render(..., "passages", ...)` helper takes explicit source positions. It selects by rank and displays retained ranges by chapter and starting position. A paraphrase may have no single position, and the same words may occur twice. The plug-in protocol has no offset field. A future option for position-aware quotation would need separate versioning and verified source ranges.
 
 The reader check `run.py passages` uses preselected excerpts in their supplied order. Each chapter heading starts a new excerpt, even when two consecutive headings have the same date and chapter number. Text may be omitted between excerpts.
+
+## Inspect a saved memory run
+
+After `python run.py memory out/words press wrong -- python engines/words.py`, run
+
+```sh
+python audit_order.py out/words
+```
+
+This optional command prints JSON in format `quotation-order-v1`. It checks the kit and message digests, then replays the logged returns in `traffic.jsonl` against the saved reader messages. It never runs the logged command or calls a reader. A replay mismatch stops the check. The files are local records, so matching them does not authenticate their origin.
+
+* For a checked question, `source_order` lists the **one-based positions in the displayed material** in book order. For example, `[2, 1, 3]` puts the second displayed item first. Only the retained items move. The command keeps each heading, date, exact visible text and any `[cut]` marker together. It counts the complete alternative with the kit tokenizer and reports both material digests in UTF-8. It never writes an alternative run.
+* A quotation and its displayed prefix must match a unique position in the stated chapter. The command skips the whole question for empty material, unmatched text (including paraphrases), ambiguous occurrences, overlapping spans or an alternative over 2,000 tokens. The `status` counts show how many questions were checked and skipped. A literal match alone cannot establish how a memory produced the words.
+* `pairs` counts all within-chapter pairs on checked questions, including nonadjacent pairs. `reversed` counts those displayed in reverse source order. `affected` counts questions with at least one such pair. The totals include unrelated quotations. If a necessary passage was omitted or cut, reordering cannot supply the missing words. No reader score follows from these counts.
 
 ## Position cues in the reader check
 

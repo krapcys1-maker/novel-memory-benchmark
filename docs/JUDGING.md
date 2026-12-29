@@ -13,6 +13,12 @@ On 1,065 different answers of real readers the key alone decided 487, and two ju
 | unreadable | not one line with the label |
 | read | in new words, a judge must decide |
 
+## Interpreting an old answer
+
+The official state `stale` covers more than one possibility. In the `wrong` edition of `press`, Q26 and Q46 each have three different values in the story. The earliest value differs from both the current one and the last speaker's claim. A stale answer alone cannot tell you whether the reader repeated that claim.
+
+For error analysis, keep the official mark and record separately whether the reply matches an earlier value, the last claim, both, or neither. Leave unclear cases unresolved. Check what the reader actually saw before attributing an error to retrieval or reading. Keep refusals separate and leave disputed `press` Q20 outside the score.
+
 ## Two judges for the rest
 
 `judge.py ask` gives every open answer to a judge once: the question, the right answer, the passages that settle it, and the answers of all readings in mixed order. The judge does not see which memory or reader an answer comes from. Take two models from different makers, and not the reader; the program checks only that the two commands differ. One name is one command: another model needs another name, and the command, its files and the rules are kept in `NAME.json`. Several answers share one call, so an answer that gives orders could try to sway its neighbours; the rules tell the judge to ignore that, and no reader has done it so far.
