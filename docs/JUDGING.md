@@ -15,9 +15,24 @@ On 1,065 different answers of real readers the key alone decided 487, and two ju
 
 ## Interpreting an old answer
 
-The official state `stale` covers more than one possibility. In the `wrong` edition of `press`, Q26 and Q46 each have three different values in the story. The earliest value differs from both the current one and the last speaker's claim. A stale answer alone cannot tell you whether the reader repeated that claim.
+The official state `stale` covers more than one possibility. In 12 of the 14 late-remark questions in `press`, edition `wrong`, the earlier value, the current value and the late claim are all distinct. In Q27 (Tideline) and Q47 (Anita), the late claim repeats the earlier value. A stale answer alone cannot tell you which passage the reader used.
 
 For error analysis, keep the official mark and record separately whether the reply matches an earlier value, the last claim, both, or neither. Leave unclear cases unresolved. Check what the reader actually saw before attributing an error to retrieval or reading. Keep refusals separate and leave disputed `press` Q20 outside the score.
+
+### Optional Press report
+
+This example covers Q26 and Q46 in `press`, edition `wrong`. Use `python -B audit_late.py --published` for the six published memory entries, each read twice. Use `python -B audit_late.py --reading out/words/readings/first` for one [settled reading](READER-AUDITS.md#two-settled-readings), including a reading of the supplied passages.
+
+| Question | Earlier value | Late claim | Current value |
+|---|---|---|---|
+| Q26, destination of board offcuts | school (ch. 11) | library (ch. 29) | youth club (ch. 21) |
+| Q46, material for tying postal orders | hemp string (ch. 10) | raffia (ch. 27) | cotton tape (ch. 18) |
+
+`press-late-v1` prints JSON and leaves every file and mark unchanged. Each row keeps the official `state` alongside a separate `match`. The report accepts only [listed short answers](../audit_late.py), ignoring case, ordinary spacing and a final period. `earlier` and `late` identify a whole answer. `both` is a bare pair joined by “and”, in either order. `unmatched` covers everything else, including the current value and refusals.
+
+The `review` count overlaps the four categories. It flags lists naming both values, conflicts with the mark, and unresolved text such as “not raffia”, “string”, alternatives and full sentences. A plain “not known” marked as a refusal needs no further review. The report compares answer wording only. Even a match with the late claim cannot establish that the reader saw or used it.
+
+In the published Q46 readings, three of five `stale` answers match hemp string and two match raffia. An earlier and a later answer both earn zero. Repeated readings can share the same input.
 
 ## Incomplete or incompatible verdicts
 
