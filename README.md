@@ -77,6 +77,8 @@ The last command should say `Settled questions: 0 good of 49`, and 12 good of 12
 
 To inspect the order of the quotations, run `python audit_order.py out/words`. This [optional check](docs/DESIGN.md#inspect-a-saved-memory-run) reads the saved messages and traffic locally. It leaves the reader input and marks untouched.
 
+Two [offline reader checks](docs/READER-AUDITS.md) compare repeated answers and inspect the evidence available for a correct “not known”. Try `python audit_repeats.py --published` or `python audit_refusals.py --published` on the two public books. The checks leave the scores unchanged.
+
 ## A real run
 
 **What it costs, for one book:** 52 or 62 calls of the reader (about 2,300 tokens each) and up to 5 calls for each judge (about 10,000 each). A memory that writes with a model needs more: about 180 calls with Mem0, 300 to 330 with Hindsight, 90 to 160 with the notes, a few thousand tokens each. The texts go to the services you name. If a run stops, the same `read` or `ask` command goes on where it stopped.
