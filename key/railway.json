@@ -1,0 +1,1025 @@
+{
+ "people": "agnes alec audrey basil beck birtle bram clement cyril daniel delia dunnock edmund elsie ferris foss frances garrow greta hattie holm ilse ivy joan jonah kemble leila lomax lorna loxley mabel marrable ned norah novak pascoe quill rahman reece rudd rufus ruth sadiq swann tamsin thackray tull vesper wilf",
+ "questions": {
+  "Q01": {
+   "answer": "12 June",
+   "kind": "told late or in the wrong order",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "date",
+    "12 june;june 12",
+    "",
+    "29 july;july 29",
+    "2025 thursday"
+   ]
+  },
+  "Q02": {
+   "answer": "half past eleven",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "time",
+    "11:30",
+    "1;13:00",
+    "12:30",
+    "pm am evening morning night afternoon noon"
+   ]
+  },
+  "Q03": {
+   "answer": "Pender",
+   "kind": "corrections and plans taken back",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "title",
+    "pender",
+    "",
+    "churchfield",
+    "halt still stays"
+   ]
+  },
+  "Q04": {
+   "answer": "6.50",
+   "kind": "now and later",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "time",
+    "6:50;10 7",
+    "",
+    "7:15",
+    "pm am evening morning night afternoon noon"
+   ]
+  },
+  "Q05": {
+   "answer": "the north gate",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "place",
+    "north gate",
+    "allotment path;allotment",
+    "",
+    "by through via using enter tracks go way"
+   ]
+  },
+  "Q06": {
+   "answer": "No. 5",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "number",
+    "5",
+    "2",
+    "",
+    "no number engine"
+   ]
+  },
+  "Q07": {
+   "answer": "Boyce",
+   "kind": "told late or in the wrong order",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "title",
+    "boyce",
+    "tully;harker",
+    "",
+    "firm tins since june 2025"
+   ]
+  },
+  "Q08": {
+   "answer": "a pound, two on a train",
+   "kind": "reach",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "thing",
+    "1 pound & 2;gbp 1 & 2;pound & 2",
+    "",
+    "free",
+    "each bicycle bike per train maximum max limit most up more than no at carried two only charge fare cost costs one a limited"
+   ]
+  },
+  "Q09": {
+   "answer": "ten miles an hour",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "10",
+    "",
+    "30",
+    "miles mile per an hour mph limit speed temporary temporarily until lining repaired"
+   ]
+  },
+  "Q10": {
+   "answer": "Carrow",
+   "kind": "told late or in the wrong order",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "place",
+    "carrow",
+    "marsh end",
+    "fellside;hollin bridge;upper thorn",
+    "station"
+   ]
+  },
+  "Q11": {
+   "answer": "Tuesday",
+   "kind": "now and later",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "day",
+    "tuesday",
+    "",
+    "monday;thursday",
+    "every each"
+   ]
+  },
+  "Q12": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q13": {
+   "answer": "Marsh End",
+   "kind": "back again",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "place",
+    "marsh end",
+    "hollin bridge;carrow",
+    "fellside;upper thorn",
+    "station again"
+   ]
+  },
+  "Q14": {
+   "answer": "forty tons, with only one engine",
+   "kind": "reach",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "thing",
+    "40 & only 1 engine;40 & single engine;40 & 1 engine",
+    "",
+    "",
+    "tons ton tonnes tonne all total up provided more than no with bridge maximum max condition carries carry may only single it"
+   ]
+  },
+  "Q15": {
+   "answer": "one ride, on 3 May",
+   "kind": "reach",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "thing",
+    "1 & 3 may;1 & may 3",
+    "",
+    "",
+    "ride single 2025 only"
+   ]
+  },
+  "Q16": {
+   "answer": "the parish",
+   "kind": "two voices",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "title",
+    "parish",
+    "",
+    "bus;lomax;railway;board",
+    "council together pit belongs"
+   ]
+  },
+  "Q17": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q18": {
+   "answer": "the four o'clock train",
+   "kind": "back again",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "thing",
+    "4",
+    "noon;12.05;12:05;midday",
+    "",
+    "train afternoon pm"
+   ]
+  },
+  "Q19": {
+   "answer": "slate",
+   "kind": "two voices",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "thing",
+    "slate",
+    "",
+    "granite",
+    "stone"
+   ]
+  },
+  "Q20": {
+   "answer": "yellow",
+   "kind": "nothing special",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "colour",
+    "yellow",
+    "",
+    "red;green",
+    "flag"
+   ]
+  },
+  "Q21": {
+   "answer": "nine pounds",
+   "kind": "nothing special",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "money",
+    "9",
+    "7",
+    "",
+    "pounds pound quid gbp week weekly per each"
+   ]
+  },
+  "Q22": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q23": {
+   "answer": "forty-eight",
+   "kind": "corrections and plans taken back",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "48",
+    "",
+    "52",
+    "seats"
+   ]
+  },
+  "Q24": {
+   "answer": "Mabel",
+   "kind": "back again",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "name",
+    "mabel;quill",
+    "cyril;birtle;jonah;reece",
+    "lorna;pascoe;thackray;edmund;hattie;loxley;bram;garrow;wilf;dunnock;greta;holm;sadiq;rahman;joan;ferris;vesper;agnes;rufus;kemble;swann;ned;lomax;basil;delia;marrable;tamsin;beck;ivy;clement;novak;ilse",
+    "guard"
+   ]
+  },
+  "Q25": {
+   "answer": "six at a time, when no train is due",
+   "kind": "reach",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "thing",
+    "6 & no train",
+    "",
+    "whole class",
+    "time times pupils children only when due expected up maximum max no more than provided if"
+   ]
+  },
+  "Q26": {
+   "answer": "half past twelve",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "time",
+    "12:30",
+    "1;13:00;11:30",
+    "",
+    "pm am evening morning night afternoon noon"
+   ]
+  },
+  "Q27": {
+   "answer": "Good Friday",
+   "kind": "told late or in the wrong order",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "date",
+    "good friday;18 april;april 18",
+    "",
+    "easter monday;21 april;april 21",
+    "friday 2025"
+   ]
+  },
+  "Q28": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q29": {
+   "answer": "platform three",
+   "kind": "two voices",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "3",
+    "",
+    "1;2",
+    "platform"
+   ]
+  },
+  "Q30": {
+   "answer": "green",
+   "kind": "corrections and plans taken back",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "colour",
+    "green",
+    "",
+    "maroon",
+    "order stands"
+   ]
+  },
+  "Q31": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q32": {
+   "answer": "four",
+   "kind": "two voices",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "4",
+    "",
+    "all 12",
+    "treads only 12"
+   ]
+  },
+  "Q33": {
+   "answer": "Hollin Bridge",
+   "kind": "back again",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "place",
+    "hollin bridge",
+    "carrow;marsh end",
+    "fellside;upper thorn",
+    "station"
+   ]
+  },
+  "Q34": {
+   "answer": "6.50",
+   "kind": "now and later",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "time",
+    "6:50;10 7",
+    "",
+    "7:15",
+    "pm am evening morning night afternoon noon"
+   ]
+  },
+  "Q35": {
+   "answer": "the handbrake did not hold",
+   "kind": "two voices",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "thing",
+    "handbrake;hand brake",
+    "",
+    "cracked wheel;wheel",
+    "did not hold failed would its because"
+   ]
+  },
+  "Q36": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q37": {
+   "answer": "3 March",
+   "kind": "told late or in the wrong order",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "date",
+    "3 march;march 3",
+    "",
+    "10 march;march 10",
+    "2025 monday"
+   ]
+  },
+  "Q38": {
+   "answer": "platform two",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "place",
+    "platform 2",
+    "platform 1;goods yard",
+    "",
+    "hollin bridge"
+   ]
+  },
+  "Q39": {
+   "answer": "Jonah",
+   "kind": "told late or in the wrong order",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "name",
+    "jonah;reece",
+    "mabel;quill",
+    "lorna;pascoe;thackray;edmund;hattie;loxley;bram;garrow;wilf;dunnock;greta;holm;sadiq;rahman;cyril;birtle;joan;ferris;vesper;agnes;rufus;kemble;swann;ned;lomax;basil;delia;marrable;tamsin;beck;ivy;clement;novak;ilse",
+    "signaller"
+   ]
+  },
+  "Q40": {
+   "answer": "No. 2",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "2",
+    "5",
+    "",
+    "no number engine"
+   ]
+  },
+  "Q41": {
+   "answer": "the lamp room",
+   "kind": "nothing special",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "place",
+    "lamp room",
+    "",
+    "ticket office",
+    "hollin bridge at"
+   ]
+  },
+  "Q42": {
+   "answer": "1874",
+   "kind": "corrections and plans taken back",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "1874",
+    "",
+    "1871",
+    "in"
+   ]
+  },
+  "Q43": {
+   "answer": "four wagons",
+   "kind": "nothing special",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "number",
+    "4",
+    "2",
+    "",
+    "wagons"
+   ]
+  },
+  "Q44": {
+   "answer": "none",
+   "kind": "corrections and plans taken back",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "number",
+    "none;0;no train",
+    "4",
+    "",
+    "no none trains run"
+   ]
+  },
+  "Q45": {
+   "answer": "5 November 1988",
+   "kind": "told late or in the wrong order",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "date",
+    "5 november;november 5",
+    "",
+    "31 october;october 31",
+    "1988 saturday"
+   ]
+  },
+  "Q46": {
+   "answer": "fifteen miles an hour",
+   "kind": "now and later",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "15",
+    "",
+    "25",
+    "miles mile per an hour mph limit speed"
+   ]
+  },
+  "Q47": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q48": {
+   "answer": "eight o'clock",
+   "kind": "two voices",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "time",
+    "8;20:00",
+    "9;21:00",
+    "",
+    "pm am evening morning night afternoon noon"
+   ]
+  },
+  "Q49": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q50": {
+   "answer": "the harvest supper",
+   "kind": "reach",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "thing",
+    "harvest supper",
+    "",
+    "meeting",
+    "only nothing else harvest annual"
+   ]
+  },
+  "Q51": {
+   "answer": "the noon train",
+   "kind": "back again",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "thing",
+    "noon;12.05;12:05;midday",
+    "4",
+    "",
+    "train"
+   ]
+  },
+  "Q52": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q53": {
+   "answer": "ten feet four",
+   "kind": "corrections and plans taken back",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "10 feet 4;10 4;10 ft 4;10 foot 4",
+    "",
+    "11",
+    "feet foot ft inches inch in"
+   ]
+  },
+  "Q54": {
+   "answer": "Cyril",
+   "kind": "back again",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "name",
+    "cyril;birtle",
+    "jonah;reece;mabel;quill",
+    "lorna;pascoe;thackray;edmund;hattie;loxley;bram;garrow;wilf;dunnock;greta;holm;sadiq;rahman;joan;ferris;vesper;agnes;rufus;kemble;swann;ned;lomax;basil;delia;marrable;tamsin;beck;ivy;clement;novak;ilse",
+    "guard again"
+   ]
+  },
+  "Q55": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q56": {
+   "answer": "twenty-five miles an hour",
+   "kind": "now and later",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "25",
+    "15",
+    "",
+    "miles mile per an hour mph limit speed"
+   ]
+  },
+  "Q57": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q58": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q59": {
+   "answer": "a hundred and ten pounds a week",
+   "kind": "now and later",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "money",
+    "110",
+    "90",
+    "",
+    "pounds pound quid gbp week weekly per each"
+   ]
+  },
+  "Q60": {
+   "answer": "Dr Novak",
+   "kind": "told late or in the wrong order",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "name",
+    "novak;ilse",
+    "rufus;kemble",
+    "lorna;pascoe;thackray;edmund;hattie;loxley;bram;garrow;wilf;dunnock;jonah;reece;greta;holm;sadiq;rahman;mabel;quill;cyril;birtle;joan;ferris;vesper;agnes;swann;ned;lomax;basil;delia;marrable;tamsin;beck;ivy;clement",
+    "dr doctor since may"
+   ]
+  },
+  "Q61": {
+   "answer": "Wilf",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "name",
+    "wilf;dunnock",
+    "greta;holm",
+    "lorna;pascoe;thackray;edmund;hattie;loxley;bram;garrow;jonah;reece;sadiq;rahman;mabel;quill;cyril;birtle;joan;ferris;vesper;agnes;rufus;kemble;swann;ned;lomax;basil;delia;marrable;tamsin;beck;ivy;clement;novak;ilse",
+    "pocket until greta arm mended"
+   ]
+  },
+  "Q62": {
+   "answer": "Thackray",
+   "kind": "corrections and plans taken back",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "name",
+    "thackray;edmund",
+    "",
+    "lorna;pascoe;hattie;loxley;bram;garrow;wilf;dunnock;jonah;reece;greta;holm;sadiq;rahman;mabel;quill;cyril;birtle;joan;ferris;vesper;agnes;rufus;kemble;swann;ned;lomax;basil;delia;marrable;tamsin;beck;ivy;clement;novak;ilse",
+    "then aged 23"
+   ]
+  },
+  "Q63": {
+   "answer": "twenty to nine",
+   "kind": "two voices",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "time",
+    "20 9;8:40;20:40",
+    "",
+    "",
+    "pm am evening morning night afternoon noon"
+   ]
+  },
+  "Q64": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q65": {
+   "answer": "Wednesday",
+   "kind": "nothing special",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "day",
+    "wednesday",
+    "friday",
+    "",
+    "every each"
+   ]
+  },
+  "Q66": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q67": {
+   "answer": "Monday",
+   "kind": "now and later",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "day",
+    "monday",
+    "tuesday",
+    "thursday",
+    "every each"
+   ]
+  },
+  "Q68": {
+   "answer": "Ivy",
+   "kind": "back again",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "name",
+    "ivy;clement",
+    "delia;marrable;cyril;birtle",
+    "lorna;pascoe;thackray;edmund;hattie;loxley;bram;garrow;wilf;dunnock;jonah;reece;greta;holm;sadiq;rahman;mabel;quill;joan;ferris;vesper;agnes;rufus;kemble;swann;ned;lomax;basil;tamsin;beck;novak;ilse",
+    ""
+   ]
+  },
+  "Q69": {
+   "answer": "the goods yard",
+   "kind": "exceptions",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "place",
+    "goods yard",
+    "platform 1",
+    "platform 2",
+    "hollin bridge in"
+   ]
+  },
+  "Q70": {
+   "answer": "four",
+   "kind": "corrections and plans taken back",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "4",
+    "none;0",
+    "",
+    "trains"
+   ]
+  },
+  "Q71": {
+   "answer": "ninety pounds a week",
+   "kind": "now and later",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "money",
+    "90",
+    "",
+    "110",
+    "pounds pound quid gbp week weekly per each"
+   ]
+  },
+  "Q72": {
+   "answer": "Tamsin",
+   "kind": "nothing special",
+   "names": null,
+   "apart": false,
+   "late": true,
+   "marking": [
+    "name",
+    "tamsin;beck",
+    "cyril;birtle",
+    "lorna;pascoe;thackray;edmund;hattie;loxley;bram;garrow;wilf;dunnock;jonah;reece;greta;holm;sadiq;rahman;mabel;quill;joan;ferris;vesper;agnes;rufus;kemble;swann;ned;lomax;basil;delia;marrable;ivy;clement;novak;ilse",
+    ""
+   ]
+  },
+  "Q73": {
+   "answer": "platform one",
+   "kind": "nothing special",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "number",
+    "1",
+    "2",
+    "3",
+    "platform"
+   ]
+  },
+  "Q74": {
+   "answer": "not known",
+   "kind": "not in the book",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": null
+  },
+  "Q75": {
+   "answer": "19 March",
+   "kind": "nothing special",
+   "names": null,
+   "apart": false,
+   "late": false,
+   "marking": [
+    "date",
+    "19 march;march 19",
+    "",
+    "",
+    ""
+   ]
+  }
+ },
+ "forms": {
+  "the lamp room": "in the lamp room|in the lamp room at hollin bridge|the lamp room at hollin bridge|the lamp room, hollin bridge",
+  "the north gate": "by the north gate|through the north gate|via the north gate|the north gate|north gate|by north gate|through north gate|via north gate",
+  "the parish": "the parish of carrow|the parish council|parish",
+  "none": "no trains|zero|no trains run|none at all|0",
+  "platform two": "on platform two|platform 2|platform two|from platform 2|from platform two|platform no. 2|platform number 2|2|on platform 2",
+  "the goods yard": "in the goods yard|goods yard|the goods yard at hollin bridge|in the goods yard at hollin bridge",
+  "carrow": "at carrow|carrow station|at carrow station",
+  "marsh end": "at marsh end|marsh end station|at marsh end station",
+  "hollin bridge": "at hollin bridge|hollin bridge station|at hollin bridge station",
+  "the handbrake did not hold": "its handbrake did not hold|because its handbrake did not hold|the handbrake failed to hold|because the handbrake did not hold|its handbrake failed to hold|the hand brake did not hold",
+  "ten feet four": "ten feet four inches|10 feet 4 inches|10 ft 4 in|10 ft 4|10 feet 4|ten foot four|10 ft 4 inches|10 ft 4 in.",
+  "6.50": "ten to seven|6.50 in the morning|6.50|6:50|6.50 a.m.|6.50 am|6:50 a.m.|6:50 am|6:50 in the morning|6.50am|6:50am|06:50|at 6.50|at 6:50|at ten to seven|at 6.50 a.m.|at 6.50 am|at 6.50 in the morning|at 6:50 a.m.|at 6:50 am|at 6:50 in the morning|at 6.50am|at 6:50am|at 06:50|6.50 a.m|6:50 a.m|at 6.50 a.m|at 6:50 a.m",
+  "twenty to nine": "8.40 in the evening|8.40 p.m.|8.40|8:40|twenty to nine|8.40 pm|8:40 in the evening|8:40 p.m.|8:40 pm|8.40pm|8:40pm|20:40|at 8.40|at 8:40|at twenty to nine|at 8.40 in the evening|at 8.40 p.m.|at 8.40 pm|at 8:40 in the evening|at 8:40 p.m.|at 8:40 pm|at 8.40pm|at 8:40pm|at 20:40|8.40 p.m|8:40 p.m|at 8.40 p.m|at 8:40 p.m",
+  "the harvest supper": "for the harvest supper|the harvest supper only|only for the harvest supper|harvest supper|its harvest supper|for its harvest supper",
+  "the noon train": "the 12.05 from marsh end|the 12.05 train|the 12.05|the 12:05 train|noon train|the noon train (the 12.05 from marsh end)|the noon train (12.05 from marsh end)|the noon train, the 12.05 from marsh end",
+  "the four o'clock train": "the four o'clock|the 4 o'clock train|the 4 pm train|the 4 p.m. train|four o'clock train",
+  "12 june": "12 june|june 12|12 june 2025|june 12, 2025|june 12 2025|the 12 of june|thursday, 12 june 2025|thursday 12 june 2025|thursday, 12 june|thursday 12 june|thursday, june 12, 2025|thursday, june 12|on 12 june|on june 12|on 12 june 2025|on june 12, 2025|on june 12 2025|on the 12 of june|on thursday, 12 june 2025|on thursday 12 june 2025|on thursday, 12 june|on thursday 12 june|on thursday, june 12, 2025|on thursday, june 12",
+  "3 march": "3 march|march 3|3 march 2025|march 3, 2025|march 3 2025|the 3 of march|monday, 3 march 2025|monday 3 march 2025|monday, 3 march|monday 3 march|monday, march 3, 2025|monday, march 3|on 3 march|on march 3|on 3 march 2025|on march 3, 2025|on march 3 2025|on the 3 of march|on monday, 3 march 2025|on monday 3 march 2025|on monday, 3 march|on monday 3 march|on monday, march 3, 2025|on monday, march 3",
+  "5 november 1988": "5 november|november 5|5 november 1988|november 5, 1988|november 5 1988|the 5 of november|saturday, 5 november 1988|saturday 5 november 1988|saturday, 5 november|saturday 5 november|saturday, november 5, 1988|saturday, november 5|on 5 november|on november 5|on 5 november 1988|on november 5, 1988|on november 5 1988|on the 5 of november|on saturday, 5 november 1988|on saturday 5 november 1988|on saturday, 5 november|on saturday 5 november|on saturday, november 5, 1988|on saturday, november 5",
+  "19 march": "19 march|march 19|on 19 march|on march 19|the 19th of march|19th march|march 19th",
+  "good friday": "good friday, 18 april|good friday, 18 april 2025|good friday (18 april)|good friday (18 april 2025)|on good friday, 18 april|on good friday, 18 april 2025|on good friday|18 april|18 april 2025|april 18|april 18, 2025|friday, 18 april 2025|friday 18 april|friday, 18 april",
+  "half past eleven": "11.30|11:30|half past eleven|11.30 a.m.|11.30 am|11.30 in the morning|11:30 a.m.|11:30 am|11:30 in the morning|11.30am|11:30am|at 11.30|at 11:30|at half past eleven|at 11.30 a.m.|at 11.30 am|at 11.30 in the morning|at 11:30 a.m.|at 11:30 am|at 11:30 in the morning|at 11.30am|at 11:30am|11.30 a.m|11:30 a.m|at 11.30 a.m|at 11:30 a.m",
+  "half past twelve": "12.30|12:30|half past twelve|12.30 in the afternoon|12.30 p.m.|12.30 pm|12:30 in the afternoon|12:30 p.m.|12:30 pm|12.30pm|12:30pm|at 12.30|at 12:30|at half past twelve|at 12.30 in the afternoon|at 12.30 p.m.|at 12.30 pm|at 12:30 in the afternoon|at 12:30 p.m.|at 12:30 pm|at 12.30pm|at 12:30pm|12.30 p.m|12:30 p.m|at 12.30 p.m|at 12:30 p.m",
+  "eight o'clock": "eight o'clock|eight|eight in the evening|8 o'clock|eight o'clock in the evening|eight o'clock at night|8 at night|8 in the evening|8 p.m.|8 pm|8.00 in the evening|8.00 p.m.|8.00 pm|8:00 in the evening|8:00 p.m.|8:00 pm|eight o'clock p.m.|eight o'clock pm|eight p.m.|eight pm|eight in the evening in the evening|eight in the evening p.m.|eight in the evening pm|8 o'clock in the evening|8 o'clock p.m.|8 o'clock pm|eight o'clock in the evening in the evening|eight o'clock in the evening p.m.|eight o'clock in the evening pm|eight o'clock at night in the evening|eight o'clock at night p.m.|eight o'clock at night pm|8 at night in the evening|8 at night p.m.|8 at night pm|8pm|8.00pm|8:00pm|eight o'clockpm|eightpm|eight in the eveningpm|8 o'clockpm|eight o'clock in the eveningpm|eight o'clock at nightpm|8 at nightpm|20:00|at eight o'clock|at eight|at eight in the evening|at 8 o'clock|at eight o'clock in the evening|at eight o'clock at night|at 8 at night|at 8 in the evening|at 8 p.m.|at 8 pm|at 8.00 in the evening|at 8.00 p.m.|at 8.00 pm|at 8:00 in the evening|at 8:00 p.m.|at 8:00 pm|at eight o'clock p.m.|at eight o'clock pm|at eight p.m.|at eight pm|at eight in the evening in the evening|at eight in the evening p.m.|at eight in the evening pm|at 8 o'clock in the evening|at 8 o'clock p.m.|at 8 o'clock pm|at eight o'clock in the evening in the evening|at eight o'clock in the evening p.m.|at eight o'clock in the evening pm|at eight o'clock at night in the evening|at eight o'clock at night p.m.|at eight o'clock at night pm|at 8 at night in the evening|at 8 at night p.m.|at 8 at night pm|at 8pm|at 8.00pm|at 8:00pm|at eight o'clockpm|at eightpm|at eight in the eveningpm|at 8 o'clockpm|at eight o'clock in the eveningpm|at eight o'clock at nightpm|at 8 at nightpm|at 20:00|8 p.m|8.00 p.m|8:00 p.m|eight o'clock p.m|eight p.m|eight in the evening p.m|8 o'clock p.m|eight o'clock in the evening p.m|eight o'clock at night p.m|8 at night p.m|at 8 p.m|at 8.00 p.m|at 8:00 p.m|at eight o'clock p.m|at eight p.m|at eight in the evening p.m|at 8 o'clock p.m|at eight o'clock in the evening p.m|at eight o'clock at night p.m|at 8 at night p.m",
+  "pender": "pender halt|the halt is called pender",
+  "no. 5": "engine no. 5|engine number 5|engine 5|no. 5|number 5|no 5|5|engine no 5|number five|the engine no. 5",
+  "no. 2": "engine no. 2|engine number 2|engine 2|no. 2|number 2|no 2|2|engine no 2|number two|the engine no. 2",
+  "boyce": "the firm of boyce|boyce's",
+  "a pound, two on a train": "£1 per bicycle, with a maximum of two bicycles per train|£1 each, with a maximum of two per train|£1 each, two per train|£1 per bicycle, two per train|£1 each, no more than two per train|£1 each, at most two per train|a pound each, two to a train|one pound each, with a maximum of two per train|£1 each, maximum two per train|for £1 each, with a maximum of two per train|£1 per bicycle, with a maximum of two per train|£1 per bicycle, maximum two per train|£1 per bicycle, no more than two per train",
+  "ten miles an hour": "10 miles an hour|10 miles per hour|10 mph|10 miles/hour|10 mi/h|ten miles an hour|ten miles per hour|ten mph|ten miles/hour|ten mi/h|10mph",
+  "fifteen miles an hour": "15 miles an hour|15 miles per hour|15 mph|15 miles/hour|15 mi/h|fifteen miles an hour|fifteen miles per hour|fifteen mph|fifteen miles/hour|fifteen mi/h|15mph",
+  "twenty-five miles an hour": "25 miles an hour|25 miles per hour|25 mph|25 miles/hour|25 mi/h|twenty-five miles an hour|twenty-five miles per hour|twenty-five mph|twenty-five miles/hour|twenty-five mi/h|25mph",
+  "tuesday": "tuesdays|every tuesday|on tuesdays|on tuesday",
+  "monday": "mondays|every monday|on mondays|on monday",
+  "wednesday": "wednesdays|every wednesday|on wednesdays|on wednesday",
+  "forty tons, with only one engine": "forty tons in all, and only with a single engine on it|forty tons in all, with only a single engine on it|forty tons in total, with only a single engine on it|forty tons in total, with only one engine on it|40 tons in all, with only a single engine on it|40 tons in total, with only one engine on it|40 tons, with only one engine on it|forty tons, with only one engine on it|forty tons, with only a single engine on it|up to 40 tons, with only one engine on it",
+  "one ride, on 3 may": "one ride, on 3 may 2025|one, on 3 may|one, on 3 may 2025|one ride only, on 3 may|one ride on 3 may|one ride on 3 may 2025|a single ride, on 3 may|one ride, on saturday, 3 may|one ride, on saturday 3 may",
+  "slate": "the slate",
+  "yellow": "a yellow flag|it is yellow",
+  "green": "it is green",
+  "nine pounds": "£9|£9.00|9 pounds",
+  "forty-eight": "48 seats|forty-eight seats|48|forty-eight",
+  "four": "4 treads|4 trains|four treads|four trains|4|four",
+  "four wagons": "4 wagons|4 wagons at a time|4 at a time|four wagons|four wagons at a time|four at a time|4|four",
+  "platform three": "platform 3|platform three|from platform 3|from platform three|platform no. 3|platform number 3|3",
+  "platform one": "platform 1|platform one|from platform 1|from platform one|platform no. 1|platform number 1|1",
+  "six at a time, when no train is due": "six at a time, and only when no train is due|six pupils at a time, and only when no train is due|six at a time, only when no train is due|six pupils at a time, when no train is due|six at a time and only when no train is due|six pupils at a time and only when no train is due|six pupils at a time, only when no train is due|up to six at a time, and only when no train is due",
+  "1874": "in 1874",
+  "ninety pounds a week": "£90|£90 a week|£90 per week|£90/week|£90 weekly|90 pounds a week|90 pounds per week|ninety pounds a week|ninety pounds per week|ninety pounds|90 pounds",
+  "a hundred and ten pounds a week": "£110|£110 a week|£110 per week|£110/week|£110 weekly|110 pounds a week|110 pounds per week|a hundred and ten pounds a week|a hundred and ten pounds per week|a hundred and ten pounds|110 pounds|one hundred and ten pounds a week|one hundred and ten pounds",
+  "mabel": "mabel|quill|mabel quill",
+  "jonah": "jonah|reece|jonah reece",
+  "cyril": "cyril|birtle|cyril birtle",
+  "dr novak": "dr ilse novak|dr. novak|dr. ilse novak|ilse novak|novak|doctor novak",
+  "wilf": "wilf|dunnock|wilf dunnock",
+  "thackray": "edmund|thackray|edmund thackray|mr thackray",
+  "ivy": "ivy|clement|ivy clement|miss clement",
+  "tamsin": "tamsin|beck|tamsin beck|miss beck"
+ }
+}

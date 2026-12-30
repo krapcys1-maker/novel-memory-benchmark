@@ -39,9 +39,12 @@ Start a fresh table for this kit. Use a new entry name and the same two books wh
 ```sh
 python rank.py add out/states.tsv "My memory" out/mine/first out/mine-hotel/first
 python rank.py table out/states.tsv hotel press
+python rank.py kinds out/states.tsv
 ```
 
-Keep the reader and judges fixed across entries. The published table predates kit 1.1.0. To work with that table, use [the earlier kit](VERSIONS.md). The published memories were read by GPT-6.3 Astra. You can inspect their original messages in `results/messages/`.
+For all four public books, build, read and judge `archive` and `railway` in the same way and name all four readings in one `add` command.
+
+Keep the reader and judges fixed across entries. The first published table, of 29 December, predates kit 1.1.0. To work with that table, use [the earlier kit](VERSIONS.md). The published memories were read by GPT-6.3 Astra. You can inspect their original messages in `results/messages/`.
 
 ## Rules
 

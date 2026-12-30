@@ -4,40 +4,43 @@
 
 A memory system reads a whole novel once, chapter by chapter, about 100,000 words. In the novel things change: somebody else gets the key, the shop moves, a price goes up. Sometimes a person who has been away repeats, much later, how it used to be. Then the memory is asked short questions such as "Who feeds the goat now?" (an invented example) and hands over at most 2,000 tokens. A language model that sees nothing else answers.
 
-So this measures what an assistant with a memory needs most: the **present** state, not just something similar that was said once.
+So this measures whether a memory brings the **present** state, not just something similar that was said once.
 
-**Kit 1.2.0** requires an explicit decision when the story has no answer and a judge votes `refusal`. A person reviews answers over 4,000 characters in full. The ranking below predates both this change and the Hotel Q06 excerpt correction in 1.1.0. [Which files changed and how to reproduce the original table](docs/VERSIONS.md).
+**Kit 1.3.0** adds two novels. [`archive` asks whether a memory can join facts that were told far apart, `railway` whether it knows from when and until when something holds](docs/ARCHIVE-AND-RAILWAY.md). [What changed between the versions and how to reproduce an earlier table](docs/VERSIONS.md).
 
-## Ranking, 29 December 2026
+## Ranking, 30 December 2026
 
 <!-- TABLE -->
-| Place | Memory | Right, mean of the books | 95 of 100 | baths, of 50 | hotel, of 44 | press, of 49 | late remark, of 42 | one name, of 10 | two names, of 28 | not in the book, of 32 |
-|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|  | (the right passages) | 100 % |  | 50 | 44 | 49 | 42 | 10 | 28 | 32 |
-| 1 | Hindsight | 72 % | 66 to 78 | 27.5 | 39.5 | 35.5 | 23.5 | 9.5 | 8.5 | 32 |
-| 1 | Word search | 69 % | 61 to 76 | 22 | 33 | 42.5 | 25 | 10 | 0 | 32 |
-| 1 | Mem0 | 68 % | 62 to 74 | 25 | 39.5 | 32 | 25 | 8.5 | 5.5 | 32 |
-| 4 | Word search and meaning | 59 % | 52 to 67 | 18 | 33 | 33 | 24 | 10 | 0 | 32 |
-| 5 | Search by meaning | 43 % | 35 to 50 | 9 | 26 | 25 | 16 | 6 | 0 | 32 |
-| 6 | Rolling notes | 20 % | 16 to 25 | 1.5 | 20.5 | 5 | 7 | 1 | 0.5 | 32 |
-|  | (guessing, no memory) | 5 % |  | 2 | 4 | 1 | 2 | 1 | 1 | 0 |
+| Place | Memory | Right, mean of the books | 95 of 100 | archive, of 60 | baths, of 50 | hotel, of 44 | press, of 49 | railway, of 60 | late remark, of 65 | one name, of 10 | two names, of 28 | not in the book, of 62 |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  | (the right passages) | 99 % |  | 60 | 50 | 44 | 49 | 58 | 65 | 10 | 28 | 62 |
+| 1 | Hindsight | 67 % | 63 to 72 | 22.5 | 27.5 | 39.5 | 35.5 | 48.5 | 31.5 | 9.5 | 8.5 | 60.5 |
+| 2 | Mem0 | 62 % | 58 to 67 | 18 | 25 | 39.5 | 32 | 45.5 | 31 | 8.5 | 5.5 | 60.5 |
+| 2 | Word search | 60 % | 55 to 66 | 17 | 22 | 33 | 42.5 | 41 | 30 | 10 | 0 | 61 |
+| 4 | Word search and meaning | 48 % | 43 to 54 | 11 | 18 | 33 | 33 | 27 | 28 | 10 | 0 | 62 |
+| 5 | Search by meaning | 34 % | 29 to 39 | 7 | 9 | 26 | 25 | 18 | 18 | 6 | 0 | 62 |
+| 6 | Rolling notes | 17 % | 14 to 21 | 3.5 | 1.5 | 20.5 | 5 | 12 | 8.5 | 1 | 0.5 | 62 |
+|  | (guessing, no memory) | 5 % |  | 2 | 2 | 4 | 1 | 4 | 3 | 1 | 1 | 0 |
 <!-- TABLE -->
 
-**How to read it.** 143 questions have a settled answer; the score is the share answered rightly, first in each book, then the mean of the three books. Every number of a memory is the mean of two readings, therefore the halves. "95 of 100" is the middle range of the score when the questions are drawn again 10,000 times. The place is one plus the number of memories that are clearly better by these draws. The same place does not prove that two memories are equal. "Late remark", "one name" and "two names" are parts of the 143 and overlap: after a late remark the last thing said is out of date; the names concern the changing things of the hidden book `baths`, where the question may use another name than the story mostly does. The 32 questions that are not in the book count apart; right is "not known". The lines in brackets are checks of the reader and get no place.
+**How to read it.** 263 questions have a settled answer; the score is the share answered rightly, first in each book, then the mean of the five books. Every number of a memory is the mean of two readings, therefore the halves. "95 of 100" is the middle range of the score when the questions are drawn again 10,000 times. The place is one plus the number of memories that are clearly better by these draws. The same place does not prove that two memories are equal. "Late remark", "one name" and "two names" are parts of the 263 and overlap: "late remark" counts the 42 questions of the first three books and the 23 of `archive` whose answer rests on something that is last mentioned in an outdated remark, and none of `railway`, which names its kinds otherwise. It counts questions, not remarks: one remark can touch several; the names concern the changing things of the hidden book `baths`, where the question may use another name than the story mostly does. The 62 questions that are not in the book count apart; right is "not known". The lines in brackets are checks of the reader and get no place.
 
-Mem0, Hindsight and the notes wrote with Claude Haiku 5.5. GPT-6.3 Astra answered. [How this was measured, every answer for the two public books, and what it does not show](results/README.md).
+**What the ranges leave out.** Questions about one book share people and events, so drawing single questions may understate the uncertainty. They do not cover other books, another reader or another build: two builds of Hindsight differ by 7 of 60 answers in `railway`, two builds of the notes by 7 of 44 in `hotel`.
 
-**A limitation of the Mem0 result.** The writer received the chapter date in the text and the runtime date in its observation field. In the first build of `press`, 36 of 62 reader inputs contain a weekday that conflicts with a calendar date. The effect on answers is unknown. [Check the dates and the installed writer offline](docs/CLOCK.md).
+Mem0, Hindsight and the notes wrote with Claude Haiku 5.5. GPT-6.3 Astra answered. The readings come from two runs. `hotel`, `press` and `baths` were read on 29 December, before one excerpt of the reader check was corrected in kit 1.1.0, and judged by Gemini and Claude Sonnet; `archive` and `railway` on 30 December, judged by Gemini and Claude Haiku. Settings, writing model and reader are the same. How this was measured, every answer for the public books, and what it does not show: [`archive` and `railway`](results/archive-railway/README.md), [`hotel`, `press` and `baths`](results/README.md).
+
+**A limitation of the Mem0 result.** The writer received the chapter date in the text and the runtime date in its observation field. In the first build of `press`, 36 of 62 reader inputs contain a weekday that conflicts with a calendar date; in the second build of `archive`, 24 of 75 contain the year of the run instead of the year of the story. The effect on answers is unknown. [Check the dates and the installed writer offline](docs/CLOCK.md).
 
 **What came out**
 
-* **Three memories share the first place.** No clear difference shows between Hindsight, plain word search and Mem0. None of them reaches three quarters.
-* **The order changes with the book.** Hindsight and Mem0 have the same score in `hotel`, Hindsight has the highest in the hidden book, word search in `press`. In `press` our questions often repeat the words of the passage, which suits word search.
-* **Another name is the hardest case.** On the 28 questions with two names the three searches have 0 right, the notes 0.5, Mem0 5.5 and Hindsight 8.5. On the other 22 of that book word search has all 22, Mem0 19.5 and Hindsight 19.
-* **They miss in different ways.** In the misses we opened, a search over the text mostly showed only the old value. In `press`, Mem0 and Hindsight mostly had not kept the fact at all.
-* **This one page of rolling notes** had 20 %.
+* **Hindsight has the first place alone,** for these five books, these builds and this reader. It is clearly better than Mem0 and plain word search, which show no clear difference from each other. It answers two thirds.
+* **Every memory scores lower on joined facts than on single ones.** Of the 39 questions in `archive` that need two or three facts told far apart, Hindsight has 7, Mem0 and word search 4 each. With the right passages the reader has all of them.
+* **All score higher on `railway`,** which asks when something holds. The three have 48.5, 45.5 and 41 of 60. A value that changes and comes back is the hard case for word search, 1 of 7.
+* **The order changes with the book.** Hindsight and Mem0 have the same score in `hotel`, word search leads in `press`, where our questions often repeat the words of the passage.
+* **Another name is hard.** On the 28 questions with two names the three searches have 0 right, the notes 0.5, Mem0 5.5 and Hindsight 8.5.
+* **This one page of rolling notes** had 17 %.
 
-[Why the memories missed](results/README.md#why-the-memories-missed), with cases to look up.
+Why the memories missed, with cases to look up: [first three books](results/README.md#why-the-memories-missed), [`archive` and `railway`](results/archive-railway/README.md#where-the-fact-was-lost).
 
 ## Run it in five minutes
 
@@ -77,15 +80,15 @@ The last command should say `Settled questions: 0 good of 49`, and 12 good of 12
 
 To inspect the order of the quotations, run `python audit_order.py out/words`. This [optional check](docs/DESIGN.md#inspect-a-saved-memory-run) reads the saved messages and traffic locally. It leaves the reader input and marks untouched.
 
-Two [offline reader checks](docs/READER-AUDITS.md) compare repeated answers and inspect the evidence available for a correct “not known”. Try `python audit_repeats.py --published` or `python audit_refusals.py --published` on the two public books. The checks leave the scores unchanged.
+Two [offline reader checks](docs/READER-AUDITS.md) compare repeated answers and inspect the evidence available for a correct “not known”. Try `python audit_repeats.py --published` or `python audit_refusals.py --published` on `hotel` and `press`. The checks leave the scores unchanged.
 
 For Press Q26 and Q46, `python audit_late.py --published` [compares short answers with the earlier value and the late claim](docs/JUDGING.md#optional-press-report). The report keeps the original marks.
 
 ## A real run
 
-**What it costs, for one book:** 52 or 62 calls of the reader (about 2,300 tokens each) and up to 5 calls for each judge (about 10,000 each). A memory that writes with a model needs more: about 180 calls with Mem0, 300 to 330 with Hindsight, 90 to 160 with the notes, a few thousand tokens each. The texts go to the services you name. If a run stops, the same `read` or `ask` command goes on where it stopped.
+**What it costs, for one book:** 52 to 75 calls of the reader (about 2,300 tokens each) and up to 5 calls for each judge (about 10,000 each). A memory that writes with a model needs more: 180 to 210 calls with Mem0, 300 to 355 with Hindsight, 90 to 160 with the notes, a few thousand tokens each. The texts go to the services you name. If a run stops, the same `read` or `ask` command goes on where it stopped.
 
-This example takes the word search as the memory, one model as the reader and two others as judges. Put in names your provider knows, and take judges from different makers.
+This example takes the word search as the memory, one model as the reader and others as judges. Put in names your provider knows, and take judges from different makers, a third one for their differences.
 
 ```sh
 # the keys
@@ -98,7 +101,8 @@ python run.py memory out/words2 press wrong -- python engines/words.py
 # 2. a language model answers from what the memory handed over, one fresh call a question
 python run.py read out/words2 first -- python readers/openai_compatible.py READER-MODEL
 
-# 3. the key marks; two judges decide about answers in new words, a third one where they differ
+# 3. the key marks; two judges decide about answers in new words. The last command settles the marks,
+#    and asks a third judge only where the two differ. Run it also when they agree on everything
 python judge.py ask judged one out/words2/first -- python readers/openai_compatible.py JUDGE-MODEL
 python judge.py ask judged two out/words2/first -- python readers/openai_compatible.py OTHER-MODEL https://ADDRESS/v1 SECOND_KEY
 python judge.py third judged last one two out/words2/first -- python readers/openai_compatible.py THIRD-MODEL
@@ -113,7 +117,7 @@ The key decides about half of the answers by itself. [How the rest is judged](do
 
 `readers/openai_compatible.py` works with services that speak the chat completions form of OpenAI, also on your own computer. `readers/claude_code.py` and `readers/codex.py` use the signed-in commands `claude` and `codex` instead of a key.
 
-**Test your reader first.** Run `python run.py passages out/right press wrong`, then read, judge and mark as above. Repeat for `hotel` with a fresh folder. Apply the 90% minimum separately to settled questions and to correct refusals in each book. For `press` this requires 45/49 and 11/12 respectively, with disputed Q20 set aside. For `hotel` it requires 40/44 and 8/8. Several readers [fell short on this check](results/README.md#the-readers-own-test).
+**Test your reader first.** Run `python run.py passages out/right press wrong`, then read, judge and mark as above. Repeat with a fresh folder for every other book you want to compare on. Apply the 90% minimum separately to settled questions and to correct refusals in each book. For `press` this requires 45/49 and 11/12 respectively, with disputed Q20 set aside. For `hotel` it requires 40/44 and 8/8, for `archive` and for `railway` 54/60 and 14/15. Several readers [fell short on this check](results/README.md#the-readers-own-test).
 
 The check uses hand-picked excerpts. [Paragraph position can help locate relevant information](docs/DESIGN.md#position-cues-in-the-reader-check), so a high score here may not carry over to material returned by a memory. Authors can [check a new book for position cues](docs/DESIGN.md#check-a-new-book-for-position-cues) before using it.
 
@@ -143,15 +147,17 @@ python run.py memory out/mem0 press wrong --wait 21600 -- python engines/mem0_os
 |---|---|---:|---:|---:|---:|
 | `hotel` | a hotel by a mountain lake | 30 | 101,670 | 44 | 8 |
 | `press` | a small printing house | 30 | 107,529 | 49, and 1 disputed | 12 |
+| `archive` | a town archive that moves house | 30 | 116,722 | 60 | 15 |
+| `railway` | a small railway in a valley | 30 | 116,674 | 60 | 15 |
 | `baths` | hidden, not published | 30 | 113,693 | 50 | 12 |
 
-The third book stays private. A model may one day have learned the two public ones by heart, and somebody may tune a memory to them. The hidden book is the check on material nobody could prepare for. It is also harder in its own way: most changing things in it have a nickname that the question does not use. So a lower number there alone is no proof of tuning.
+`baths` stays private. A model may one day have learned the public books by heart, and somebody may tune a memory to them. The hidden book is the check on material nobody could prepare for. It is also harder in its own way: most changing things in it have a nickname that the question does not use. So a lower number there alone is no proof of tuning.
 
-Each book has three editions. Fourteen late remarks per book are out of date in `wrong`, about something else in `silent` and true in `twin`. The table uses `wrong`. [Other questions can share the edited passages](docs/DESIGN.md#comparing-editions).
+Each book has three editions. Fourteen late remarks (twelve in `archive` and in `railway`) are out of date in `wrong`, about something else in `silent` and true in `twin`. The tables use `wrong`. [Other questions can share the edited passages](docs/DESIGN.md#comparing-editions).
 
 ## What a result does not show
 
-* It is about three novels, written and checked by language models under a plan, and about what holds at the end of them. It does not measure speed, price or many users.
+* It is about five novels, written and checked by language models under a plan, and mostly about what holds at the end of them. It does not measure speed, price or many users.
 * A result belongs to a memory together with its writing model, its settings and the reader. Settings are in `engines/`. Better ones are welcome: open an issue or a pull request.
 * Look at the kinds of questions, not only at the order. A simple rule, such as ignoring late remarks, can explain a good number.
 
@@ -159,7 +165,7 @@ A memory run with `run.py` has the rights of your account. For a stranger's memo
 
 ## Files and licence
 
-`run.py` feeds, reads and marks. `judge.py` asks the judges. `rank.py` makes the table from [`results/states.tsv`](results/states.tsv). `isolated.py` runs a stranger's memory without network and without access to your files ([how](docs/ISOLATED.md)).
+`run.py` feeds, reads and marks. `judge.py` asks the judges. `rank.py` makes the tables: `python rank.py table results/five-books.tsv` prints the one above, `results/states.tsv` holds the first three books alone, and `rank.py kinds` shows each kind of question apart. `isolated.py` runs a stranger's memory without network and without access to your files ([how](docs/ISOLATED.md)).
 
 Programs: [MIT](LICENSE). Books, questions, keys, passages and results: [CC BY 4.0](LICENSE-DATA.md). The tokenizer file belongs to its authors ([MIT](parts/TOKENIZER-LICENSE.txt)).
 

@@ -7,7 +7,7 @@
   python run.py read   OUT NAME -- COMMAND ...              one reading, one fresh process a question
   python run.py mark   OUT NAME                            marks, and a list for the judges (judge.py)
   python run.py agree  OUT NAME FIRST.tsv SECOND.tsv       where two people, each with an own copy of blind.tsv, disagree
-BOOK: hotel press.  EDITION: wrong silent twin.  OUT: a new folder.  NAME: a new name for every reading.
+BOOK: archive hotel press railway.  EDITION: wrong silent twin.  OUT: a new folder.  NAME: a new name for every reading.
 Before "--" you may write --wait SECONDS, the longest time allowed for one chapter or one answer (900). See README.md.
 """
 import collections, csv, json, queue, re, shutil, subprocess, sys, hashlib, threading, unicodedata, uuid

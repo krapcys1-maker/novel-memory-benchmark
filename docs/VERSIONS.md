@@ -1,12 +1,27 @@
 # Reproducing results across kit versions
 
+## 1.3.0 · 30 December 2026
+
+Two novels are new, `archive` and `railway`, each with 75 questions, keys, known answers and passages in three editions. [What they ask and how they were tested](ARCHIVE-AND-RAILWAY.md).
+
+* `rank.py kinds` prints every kind of question apart. In `rank.py table` the column "late remark" now also counts the 23 questions of `archive` that rest on an outdated remark. `railway` names its kinds otherwise and has none in this column. The published table of 29 December comes out unchanged.
+* `engines/hindsight.py` looked for the year of a book only from 2025 on. `archive` plays in 2024 and would have been given the years 2029 and 2030. The search now begins with 2024. The dates of the other books stay the same.
+* The books, questions, keys, known answers and passages of `hotel` and `press` are byte-identical to 1.2.0, and so are their results.
+* [Results for the new books and a table of all five](../results/archive-railway/README.md). The readings were made with the same settings, writing model and reader as those of 29 December.
+
+For the last checkout with two books, run the following in a full clone.
+
+```sh
+git worktree add --detach ../novel-two-books dd879ed824bc43d4b65fa97d11f4a63d9d65fca4
+```
+
 ## 1.2.0 · 29 December 2026
 
 A judge could vote `refusal` on a question with the key `not known` and the software would turn that vote into `good`, even when the answer offered a value. The same conversion applied to the deciding vote. Separately, a judge could see only the first 4,000 characters of a longer answer, including on the deciding pass. [The current review rules](JUDGING.md#incomplete-or-incompatible-verdicts) leave those cases open until they get an applicable decision on the full answer.
 
 The kit now includes `judge.py` in the manifest and binds cached votes to the kit. Use a fresh judging directory and a fresh results table. The separate historical pattern utility in `parts/stories/grade.py` now sends partial and reordered matches to review. Its patterns do not score the public leaderboard.
 
-The two public books, questions, keys, known answers and supplied passages are byte-identical to 1.1.0. No result file changed. For the last checkout before the review changes, run the following in a full clone.
+`hotel` and `press`, their questions, keys, known answers and supplied passages are byte-identical to 1.1.0. No result file changed. For the last checkout before the review changes, run the following in a full clone.
 
 ```sh
 git worktree add --detach ../novel-before-review 65bf1619ef261703775c0d11e18cfab88ba3560c
@@ -51,5 +66,6 @@ Use the `kit` field in `run.json`. It is the SHA-256 digest of `files.json`, pri
 | [Last before the correction](https://github.com/krapcys1-maker/novel-memory-benchmark/tree/04f44e7ed7ea671fc92b0d7e7b6a659dcc8d297b) | `0f2759b3f656bee84965523d8a032f74974e76fe8433ab927403333e5ee4a88c` |
 | 1.1.0 | `9df187bf7a52cbb0f9b68df0add9f07e7bb685735fc817645ed07ca24bb7076b` |
 | 1.2.0 | `ad57a755a96d0402ff863615b782c9a51ea2e00193d9fde99b794baddff8d446` |
+| 1.3.0 | `b5740dede7987eb0bc40d16515a9b3cc2c488864f86ef2bd212a554d90a52fcd` |
 
 Keep separate output and judging directories for each kit. Finish existing readings with the matching checkout. New tables from `rank.py add` carry the kit digest on every row. The command rejects a different kit or a table with no digest. `rank.py table` still reads the original eight-column format, which cannot establish the input version by itself. Use a fresh table for [new comparisons](ADD-YOUR-MEMORY.md).

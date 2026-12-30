@@ -91,7 +91,7 @@ class Kit(unittest.TestCase):
                 self.assertTrue(set(a.values()) <= set(run.STATES))
 
     def test_a_reader_that_never_knows(self):
-        out = self.T / "guess"; go("run.py", "guess", out, run.BOOKS[0]); go("run.py", "read", out, "r", "--", *PY, "readers/refusing.py"); said = go("run.py", "mark", out, "r"); self.assertIn("Settled questions: 0 good of 44", said); self.assertRegex(said, r"not in the book +8 +0 +0 +0 +0 +0 +8")
+        out = self.T / "guess"; go("run.py", "guess", out, "hotel"); go("run.py", "read", out, "r", "--", *PY, "readers/refusing.py"); said = go("run.py", "mark", out, "r"); self.assertIn("Settled questions: 0 good of 44", said); self.assertRegex(said, r"not in the book +8 +0 +0 +0 +0 +0 +8")
 
     def test_the_example_for_isolated_answers_from_its_folder(self):
         """As in isolated.py, but without Docker: one process for the book, a new one for every question."""
@@ -150,11 +150,22 @@ class Kit(unittest.TestCase):
             p = self.T / f"bad{n}.py"; p.write_text(body, encoding="utf8"); self.assertIn("STOPPED", go("run.py", "memory", self.T / f"bad{n}", run.BOOKS[0], "wrong", "--", *PY, p, ok=False))
 
     def test_published_marks_give_the_published_table(self):
-        s = K / "results/states.tsv"
-        if not s.exists(): self.skipTest("no results in this copy")
-        made = [l for l in go("rank.py", "table", s).splitlines() if l.startswith("|")]; self.assertGreater(len(made), 6)
-        for f in ("README.md", "results/README.md"):
-            shown = (K / f).read_text(encoding="utf8").split("<!-- TABLE -->"); self.assertEqual(len(shown), 3, f); self.assertEqual([l for l in shown[1].splitlines() if l.startswith("|")], made, f)
+        if not (K / "results/states.tsv").exists(): self.skipTest("no results in this copy")
+        def made(what, name): return [l for l in go("rank.py", what, K / "results" / name).splitlines() if l.startswith("|")]
+        def text(name): return (K / name).read_text(encoding="utf8")
+        five = made("table", "five-books.tsv")
+        for name, table in (("README.md", five), ("results/README.md", made("table", "states.tsv"))):
+            shown = text(name).split("<!-- TABLE -->"); self.assertEqual(len(shown), 3, name); self.assertGreater(len(table), 6)
+            self.assertEqual([l for l in shown[1].splitlines() if l.startswith("|")], table, name)
+        page = text("results/archive-railway/README.md")
+        for table in (five, made("table", "archive-railway/states.tsv")): self.assertIn("\n".join(table), page)
+        for line in made("kinds", "archive-railway/states.tsv"): self.assertIn(line, page)
+
+    def test_the_five_books_are_the_two_published_files(self):
+        def rows(name): return (K / "results" / name).read_text(encoding="utf8").splitlines()
+        old, new = rows("states.tsv"), rows("archive-railway/states.tsv")
+        once = [r for r in old[1:] if not (r.startswith("(the right passages)") and r.split("\t")[3] != "1")]
+        self.assertEqual(rows("five-books.tsv"), old[:1] + once + new[1:])
 
     def test_places(self):
         """Made by hand: A and B miss different questions, C knows two of five."""

@@ -34,7 +34,7 @@ def unique(pairs):
 def chapter_day(heading, previous):
     """Use the same calendar convention as the kit's Hindsight adapter."""
     weekday, number, month = heading.split()
-    for year in range(2025, 2040):
+    for year in range(2024, 2040):
         try:
             day = dt.date(year, MONTHS.index(month) + 1, int(number))
         except ValueError:
@@ -120,12 +120,12 @@ def conflicts(text):
 def published():
     """Only the public Mem0 reader messages. No raw write requests are distributed."""
     result = {}
-    with (ROOT / "results/runs.tsv").open(encoding="utf8") as file:
-        rows = list(csv.DictReader(file, delimiter="\t"))
-    for book in ("hotel", "press"):
+    for book, folder in (("hotel", "results"), ("press", "results"), ("archive", "results/archive-railway"), ("railway", "results/archive-railway")):
+        with (ROOT / folder / "runs.tsv").open(encoding="utf8") as file:
+            rows = list(csv.DictReader(file, delimiter="\t"))
         names = [q["label"] for q in json.loads((ROOT / f"books/{book}-questions.json").read_bytes())]
         for reading in ("1", "2"):
-            file = ROOT / f"results/messages/mem0-{book}-{reading}.json.gz"
+            file = ROOT / folder / f"messages/mem0-{book}-{reading}.json.gz"
             raw = gzip.decompress(file.read_bytes())
             row, = [r for r in rows if (r["entry"], r["book"], r["reading"]) == ("Mem0", book, reading)]
             require(hashlib.sha256(raw).hexdigest() == row["messages sha256"], "message digest mismatch")
@@ -141,7 +141,7 @@ def main():
     commands = cli.add_subparsers(dest="mode", required=True)
     commands.add_parser("published")
     writer = commands.add_parser("requests")
-    writer.add_argument("book", choices=("press", "hotel"))
+    writer.add_argument("book", choices=("press", "hotel", "archive", "railway"))
     writer.add_argument("edition", choices=("wrong", "silent", "twin"))
     writer.add_argument("jsonl", type=Path)
     args = cli.parse_args()

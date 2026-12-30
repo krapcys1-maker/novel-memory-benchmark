@@ -14,9 +14,9 @@ def api(method, path, body=None, wait=900):
     r = urllib.request.Request(f"http://127.0.0.1:{web}{path}", method=method, data=None if body is None else json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(r, timeout=wait) as x: return json.load(x)
 def when(date):
-    """The books give weekday, day and month. The year is the first from 2025 on in which the weekday fits and the days still rise."""
+    """The books give weekday, day and month. The year is the first from 2024 on in which the weekday fits and the days still rise."""
     word, day, month = date.split(); month = "January February March April May June July August September October November December".split().index(month) + 1
-    for year in range(2025, 2040):
+    for year in range(2024, 2040):
         try: t = datetime.datetime(year, month, int(day), 12)
         except ValueError: continue
         if t.strftime("%A") == word and (not days or t > days[-1]): return t

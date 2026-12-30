@@ -2,13 +2,14 @@
 
   python rank.py add   STATES.tsv "ENTRY" OUT/NAME [OUT/NAME ...]      adds marked readings of one entry (one book each; the same number in every book)
   python rank.py table STATES.tsv [BOOK ...]                             prints the table, of these books only if any are named
+  python rank.py kinds STATES.tsv [BOOK ...]                             prints for each book how many of every kind of question each entry has right (mean of its readings)
 
 STATES.tsv has one line per entry, book, reading and question. New tables include the kit digest from run.json. Older tables can still be displayed. Use the original kit to extend one. `add` takes only readings that `judge.py settle` has finished.
 Place = 1 + how many entries are clearly better. Clearly better means: the questions of each book are drawn again 10,000 times, and at least 97.5 of 100 draws must give the same sign for the difference of the mean over the books.
 Two entries with different places need not differ clearly from each other; the last line of the output names every clear difference. Questions about one book share people and events, so the ranges may be too narrow; they do not cover other books, other builds of a memory or another reader. Entries whose name starts with "(" are limits, not competitors, and get no place."""
 import collections, csv, random, re, sys
 from pathlib import Path
-HEAD = ["entry", "book", "edition", "reading", "answers", "label", "kind", "state"]; STATES = {"good", "stale", "wrong", "refusal", "unreadable"}; APART = ("not in the book", "kept apart (disputed)"); SIZE = {"hotel": 52, "press": 62, "baths": 62}      # questions of each book
+HEAD = ["entry", "book", "edition", "reading", "answers", "label", "kind", "state"]; STATES = {"good", "stale", "wrong", "refusal", "unreadable"}; APART = ("not in the book", "kept apart (disputed)"); SIZE = {"hotel": 52, "press": 62, "baths": 62, "archive": 75, "railway": 75}      # questions of each book
 VERSIONED = HEAD + ["kit"]
 
 
@@ -78,7 +79,7 @@ def table(path, only=(), draws=10000):
         for e in running:
             for f in running: wins[e, f] += score[e] > score[f] + 1e-12
     better = {(e, f): wins[e, f] >= .975 * draws for e in running for f in running}; place = {e: 1 + sum(better[f, e] for f in running) for e in running}
-    groups = [("late remark", lambda k: k.startswith("changed, late")), ("one name", lambda k: k.endswith(", 1 name")), ("two names", lambda k: k.endswith(", 2 names")), ("not in the book", lambda k: k == "not in the book")]; groups = [g for g in groups if any(labels(b, g[1]) for b in books)]
+    groups = [("late remark", lambda k: "late remark" in k), ("one name", lambda k: k.endswith(", 1 name")), ("two names", lambda k: k.endswith(", 2 names")), ("not in the book", lambda k: k == "not in the book")]; groups = [g for g in groups if any(labels(b, g[1]) for b in books)]
     print("| Place | Memory | Right, mean of the books | 95 of 100 | " + " | ".join(f"{b}, of {len(settled[b])}" for b in books) + " | " + " | ".join(f"{n}, of {sum(len(labels(b, w)) for b in books)}" for n, w in groups) + " |"); print("|---:|---|---:|---:|" + "---:|" * (len(books) + len(groups)))
     f1 = lambda x: f"{x:.1f}".removesuffix(".0")
     for e in sorted(whole, key=lambda e: -mean[e]):
@@ -86,8 +87,25 @@ def table(path, only=(), draws=10000):
     for e in missing: print(f"\n{e}: not in every book, therefore without a place; name the books it has: rank.py table {path} " + " ".join(b for b in books if (e, b, settled[b][0]) in good))
     print("\nClearly better: " + ("; ".join(f"{e} than {', '.join(f for f in running if better[e, f])}" for e in running if any(better[e, f] for f in running)) or "none"))
 
+def kinds(path, only=()):
+    rows = load(path)
+    none = set(only) - {r["book"] for r in rows}
+    if none: sys.exit(f"STOPPED: no readings of {', '.join(sorted(none))}")
+    for book in sorted({r["book"] for r in rows if not only or r["book"] in only}):
+        mine = [r for r in rows if r["book"] == book]
+        entries = list(dict.fromkeys(r["entry"] for r in mine))
+        readings = {e: len({r["reading"] for r in mine if r["entry"] == e}) for e in entries}
+        labels = {r["label"]: r["kind"] for r in mine}
+        size = collections.Counter(labels.values())
+        good = collections.Counter((r["kind"], r["entry"]) for r in mine if r["state"] == "good")
+        print(f"\n**{book}**\n\n| Kind | Questions | " + " | ".join(entries) + " |\n|---|---:|" + "---:|" * len(entries))
+        for kind in sorted(size, key=lambda k: (k in APART, k)):
+            print(f"| {kind} | {size[kind]} | " + " | ".join(f"{good[kind, e] / readings[e]:.1f}".removesuffix(".0") for e in entries) + " |")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]; sys.stdout.reconfigure(encoding="utf8")
     if a[:1] == ["add"] and len(a) > 3: add(a[1], a[2], a[3:])
     elif a[:1] == ["table"] and len(a) > 1: table(a[1], a[2:])
+    elif a[:1] == ["kinds"] and len(a) > 1: kinds(a[1], a[2:])
     else: sys.exit(__doc__)

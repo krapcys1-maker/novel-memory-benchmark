@@ -1,5 +1,7 @@
 # How the test is built
 
+This page describes `hotel`, `press` and the hidden `baths`. `archive` and `railway` follow the same frame and have [kinds of their own](ARCHIVE-AND-RAILWAY.md).
+
 **One question, one present value.** Every settled question has one right answer at the end of the book. The kinds:
 
 | Kind | What happens in the story |
@@ -15,13 +17,13 @@
 
 **One name, two names.** In the hidden book 28 of the 38 changing things also have a nickname that the people in the story use. The question uses only the ordinary name. Word search over the hidden book therefore often lacks the word that matters.
 
-**2,000 tokens.** Enough for the right passages of every question (at most about 1,850 tokens), far too little for the book.
+**2,000 tokens.** Enough for the right passages of every question (at most 1,950 tokens), far too little for the book.
 
 **The same frame for everyone.** The reader gets the same short instruction, the question and the material. The label is always Q01, so it tells nothing.
 
 ## Comparing editions
 
-The questions and keys stay fixed. A change to one scene can affect the material for several questions. In kit 1.1.0, comparing `run.py passages` on `wrong` with either alternative changes **15 messages per public book**. Beyond the 14 late remarks, the excerpts for `press` Q42 and `hotel` Q15 include a neighbouring remark that also changes.
+The questions and keys stay fixed. A change to one scene can affect the material for several questions. In kit 1.1.0, comparing `run.py passages` on `wrong` with either alternative changes **15 messages each in `hotel` and `press`**; in 1.3.0 it changes 26 in `archive` and 19 in `railway`. Beyond the 14 late remarks, the excerpts for `press` Q42 and `hotel` Q15 include a neighbouring remark that also changes.
 
 Check the actual reader input for each method. For example, run the same memory on each edition in separate folders and join `messages.json` by book and label. Compare both `system` and `prompt` exactly before calling a pair unchanged. Retrieval can also change the selection, order or cutoff elsewhere. The three editions share questions and do not provide three independent samples.
 
@@ -49,13 +51,13 @@ This optional command prints JSON in format `quotation-order-v1`. It checks the 
 
 ## Position cues in the reader check
 
-The supplied excerpts can give the reader a hint about **where to look**. In the two public books, edition `wrong`, 258 of the 271 excerpts in kit 1.1.0 have nine paragraphs. Count from one after each chapter heading. A passage returned by a memory need not follow this pattern.
+The supplied excerpts can give the reader a hint about **where to look**. In `hotel` and `press`, edition `wrong`, 258 of the 271 excerpts in kit 1.1.0 have nine paragraphs. Count from one after each chapter heading. A passage returned by a memory need not follow this pattern.
 
 We checked one excerpt per question in two groups. We used the question categories to select the excerpts. The reader does not get those categories.
 
 | Group in `wrong` | Excerpt checked | Questions | Nine paragraphs | Update in paragraph five |
 |---|---|---:|---:|---:|
-| Late remark, both public books | Immediately before the final excerpt | 28 | 26 | 27 |
+| Late remark, `hotel` and `press` | Immediately before the final excerpt | 28 | 26 | 27 |
 | Changed twice, last by a visitor, `press` (excluding disputed Q20) | Final excerpt | 13 | 13 | 13 |
 
 We marked one paragraph per excerpt for the statement introducing or reporting the update. These locations involve judgment. In Hotel Q43, for example, we counted the initial decision, which another speaker confirms later. Of 41 selected excerpts, 39 have nine paragraphs and 40 have the update in paragraph five. The reader may still need surrounding context to answer.
@@ -95,6 +97,6 @@ Language models wrote them in 2026 under a plan by one author, chapter by chapte
 
 ## Known weaknesses
 
-* `press` is friendly to word search: the question often uses the words of the passage. In the other two books it does so less often; see the limits in the [results](../results/README.md).
+* `press` is friendly to word search: the question often uses the words of the passage. In `hotel` and `baths` it does so less often; see the limits in the [results](../results/README.md).
 * Questions of one book share people, places and one memory. They are not independent draws.
 * The right passages were chosen by the author. A memory may find others that also settle a question.

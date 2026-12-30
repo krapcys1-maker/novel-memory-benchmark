@@ -4,7 +4,7 @@
 
 The [book adapter](../engines/mem0_oss.py) uses `mem0ai==2.0.18`. Its input has a weekday, day and month in brackets, then the text. The chapter number and block number go into metadata. In this synchronous OSS version, `Memory.add(timestamp=...)` raises a `ValueError`. The library's internal prompt formatter can take a timestamp, but the normal add path leaves it unset. In the formatted request, both Observation Date and Current Date then use the current UTC day. The date can change between runs. Putting a date in the text does not set that field.
 
-The chapters omit a year. For the check below, the [Hindsight adapter](../engines/hindsight.py) supplies a reproducible convention. Take the first year from 2025 onward in which the weekday matches and the chapter date follows the preceding one. That convention is separate from checking whether an explicit weekday and a fully specified calendar date can agree.
+The chapters omit a year. For the check below, the [Hindsight adapter](../engines/hindsight.py) supplies a reproducible convention. Take the first year from 2024 onward in which the weekday matches and the chapter date follows the preceding one. That convention is separate from checking whether an explicit weekday and a fully specified calendar date can agree.
 
 ## Inspect the public reader inputs
 
@@ -12,7 +12,7 @@ The chapters omit a year. For the check below, the [Hindsight adapter](../engine
 python audit_clock.py published
 ```
 
-This checks the message digests in [runs.tsv](../results/runs.tsv) and the question order for both public books. In the first Mem0 build of `press`, 36 of 62 reader inputs contain a total of 85 incompatible weekday and date combinations, including “Thursday 29 May 2026”. That date fell on Friday. The other three public Mem0 files have zero matches. One retrieved note can appear in many reader inputs.
+This checks the message digests in [runs.tsv](../results/runs.tsv) and [the one for the newer books](../results/archive-railway/runs.tsv), and the question order, for the four public books. In the first Mem0 build of `press`, 36 of 62 reader inputs contain a total of 85 incompatible weekday and date combinations, including “Thursday 29 May 2026”. That date fell on Friday. The other seven public Mem0 files have zero matches. That does not mean that the runtime date left no trace there: in the second build of `archive`, which plays in 2024, notes shown in 24 of 75 reader inputs name the year 2026, such as “2026-08-16” for Friday 16 August. They carry no weekday beside that year, so the detector passes over them. One retrieved note can appear in many reader inputs.
 
 The detector looks for a full English weekday followed by day, month and a year from 2000 to 2099. It can miss other formats, date errors without a weekday, and an incorrect date with a matching weekday. A mention describes exposure. It cannot establish why a date was produced, whether a relative phrase was involved or whether an answer or place in the table changed. The public files contain reader inputs. They cannot reconstruct the original writer requests.
 

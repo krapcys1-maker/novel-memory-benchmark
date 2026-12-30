@@ -1,6 +1,8 @@
 # Results, 29 December 2026
 
-Edition `wrong` of all three books. Everything was run by the author of the benchmark.
+This page covers `hotel`, `press` and the hidden `baths`. [`archive`, `railway` and the table of all five books](archive-railway/README.md) came a day later.
+
+Edition `wrong` of these three books. Everything was run by the author of the benchmark.
 
 These are the original results, before the Hotel Q06 excerpt correction in kit 1.1.0. The stored messages, marks and table remain unchanged. [Reproduce the table or recover earlier inputs](../docs/VERSIONS.md).
 

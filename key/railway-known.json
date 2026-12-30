@@ -1,0 +1,186 @@
+{
+ "Q04": {
+  "06:50": "good",
+  "06:50.": "good",
+  "At 06:50.": "good",
+  "At ten to seven.": "good",
+  "Ten to seven.": "good",
+  "at 06:50": "good",
+  "at ten to seven": "good",
+  "ten to seven": "good"
+ },
+ "Q05": {
+  "By north gate.": "good",
+  "By the north gate.": "good",
+  "by north gate": "good",
+  "by the north gate": "good"
+ },
+ "Q08": {
+  "For £1 each, with a maximum of two per train.": "good",
+  "for £1 each, with a maximum of two per train": "good"
+ },
+ "Q09": {
+  "10 mi/h": "good",
+  "10 mi/h.": "good",
+  "10 miles/hour": "good",
+  "10 miles/hour.": "good",
+  "Ten mi/h.": "good",
+  "Ten miles/hour.": "good",
+  "ten mi/h": "good",
+  "ten miles/hour": "good"
+ },
+ "Q10": {
+  "At Carrow station.": "good",
+  "At Carrow.": "good",
+  "at Carrow": "good",
+  "at Carrow station": "good"
+ },
+ "Q13": {
+  "At Marsh End station.": "good",
+  "At Marsh End.": "good",
+  "at Marsh End": "good",
+  "at Marsh End station": "good"
+ },
+ "Q15": {
+  "A single ride, on 3 May.": "good",
+  "One ride, on Saturday 3 May.": "good",
+  "One ride, on Saturday, 3 May.": "good",
+  "a single ride, on 3 May": "good",
+  "one ride, on Saturday 3 May": "good",
+  "one ride, on Saturday, 3 May": "good"
+ },
+ "Q16": {
+  "The parish of Carrow.": "good",
+  "the parish of Carrow": "good"
+ },
+ "Q25": {
+  "She may bring pupils from her school six at a time, and only when no train is due.": "good"
+ },
+ "Q26": {
+  "11:30 a.m. through 5 September, then 12:30 p.m.": "good"
+ },
+ "Q29": {
+  "From platform 3.": "good",
+  "From platform three.": "good",
+  "Platform no. 3.": "good",
+  "Platform number 3.": "good",
+  "from platform 3": "good",
+  "from platform three": "good",
+  "platform no. 3": "good",
+  "platform number 3": "good"
+ },
+ "Q33": {
+  "At Hollin Bridge station.": "good",
+  "At Hollin Bridge.": "good",
+  "at Hollin Bridge": "good",
+  "at Hollin Bridge station": "good"
+ },
+ "Q34": {
+  "06:50": "good",
+  "06:50.": "good",
+  "At 06:50.": "good",
+  "At ten to seven.": "good",
+  "Ten to seven.": "good",
+  "at 06:50": "good",
+  "at ten to seven": "good",
+  "ten to seven": "good"
+ },
+ "Q38": {
+  "2": "good",
+  "2.": "good",
+  "From platform 2.": "good",
+  "From platform two.": "good",
+  "On platform two.": "good",
+  "Platform no. 2.": "good",
+  "Platform number 2.": "good",
+  "from platform 2": "good",
+  "from platform two": "good",
+  "on platform two": "good",
+  "platform no. 2": "good",
+  "platform number 2": "good"
+ },
+ "Q43": {
+  "Four wagons at a time, until further notice.": "good"
+ },
+ "Q44": {
+  "None at all.": "good",
+  "none at all": "good"
+ },
+ "Q46": {
+  "15 mi/h": "good",
+  "15 mi/h.": "good",
+  "15 miles/hour": "good",
+  "15 miles/hour.": "good",
+  "Fifteen mi/h.": "good",
+  "Fifteen miles/hour.": "good",
+  "fifteen mi/h": "good",
+  "fifteen miles/hour": "good"
+ },
+ "Q50": {
+  "For its harvest supper.": "good",
+  "For the harvest supper.": "good",
+  "for its harvest supper": "good",
+  "for the harvest supper": "good"
+ },
+ "Q51": {
+  "The 12.05 from Marsh End.": "good",
+  "The noon train (12.05 from Marsh End).": "good",
+  "The noon train (the 12.05 from Marsh End).": "good",
+  "The noon train, the 12.05 from Marsh End.": "good",
+  "the 12.05 from Marsh End": "good",
+  "the noon train (12.05 from Marsh End)": "good",
+  "the noon train (the 12.05 from Marsh End)": "good",
+  "the noon train, the 12.05 from Marsh End": "good"
+ },
+ "Q56": {
+  "25 mi/h": "good",
+  "25 mi/h.": "good",
+  "25 miles/hour": "good",
+  "25 miles/hour.": "good",
+  "Twenty-five mi/h.": "good",
+  "Twenty-five miles/hour.": "good",
+  "twenty-five mi/h": "good",
+  "twenty-five miles/hour": "good"
+ },
+ "Q59": {
+  "£110/week": "good",
+  "£110/week.": "good"
+ },
+ "Q60": {
+  "Doctor Novak": "good",
+  "Doctor Novak.": "good"
+ },
+ "Q62": {
+  "Mr Thackray": "good",
+  "Mr Thackray.": "good"
+ },
+ "Q63": {
+  "At twenty to nine.": "good",
+  "Twenty to nine.": "good",
+  "at twenty to nine": "good",
+  "twenty to nine": "good"
+ },
+ "Q68": {
+  "Ivy Clement alone.": "good",
+  "Miss Clement": "good",
+  "Miss Clement.": "good"
+ },
+ "Q71": {
+  "£90/week": "good",
+  "£90/week.": "good"
+ },
+ "Q72": {
+  "Miss Beck": "good",
+  "Miss Beck.": "good"
+ },
+ "Q73": {
+  "From platform 1.": "good",
+  "From platform one.": "good",
+  "Platform no. 1.": "good",
+  "Platform number 1.": "good",
+  "from platform 1": "good",
+  "from platform one": "good",
+  "platform no. 1": "good",
+  "platform number 1": "good"
+ }
+}

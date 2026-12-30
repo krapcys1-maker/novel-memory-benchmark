@@ -104,7 +104,7 @@ class Clock(unittest.TestCase):
 
     def test_historical_reader_exposure(self):
         files = clock.published()["files"]
-        self.assertEqual(len(files), 4)
+        self.assertEqual(len(files), 8)
         self.assertEqual(files["mem0-press-1.json.gz"], dict(inputs=62, affected=36, mentions=85))
         self.assertEqual(sum(f["mentions"] for f in files.values()), 85)
 
