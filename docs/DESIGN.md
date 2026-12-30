@@ -64,6 +64,31 @@ The same position can also highlight outdated information. In all 28 late-remark
 
 The 41 selected excerpts are identical before and after the [Q06 correction](VERSIONS.md). This retrospective check does not establish whether any reader used the cue or how it affected scores.
 
+## Check a new book for position cues
+
+Before testing a reader, mark the source paragraph that introduces each update of interest. Set the groups and any concentration limit before looking at scores. Keep the annotations separate from reader inputs. Use the existing chapter, question and passage formats, plus one JSON object with an entry for every question. For example, for two questions the annotation file could contain
+
+```json
+{
+  "Q01": {"group": "changes", "chapter": 3, "paragraph": 17},
+  "Q02": {"exclude": "The story gives no answer."}
+}
+```
+
+Count paragraphs from one in the whole source chapter, splitting on blank lines. Exclude a question explicitly if there is no single update to mark. Run the [author check](../audit_positions.py) separately on each edition.
+
+```sh
+python audit_positions.py chapters.json questions.json passages.json annotations.json
+```
+
+The check requires matching question labels and wording. It verifies the headings and locates each included excerpt as one continuous, unambiguous slice of its chapter. The complete marked paragraph must occur in exactly one of those excerpts. The tool counts its position inside that excerpt, after the heading. A passage cut through the marked paragraph, an ambiguous location or a missing annotation stops the check.
+
+`novel-positions-v1` reports the number included and excluded, position counts from each end, and how often the update is in the middle. For even lengths it checks both middle choices separately. The peak share is the largest fraction located by any one fixed position from the start or end, or by always picking one of the two middle choices. It reports this overall and per group. With only one item a group's peak is always 1.
+
+An optional `--max-share` between 0 and 1 makes the command exit with code 1 if any group or the full set exceeds the chosen limit. Without it the command only describes the distribution. No universal cutoff is assumed. The tool cannot decide which update matters, detect an unmarked alternative, or show that a reader actually used a shortcut.
+
+For a new draft with a strong cue, vary how much surrounding text comes before and after each update. Keep the necessary context, chronological order and token budget. Check both ends again. Moving the middle can leave a fixed position from the end. Preserve any already scored edition.
+
 ## How the books were made
 
 Language models wrote them in 2026 under a plan by one author, chapter by chapter. Then models of two makers (Claude and GPT) looked for contradictions and answered the questions from the full text without the key. Faults found that way were mended before the first run. One question of `press` stays disputed and is not counted.

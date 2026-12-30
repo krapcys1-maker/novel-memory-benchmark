@@ -105,4 +105,5 @@ The rules for judges were made clearer after a first try on the same answers, an
 * The products ran with the settings in `engines/`, and these differ: size of what goes in, number of memories, search budget. Their makers were not asked.
 * The page of notes sometimes grew beyond 2,000 tokens (up to about 2,600). The writing model saw all of it in the next chapter, the reader only the first 2,000.
 * In 3 of 1,088 blocks Mem0 stored nothing. No call to a model had failed.
+* The Mem0 OSS 2.0.18 writer used the runtime day as Observation Date even though each block included a chapter date. In the first public `press` build, 36 of 62 reader inputs contain incompatible weekday and calendar dates. The table cannot tell us how a writer using chapter dates would score. [Reproduce the check and see its scope](../docs/CLOCK.md).
 * The questions of `hotel` and `press` were known to the author when the plug-ins were written. The plug-ins were not changed after a result.

@@ -25,7 +25,9 @@ So this measures what an assistant with a memory needs most: the **present** sta
 
 **How to read it.** 143 questions have a settled answer; the score is the share answered rightly, first in each book, then the mean of the three books. Every number of a memory is the mean of two readings, therefore the halves. "95 of 100" is the middle range of the score when the questions are drawn again 10,000 times. The place is one plus the number of memories that are clearly better by these draws. The same place does not prove that two memories are equal. "Late remark", "one name" and "two names" are parts of the 143 and overlap: after a late remark the last thing said is out of date; the names concern the changing things of the hidden book `baths`, where the question may use another name than the story mostly does. The 32 questions that are not in the book count apart; right is "not known". The lines in brackets are checks of the reader and get no place.
 
-Mem0, Hindsight and the notes wrote with Claude Haiku 5.5; GPT-6.3 Astra answered. [How this was measured, every answer for the two public books, and what it does not show](results/README.md).
+Mem0, Hindsight and the notes wrote with Claude Haiku 5.5. GPT-6.3 Astra answered. [How this was measured, every answer for the two public books, and what it does not show](results/README.md).
+
+**A limitation of the Mem0 result.** The writer received the chapter date in the text and the runtime date in its observation field. In the first build of `press`, 36 of 62 reader inputs contain a weekday that conflicts with a calendar date. The effect on answers is unknown. [Check the dates and the installed writer offline](docs/CLOCK.md).
 
 **What came out**
 
@@ -109,7 +111,7 @@ The key decides about half of the answers by itself. [How the rest is judged](do
 
 **Test your reader first.** Run `python run.py passages out/right press wrong`, then read, judge and mark as above. Repeat for `hotel` with a fresh folder. Apply the 90% minimum separately to settled questions and to correct refusals in each book. For `press` this requires 45/49 and 11/12 respectively, with disputed Q20 set aside. For `hotel` it requires 40/44 and 8/8. Several readers [fell short on this check](results/README.md#the-readers-own-test).
 
-The check uses hand-picked excerpts. [Paragraph position can help locate relevant information](docs/DESIGN.md#position-cues-in-the-reader-check), so a high score here may not carry over to material returned by a memory.
+The check uses hand-picked excerpts. [Paragraph position can help locate relevant information](docs/DESIGN.md#position-cues-in-the-reader-check), so a high score here may not carry over to material returned by a memory. Authors can [check a new book for position cues](docs/DESIGN.md#check-a-new-book-for-position-cues) before using it.
 
 For a memory that writes with a model, set `LLM_MODEL`, `LLM_API_KEY` and, unless it is OpenAI, `LLM_BASE_URL`, install what the table names, and allow time:
 
