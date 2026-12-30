@@ -16,6 +16,15 @@ This checks the message digests in [runs.tsv](../results/runs.tsv) and the quest
 
 The detector looks for a full English weekday followed by day, month and a year from 2000 to 2099. It can miss other formats, date errors without a weekday, and an incorrect date with a matching weekday. A mention describes exposure. It cannot establish why a date was produced, whether a relative phrase was involved or whether an answer or place in the table changed. The public files contain reader inputs. They cannot reconstruct the original writer requests.
 
+## A matching date is only one part of the evidence
+
+The [writer tests](../tests/test_clock.py) and [reader tests](../tests/test_occurrences.py) use two synthetic controls.
+
+* **A date on the other line.** Two speakers report different assignments. Swapping the dates between their lines preserves every word, the observation day and the token count. Both calendars are valid. Only one version contains the requested speaker, person, assignment and day together. The check looks at the material shown to the reader, excluding the question, which also names the day. The literal line check applies only to these invented statements. A novel can supply evidence across several paragraphs.
+* **A return to an earlier state.** Three dated chapters report A, then B, then the exact text of A again. The word index retains both copies. With room for only the first two, the words of A are still visible but the evidence of the return is gone. Within a single chapter, source offsets can distinguish the two copies. A text-only result with two possible locations stays ambiguous.
+
+These controls check source identity, order and visibility. They do not measure whether a reader interpreted the story correctly or whether a particular memory will keep a repeated event.
+
 ## Exercise the installed writer offline
 
 In a separate environment with the optional `mem0ai==2.0.18` dependency, run

@@ -52,6 +52,36 @@ class Clock(unittest.TestCase):
             with self.assertRaises(ValueError):
                 clock.audit_requests(self.book, bad)
 
+    def test_correct_clock_cannot_substitute_a_date_from_the_next_line(self):
+        day = "2025-01-17"
+        west = "Ada reported that Tess was the west gate keeper on "
+        east = "Lio reported that Hugh was the east gate keeper on "
+        first, second = "Friday 3 January 2025", "Friday 10 January 2025"
+        original = f"[Friday 17 January]\n\n{west}{first}.\n{east}{second}."
+        swapped = f"[Friday 17 January]\n\n{west}{second}.\n{east}{first}."
+        self.assertEqual(sorted(original.split()), sorted(swapped.split()))
+        for own, other in ((original, swapped), (swapped, original)):
+            self.assertEqual(list(clock.conflicts(own)), [])
+            clock.check_request(request(own, day), dt.date.fromisoformat(day), own)
+            with self.assertRaisesRegex(ValueError, "source block mismatch"):
+                clock.check_request(request(other, day), dt.date.fromisoformat(day), own)
+
+    def test_return_to_the_same_value_needs_a_third_write(self):
+        first, second = "Mira now runs the print room.", "Owen now runs the print room."
+        book = [dict(number=i, date=f"Friday {day} January", text=text)
+                for i, (day, text) in enumerate(((3, first), (10, second), (17, first)), 1)]
+        rows = list(clock.blocks(book))
+        self.assertEqual([str(d) for d, _ in rows], ["2025-01-03", "2025-01-10", "2025-01-17"])
+        bodies = [request(src, str(day)) for day, src in rows]
+        self.assertEqual(clock.audit_requests(book, bodies)["wrong_observation"], 0)
+        with self.assertRaises(ValueError):
+            clock.audit_requests(book, bodies[:2])
+        with self.assertRaisesRegex(ValueError, "source block mismatch"):
+            clock.audit_requests(book, [*bodies[:2], bodies[0]])
+        # Correct final source text with a copied first timestamp is a different failure.
+        stale = request(rows[2][1], str(rows[0][0]))
+        self.assertEqual(clock.audit_requests(book, [*bodies[:2], stale])["wrong_observation"], 1)
+
     def test_malformed_and_ambiguous_clocks(self):
         day, src = self.blocks[-1]
         good = self.good[-1]
