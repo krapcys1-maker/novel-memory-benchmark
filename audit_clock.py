@@ -120,11 +120,12 @@ def conflicts(text):
 def published():
     """Only the public Mem0 reader messages. No raw write requests are distributed."""
     result = {}
-    for book, folder in (("hotel", "results"), ("press", "results"), ("archive", "results/archive-railway"), ("railway", "results/archive-railway")):
+    first = [("hotel", "results"), ("press", "results"), ("archive", "results/archive-railway"), ("railway", "results/archive-railway")]
+    for book, folder, readings in [(b, f, ("1", "2")) for b, f in first] + [(b, "results/four-builds", ("3", "4")) for b, _ in first]:
         with (ROOT / folder / "runs.tsv").open(encoding="utf8") as file:
             rows = list(csv.DictReader(file, delimiter="\t"))
         names = [q["label"] for q in json.loads((ROOT / f"books/{book}-questions.json").read_bytes())]
-        for reading in ("1", "2"):
+        for reading in readings:
             file = ROOT / folder / f"messages/mem0-{book}-{reading}.json.gz"
             raw = gzip.decompress(file.read_bytes())
             row, = [r for r in rows if (r["entry"], r["book"], r["reading"]) == ("Mem0", book, reading)]

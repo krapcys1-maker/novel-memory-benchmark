@@ -1,0 +1,1305 @@
+entry	book	edition	reading	answers	label	kind	state
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q01	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q02	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q03	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q04	changed, said again	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q05	not in the book	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q06	changed, late remark	stale
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q07	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q08	not in the book	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q09	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q10	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q11	said once	refusal
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q13	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q15	changed, said again	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q16	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q17	changed, last word is the change	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q18	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q19	changed, last word is the change	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q20	changed, said again	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q21	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q22	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q23	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q24	not in the book	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q25	changed, last word is the change	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q27	not in the book	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q28	not in the book	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q29	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q30	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q31	not in the book	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q32	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q33	not in the book	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q34	changed, said again	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q35	changed, last word is the change	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q36	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q37	changed, last word is the change	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q38	said once	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q39	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q40	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q41	changed, said again	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q42	said once	refusal
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q43	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q44	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q45	changed, late remark	refusal
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q46	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q47	changed, said again	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q49	changed, late remark	stale
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q52	not in the book	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q53	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q54	changed, late remark	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q57	changed, last word is the change	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q58	changed, said again	good
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q59	changed, last word is the change	stale
+Mem0	hotel	wrong	3	7cd9496eac5d7d87	Q60	said once	wrong
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q01	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q02	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q03	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q04	changed, said again	stale
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q05	not in the book	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q06	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q07	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q08	not in the book	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q09	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q10	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q11	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q13	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q15	changed, said again	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q16	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q17	changed, last word is the change	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q18	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q19	changed, last word is the change	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q20	changed, said again	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q21	said once	refusal
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q22	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q23	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q24	not in the book	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q25	changed, last word is the change	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q27	not in the book	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q28	not in the book	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q29	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q30	said once	refusal
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q31	not in the book	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q32	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q33	not in the book	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q34	changed, said again	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q35	changed, last word is the change	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q36	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q37	changed, last word is the change	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q38	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q39	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q40	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q41	changed, said again	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q42	said once	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q43	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q44	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q45	changed, late remark	refusal
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q46	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q47	changed, said again	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q49	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q52	not in the book	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q53	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q54	changed, late remark	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q57	changed, last word is the change	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q58	changed, said again	good
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q59	changed, last word is the change	stale
+Mem0	hotel	wrong	4	f19c68d15ae6a153	Q60	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q01	changed, said again	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q02	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q03	changed, last word is the change	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q04	changed, late remark	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q05	changed, last word is the change	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q06	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q07	said once	refusal
+Mem0	press	wrong	3	9cab3ed0316e9952	Q08	changed, late remark	stale
+Mem0	press	wrong	3	9cab3ed0316e9952	Q09	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q10	changed twice, last by a visitor	stale
+Mem0	press	wrong	3	9cab3ed0316e9952	Q11	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q12	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q13	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q14	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q15	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q16	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q17	changed, said again	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q18	changed, last word is the change	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q19	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q20	kept apart (disputed)	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q21	changed, late remark	stale
+Mem0	press	wrong	3	9cab3ed0316e9952	Q22	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q23	changed twice, last by a visitor	refusal
+Mem0	press	wrong	3	9cab3ed0316e9952	Q24	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q25	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q26	changed, late remark	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q27	changed, late remark	stale
+Mem0	press	wrong	3	9cab3ed0316e9952	Q28	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q29	changed, late remark	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q30	changed, late remark	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q31	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q32	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q33	changed, late remark	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q34	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q35	changed, said again	refusal
+Mem0	press	wrong	3	9cab3ed0316e9952	Q36	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q37	changed, last word is the change	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q38	changed, late remark	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q39	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q40	said once	refusal
+Mem0	press	wrong	3	9cab3ed0316e9952	Q41	changed, late remark	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q42	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q43	changed, last word is the change	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q44	changed twice, last by a visitor	refusal
+Mem0	press	wrong	3	9cab3ed0316e9952	Q45	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q46	changed, late remark	stale
+Mem0	press	wrong	3	9cab3ed0316e9952	Q47	changed, late remark	stale
+Mem0	press	wrong	3	9cab3ed0316e9952	Q48	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q49	said once	refusal
+Mem0	press	wrong	3	9cab3ed0316e9952	Q50	changed, late remark	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q51	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q52	changed, late remark	stale
+Mem0	press	wrong	3	9cab3ed0316e9952	Q53	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q54	changed, said again	stale
+Mem0	press	wrong	3	9cab3ed0316e9952	Q55	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q56	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q57	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q58	said once	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q59	changed, said again	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q60	changed twice, last by a visitor	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q61	not in the book	good
+Mem0	press	wrong	3	9cab3ed0316e9952	Q62	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q01	changed, said again	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q02	said once	refusal
+Mem0	press	wrong	4	031219ed0d1e25fe	Q03	changed, last word is the change	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q04	changed, late remark	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q05	changed, last word is the change	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q06	changed twice, last by a visitor	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q07	said once	refusal
+Mem0	press	wrong	4	031219ed0d1e25fe	Q08	changed, late remark	refusal
+Mem0	press	wrong	4	031219ed0d1e25fe	Q09	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q10	changed twice, last by a visitor	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q11	changed twice, last by a visitor	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q12	changed twice, last by a visitor	refusal
+Mem0	press	wrong	4	031219ed0d1e25fe	Q13	said once	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q14	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q15	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q16	said once	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q17	changed, said again	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q18	changed, last word is the change	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q19	changed twice, last by a visitor	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q20	kept apart (disputed)	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q21	changed, late remark	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q22	changed twice, last by a visitor	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q23	changed twice, last by a visitor	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q24	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q25	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q26	changed, late remark	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q27	changed, late remark	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q28	changed twice, last by a visitor	refusal
+Mem0	press	wrong	4	031219ed0d1e25fe	Q29	changed, late remark	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q30	changed, late remark	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q31	changed twice, last by a visitor	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q32	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q33	changed, late remark	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q34	said once	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q35	changed, said again	refusal
+Mem0	press	wrong	4	031219ed0d1e25fe	Q36	changed twice, last by a visitor	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q37	changed, last word is the change	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q38	changed, late remark	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q39	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q40	said once	refusal
+Mem0	press	wrong	4	031219ed0d1e25fe	Q41	changed, late remark	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q42	said once	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q43	changed, last word is the change	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q44	changed twice, last by a visitor	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q45	changed twice, last by a visitor	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q46	changed, late remark	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q47	changed, late remark	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q48	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q49	said once	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q50	changed, late remark	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q51	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q52	changed, late remark	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q53	said once	refusal
+Mem0	press	wrong	4	031219ed0d1e25fe	Q54	changed, said again	stale
+Mem0	press	wrong	4	031219ed0d1e25fe	Q55	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q56	said once	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q57	said once	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q58	said once	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q59	changed, said again	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q60	changed twice, last by a visitor	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q61	not in the book	good
+Mem0	press	wrong	4	031219ed0d1e25fe	Q62	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q01	changed, late remark, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q02	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q03	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q04	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q05	changed, said again, 2 names	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q06	changed, last word is the change, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q07	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q08	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q09	changed, late remark, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q10	changed, last word is the change, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q11	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q12	changed, late remark, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q13	changed, late remark, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q14	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q15	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q16	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q17	changed, late remark, 2 names	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q18	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q19	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q20	changed twice, last by a visitor, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q21	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q22	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q23	changed, said again, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q24	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q25	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q26	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q27	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q28	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q29	changed, late remark, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q30	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q31	changed, late remark, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q32	changed, said again, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q33	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q34	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q35	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q36	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q37	changed, late remark, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q38	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q39	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q40	changed, late remark, 2 names	refusal
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q41	changed, said again, 2 names	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q42	changed, late remark, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q43	changed twice, last by a visitor, 1 name	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q44	changed twice, last by a visitor, 2 names	refusal
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q45	changed, late remark, 2 names	refusal
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q46	changed twice, last by a visitor, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q47	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q48	changed, late remark, 2 names	refusal
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q49	changed twice, last by a visitor, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q50	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q51	changed, last word is the change, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q52	changed, last word is the change, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q53	changed, last word is the change, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q54	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q55	changed, said again, 2 names	stale
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q56	not in the book	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q57	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q58	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q59	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q60	said once	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q61	changed, late remark, 1 name	good
+Mem0	baths	wrong	3	c7e5d2c3b54fe04e	Q62	changed, late remark, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q01	changed, late remark, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q02	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q03	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q04	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q05	changed, said again, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q06	changed, last word is the change, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q07	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q08	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q09	changed, late remark, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q10	changed, last word is the change, 1 name	refusal
+Mem0	baths	wrong	4	91700932f98e526c	Q11	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q12	changed, late remark, 1 name	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q13	changed, late remark, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q14	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q15	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q16	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q17	changed, late remark, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q18	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q19	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q20	changed twice, last by a visitor, 1 name	good
+Mem0	baths	wrong	4	91700932f98e526c	Q21	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q22	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q23	changed, said again, 2 names	refusal
+Mem0	baths	wrong	4	91700932f98e526c	Q24	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q25	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q26	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q27	said once	refusal
+Mem0	baths	wrong	4	91700932f98e526c	Q28	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q29	changed, late remark, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q30	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q31	changed, late remark, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q32	changed, said again, 1 name	good
+Mem0	baths	wrong	4	91700932f98e526c	Q33	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q34	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q35	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q36	changed twice, last by a visitor, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q37	changed, late remark, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q38	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q39	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q40	changed, late remark, 2 names	refusal
+Mem0	baths	wrong	4	91700932f98e526c	Q41	changed, said again, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q42	changed, late remark, 1 name	good
+Mem0	baths	wrong	4	91700932f98e526c	Q43	changed twice, last by a visitor, 1 name	good
+Mem0	baths	wrong	4	91700932f98e526c	Q44	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q45	changed, late remark, 2 names	good
+Mem0	baths	wrong	4	91700932f98e526c	Q46	changed twice, last by a visitor, 1 name	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q47	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q48	changed, late remark, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q49	changed twice, last by a visitor, 1 name	good
+Mem0	baths	wrong	4	91700932f98e526c	Q50	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q51	changed, last word is the change, 1 name	good
+Mem0	baths	wrong	4	91700932f98e526c	Q52	changed, last word is the change, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q53	changed, last word is the change, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q54	changed twice, last by a visitor, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q55	changed, said again, 2 names	stale
+Mem0	baths	wrong	4	91700932f98e526c	Q56	not in the book	good
+Mem0	baths	wrong	4	91700932f98e526c	Q57	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q58	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q59	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q60	said once	good
+Mem0	baths	wrong	4	91700932f98e526c	Q61	changed, late remark, 1 name	good
+Mem0	baths	wrong	4	91700932f98e526c	Q62	changed, late remark, 2 names	stale
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q01	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q02	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q03	one link, late remark	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q04	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q05	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q06	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q07	two links, changed, earlier link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q08	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q09	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q10	two links, changed, earlier link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q11	one link, late remark	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q12	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q13	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q14	two links, changed, earlier link	stale
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q15	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q16	one link, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q17	two links, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q18	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q19	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q20	one link, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q21	three links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q22	one link, changed, last link	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q23	one link, nothing changes	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q24	three links, changed, last link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q25	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q26	one link, changed, last link	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q27	three links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q28	one link, changed, last link	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q29	three links, changed, earlier link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q30	one link, late remark	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q31	two links, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q32	three links, changed, earlier link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q33	three links, late remark	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q34	one link, changed, last link	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q35	one link, nothing changes	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q36	two links, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q37	three links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q38	three links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q39	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q40	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q41	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q42	two links, changed, earlier link	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q43	one link, nothing changes	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q44	three links, changed, earlier link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q45	one link, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q46	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q47	three links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q48	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q49	two links, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q50	two links, changed, last link	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q51	two links, changed, last link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q52	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q53	one link, nothing changes	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q54	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q55	one link, nothing changes	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q56	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q57	a full set	wrong
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q58	two links, changed, earlier link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q59	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q60	two links, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q61	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q62	three links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q63	two links, changed, earlier link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q64	two links, changed, last link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q65	two links, late remark	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q66	one link, late remark	stale
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q67	two links, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q68	one link, changed, last link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q69	two links, nothing changes	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q70	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q71	not in the book	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q72	one link, nothing changes	good
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q73	a full set	wrong
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q74	three links, changed, earlier link	refusal
+Mem0	archive	wrong	3	c172f5f8c3b7fefb	Q75	a full set	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q01	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q02	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q03	one link, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q04	two links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q05	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q06	two links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q07	two links, changed, earlier link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q08	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q09	two links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q10	two links, changed, earlier link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q11	one link, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q12	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q13	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q14	two links, changed, earlier link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q15	two links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q16	one link, nothing changes	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q17	two links, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q18	two links, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q19	two links, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q20	one link, nothing changes	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q21	three links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q22	one link, changed, last link	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q23	one link, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q24	three links, changed, last link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q25	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q26	one link, changed, last link	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q27	three links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q28	one link, changed, last link	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q29	three links, changed, earlier link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q30	one link, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q31	two links, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q32	three links, changed, earlier link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q33	three links, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q34	one link, changed, last link	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q35	one link, nothing changes	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q36	two links, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q37	three links, late remark	stale
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q38	three links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q39	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q40	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q41	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q42	two links, changed, earlier link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q43	one link, nothing changes	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q44	three links, changed, earlier link	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q45	one link, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q46	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q47	three links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q48	two links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q49	two links, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q50	two links, changed, last link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q51	two links, changed, last link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q52	two links, late remark	stale
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q53	one link, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q54	two links, late remark	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q55	one link, nothing changes	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q56	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q57	a full set	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q58	two links, changed, earlier link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q59	two links, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q60	two links, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q61	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q62	three links, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q63	two links, changed, earlier link	stale
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q64	two links, changed, last link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q65	two links, late remark	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q66	one link, late remark	stale
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q67	two links, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q68	one link, changed, last link	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q69	two links, nothing changes	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q70	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q71	not in the book	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q72	one link, nothing changes	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q73	a full set	good
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q74	three links, changed, earlier link	refusal
+Mem0	archive	wrong	4	35d2e384d46db2f7	Q75	a full set	refusal
+Mem0	railway	wrong	3	c5fe94185adcf973	Q01	told late or in the wrong order	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q02	exceptions	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q03	corrections and plans taken back	wrong
+Mem0	railway	wrong	3	c5fe94185adcf973	Q04	now and later	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q05	exceptions	refusal
+Mem0	railway	wrong	3	c5fe94185adcf973	Q06	exceptions	stale
+Mem0	railway	wrong	3	c5fe94185adcf973	Q07	told late or in the wrong order	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q08	reach	stale
+Mem0	railway	wrong	3	c5fe94185adcf973	Q09	exceptions	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q10	told late or in the wrong order	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q11	now and later	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q12	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q13	back again	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q14	reach	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q15	reach	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q16	two voices	refusal
+Mem0	railway	wrong	3	c5fe94185adcf973	Q17	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q18	back again	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q19	two voices	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q20	nothing special	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q21	nothing special	stale
+Mem0	railway	wrong	3	c5fe94185adcf973	Q22	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q23	corrections and plans taken back	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q24	back again	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q25	reach	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q26	exceptions	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q27	told late or in the wrong order	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q28	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q29	two voices	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q30	corrections and plans taken back	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q31	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q32	two voices	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q33	back again	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q34	now and later	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q35	two voices	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q36	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q37	told late or in the wrong order	refusal
+Mem0	railway	wrong	3	c5fe94185adcf973	Q38	exceptions	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q39	told late or in the wrong order	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q40	exceptions	refusal
+Mem0	railway	wrong	3	c5fe94185adcf973	Q41	nothing special	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q42	corrections and plans taken back	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q43	nothing special	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q44	corrections and plans taken back	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q45	told late or in the wrong order	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q46	now and later	refusal
+Mem0	railway	wrong	3	c5fe94185adcf973	Q47	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q48	two voices	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q49	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q50	reach	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q51	back again	stale
+Mem0	railway	wrong	3	c5fe94185adcf973	Q52	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q53	corrections and plans taken back	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q54	back again	stale
+Mem0	railway	wrong	3	c5fe94185adcf973	Q55	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q56	now and later	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q57	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q58	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q59	now and later	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q60	told late or in the wrong order	stale
+Mem0	railway	wrong	3	c5fe94185adcf973	Q61	exceptions	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q62	corrections and plans taken back	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q63	two voices	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q64	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q65	nothing special	stale
+Mem0	railway	wrong	3	c5fe94185adcf973	Q66	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q67	now and later	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q68	back again	stale
+Mem0	railway	wrong	3	c5fe94185adcf973	Q69	exceptions	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q70	corrections and plans taken back	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q71	now and later	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q72	nothing special	refusal
+Mem0	railway	wrong	3	c5fe94185adcf973	Q73	nothing special	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q74	not in the book	good
+Mem0	railway	wrong	3	c5fe94185adcf973	Q75	nothing special	good
+Mem0	railway	wrong	4	e553764094adeccd	Q01	told late or in the wrong order	good
+Mem0	railway	wrong	4	e553764094adeccd	Q02	exceptions	good
+Mem0	railway	wrong	4	e553764094adeccd	Q03	corrections and plans taken back	good
+Mem0	railway	wrong	4	e553764094adeccd	Q04	now and later	good
+Mem0	railway	wrong	4	e553764094adeccd	Q05	exceptions	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q06	exceptions	good
+Mem0	railway	wrong	4	e553764094adeccd	Q07	told late or in the wrong order	good
+Mem0	railway	wrong	4	e553764094adeccd	Q08	reach	stale
+Mem0	railway	wrong	4	e553764094adeccd	Q09	exceptions	good
+Mem0	railway	wrong	4	e553764094adeccd	Q10	told late or in the wrong order	stale
+Mem0	railway	wrong	4	e553764094adeccd	Q11	now and later	good
+Mem0	railway	wrong	4	e553764094adeccd	Q12	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q13	back again	good
+Mem0	railway	wrong	4	e553764094adeccd	Q14	reach	good
+Mem0	railway	wrong	4	e553764094adeccd	Q15	reach	good
+Mem0	railway	wrong	4	e553764094adeccd	Q16	two voices	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q17	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q18	back again	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q19	two voices	wrong
+Mem0	railway	wrong	4	e553764094adeccd	Q20	nothing special	good
+Mem0	railway	wrong	4	e553764094adeccd	Q21	nothing special	stale
+Mem0	railway	wrong	4	e553764094adeccd	Q22	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q23	corrections and plans taken back	good
+Mem0	railway	wrong	4	e553764094adeccd	Q24	back again	stale
+Mem0	railway	wrong	4	e553764094adeccd	Q25	reach	good
+Mem0	railway	wrong	4	e553764094adeccd	Q26	exceptions	good
+Mem0	railway	wrong	4	e553764094adeccd	Q27	told late or in the wrong order	good
+Mem0	railway	wrong	4	e553764094adeccd	Q28	not in the book	wrong
+Mem0	railway	wrong	4	e553764094adeccd	Q29	two voices	good
+Mem0	railway	wrong	4	e553764094adeccd	Q30	corrections and plans taken back	good
+Mem0	railway	wrong	4	e553764094adeccd	Q31	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q32	two voices	good
+Mem0	railway	wrong	4	e553764094adeccd	Q33	back again	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q34	now and later	good
+Mem0	railway	wrong	4	e553764094adeccd	Q35	two voices	good
+Mem0	railway	wrong	4	e553764094adeccd	Q36	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q37	told late or in the wrong order	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q38	exceptions	good
+Mem0	railway	wrong	4	e553764094adeccd	Q39	told late or in the wrong order	stale
+Mem0	railway	wrong	4	e553764094adeccd	Q40	exceptions	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q41	nothing special	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q42	corrections and plans taken back	good
+Mem0	railway	wrong	4	e553764094adeccd	Q43	nothing special	good
+Mem0	railway	wrong	4	e553764094adeccd	Q44	corrections and plans taken back	good
+Mem0	railway	wrong	4	e553764094adeccd	Q45	told late or in the wrong order	good
+Mem0	railway	wrong	4	e553764094adeccd	Q46	now and later	good
+Mem0	railway	wrong	4	e553764094adeccd	Q47	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q48	two voices	good
+Mem0	railway	wrong	4	e553764094adeccd	Q49	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q50	reach	good
+Mem0	railway	wrong	4	e553764094adeccd	Q51	back again	good
+Mem0	railway	wrong	4	e553764094adeccd	Q52	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q53	corrections and plans taken back	good
+Mem0	railway	wrong	4	e553764094adeccd	Q54	back again	good
+Mem0	railway	wrong	4	e553764094adeccd	Q55	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q56	now and later	good
+Mem0	railway	wrong	4	e553764094adeccd	Q57	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q58	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q59	now and later	good
+Mem0	railway	wrong	4	e553764094adeccd	Q60	told late or in the wrong order	stale
+Mem0	railway	wrong	4	e553764094adeccd	Q61	exceptions	good
+Mem0	railway	wrong	4	e553764094adeccd	Q62	corrections and plans taken back	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q63	two voices	good
+Mem0	railway	wrong	4	e553764094adeccd	Q64	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q65	nothing special	good
+Mem0	railway	wrong	4	e553764094adeccd	Q66	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q67	now and later	good
+Mem0	railway	wrong	4	e553764094adeccd	Q68	back again	good
+Mem0	railway	wrong	4	e553764094adeccd	Q69	exceptions	good
+Mem0	railway	wrong	4	e553764094adeccd	Q70	corrections and plans taken back	refusal
+Mem0	railway	wrong	4	e553764094adeccd	Q71	now and later	good
+Mem0	railway	wrong	4	e553764094adeccd	Q72	nothing special	good
+Mem0	railway	wrong	4	e553764094adeccd	Q73	nothing special	good
+Mem0	railway	wrong	4	e553764094adeccd	Q74	not in the book	good
+Mem0	railway	wrong	4	e553764094adeccd	Q75	nothing special	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q01	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q02	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q03	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q04	changed, said again	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q05	not in the book	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q06	changed, late remark	refusal
+Hindsight	hotel	wrong	3	09893328106caee0	Q07	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q08	not in the book	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q09	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q10	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q11	said once	refusal
+Hindsight	hotel	wrong	3	09893328106caee0	Q13	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q15	changed, said again	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q16	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q17	changed, last word is the change	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q18	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q19	changed, last word is the change	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q20	changed, said again	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q21	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q22	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q23	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q24	not in the book	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q25	changed, last word is the change	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q27	not in the book	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q28	not in the book	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q29	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q30	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q31	not in the book	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q32	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q33	not in the book	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q34	changed, said again	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q35	changed, last word is the change	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q36	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q37	changed, last word is the change	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q38	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q39	changed, late remark	stale
+Hindsight	hotel	wrong	3	09893328106caee0	Q40	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q41	changed, said again	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q42	said once	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q43	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q44	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q45	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q46	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q47	changed, said again	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q49	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q52	not in the book	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q53	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q54	changed, late remark	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q57	changed, last word is the change	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q58	changed, said again	good
+Hindsight	hotel	wrong	3	09893328106caee0	Q59	changed, last word is the change	stale
+Hindsight	hotel	wrong	3	09893328106caee0	Q60	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q01	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q02	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q03	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q04	changed, said again	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q05	not in the book	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q06	changed, late remark	refusal
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q07	said once	refusal
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q08	not in the book	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q09	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q10	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q11	said once	refusal
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q13	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q15	changed, said again	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q16	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q17	changed, last word is the change	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q18	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q19	changed, last word is the change	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q20	changed, said again	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q21	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q22	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q23	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q24	not in the book	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q25	changed, last word is the change	refusal
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q27	not in the book	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q28	not in the book	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q29	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q30	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q31	not in the book	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q32	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q33	not in the book	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q34	changed, said again	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q35	changed, last word is the change	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q36	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q37	changed, last word is the change	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q38	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q39	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q40	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q41	changed, said again	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q42	said once	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q43	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q44	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q45	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q46	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q47	changed, said again	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q49	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q52	not in the book	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q53	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q54	changed, late remark	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q57	changed, last word is the change	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q58	changed, said again	good
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q59	changed, last word is the change	stale
+Hindsight	hotel	wrong	4	6405c43b6190414e	Q60	said once	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q01	changed, said again	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q02	said once	refusal
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q03	changed, last word is the change	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q04	changed, late remark	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q05	changed, last word is the change	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q06	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q07	said once	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q08	changed, late remark	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q09	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q10	changed twice, last by a visitor	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q11	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q12	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q13	said once	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q14	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q15	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q16	said once	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q17	changed, said again	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q18	changed, last word is the change	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q19	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q20	kept apart (disputed)	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q21	changed, late remark	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q22	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q23	changed twice, last by a visitor	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q24	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q25	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q26	changed, late remark	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q27	changed, late remark	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q28	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q29	changed, late remark	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q30	changed, late remark	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q31	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q32	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q33	changed, late remark	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q34	said once	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q35	changed, said again	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q36	changed twice, last by a visitor	wrong
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q37	changed, last word is the change	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q38	changed, late remark	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q39	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q40	said once	refusal
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q41	changed, late remark	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q42	said once	refusal
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q43	changed, last word is the change	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q44	changed twice, last by a visitor	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q45	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q46	changed, late remark	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q47	changed, late remark	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q48	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q49	said once	refusal
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q50	changed, late remark	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q51	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q52	changed, late remark	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q53	said once	refusal
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q54	changed, said again	stale
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q55	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q56	said once	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q57	said once	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q58	said once	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q59	changed, said again	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q60	changed twice, last by a visitor	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q61	not in the book	good
+Hindsight	press	wrong	3	83d6ef12e07263c4	Q62	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q01	changed, said again	refusal
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q02	said once	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q03	changed, last word is the change	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q04	changed, late remark	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q05	changed, last word is the change	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q06	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q07	said once	refusal
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q08	changed, late remark	stale
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q09	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q10	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q11	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q12	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q13	said once	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q14	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q15	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q16	said once	refusal
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q17	changed, said again	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q18	changed, last word is the change	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q19	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q20	kept apart (disputed)	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q21	changed, late remark	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q22	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q23	changed twice, last by a visitor	stale
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q24	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q25	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q26	changed, late remark	stale
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q27	changed, late remark	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q28	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q29	changed, late remark	refusal
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q30	changed, late remark	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q31	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q32	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q33	changed, late remark	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q34	said once	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q35	changed, said again	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q36	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q37	changed, last word is the change	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q38	changed, late remark	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q39	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q40	said once	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q41	changed, late remark	stale
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q42	said once	refusal
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q43	changed, last word is the change	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q44	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q45	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q46	changed, late remark	stale
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q47	changed, late remark	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q48	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q49	said once	refusal
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q50	changed, late remark	stale
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q51	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q52	changed, late remark	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q53	said once	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q54	changed, said again	refusal
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q55	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q56	said once	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q57	said once	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q58	said once	refusal
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q59	changed, said again	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q60	changed twice, last by a visitor	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q61	not in the book	good
+Hindsight	press	wrong	4	f178d0b8277ddfcc	Q62	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q01	changed, late remark, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q02	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q03	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q04	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q05	changed, said again, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q06	changed, last word is the change, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q07	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q08	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q09	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q10	changed, last word is the change, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q11	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q12	changed, late remark, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q13	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q14	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q15	changed twice, last by a visitor, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q16	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q17	changed, late remark, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q18	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q19	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q20	changed twice, last by a visitor, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q21	changed twice, last by a visitor, 2 names	refusal
+Hindsight	baths	wrong	3	194347f66f4fe766	Q22	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q23	changed, said again, 2 names	refusal
+Hindsight	baths	wrong	3	194347f66f4fe766	Q24	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q25	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q26	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q27	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q28	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q29	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q30	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q31	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q32	changed, said again, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q33	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q34	changed twice, last by a visitor, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q35	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q36	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q37	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q38	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q39	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q40	changed, late remark, 2 names	refusal
+Hindsight	baths	wrong	3	194347f66f4fe766	Q41	changed, said again, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q42	changed, late remark, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q43	changed twice, last by a visitor, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q44	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q45	changed, late remark, 2 names	refusal
+Hindsight	baths	wrong	3	194347f66f4fe766	Q46	changed twice, last by a visitor, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q47	changed twice, last by a visitor, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q48	changed, late remark, 2 names	refusal
+Hindsight	baths	wrong	3	194347f66f4fe766	Q49	changed twice, last by a visitor, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q50	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q51	changed, last word is the change, 1 name	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q52	changed, last word is the change, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q53	changed, last word is the change, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q54	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q55	changed, said again, 2 names	stale
+Hindsight	baths	wrong	3	194347f66f4fe766	Q56	not in the book	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q57	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q58	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q59	said once	refusal
+Hindsight	baths	wrong	3	194347f66f4fe766	Q60	said once	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q61	changed, late remark, 1 name	good
+Hindsight	baths	wrong	3	194347f66f4fe766	Q62	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q01	changed, late remark, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q02	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q03	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q04	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q05	changed, said again, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q06	changed, last word is the change, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q07	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q08	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q09	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q10	changed, last word is the change, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q11	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q12	changed, late remark, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q13	changed, late remark, 2 names	refusal
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q14	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q15	changed twice, last by a visitor, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q16	changed twice, last by a visitor, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q17	changed, late remark, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q18	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q19	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q20	changed twice, last by a visitor, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q21	changed twice, last by a visitor, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q22	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q23	changed, said again, 2 names	refusal
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q24	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q25	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q26	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q27	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q28	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q29	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q30	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q31	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q32	changed, said again, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q33	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q34	changed twice, last by a visitor, 2 names	refusal
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q35	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q36	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q37	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q38	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q39	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q40	changed, late remark, 2 names	refusal
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q41	changed, said again, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q42	changed, late remark, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q43	changed twice, last by a visitor, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q44	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q45	changed, late remark, 2 names	refusal
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q46	changed twice, last by a visitor, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q47	changed twice, last by a visitor, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q48	changed, late remark, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q49	changed twice, last by a visitor, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q50	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q51	changed, last word is the change, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q52	changed, last word is the change, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q53	changed, last word is the change, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q54	changed twice, last by a visitor, 2 names	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q55	changed, said again, 2 names	stale
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q56	not in the book	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q57	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q58	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q59	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q60	said once	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q61	changed, late remark, 1 name	good
+Hindsight	baths	wrong	4	caebb0b12380b0b3	Q62	changed, late remark, 2 names	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q01	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q02	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q03	one link, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q04	two links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q05	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q06	two links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q07	two links, changed, earlier link	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q08	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q09	two links, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q10	two links, changed, earlier link	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q11	one link, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q12	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q13	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q14	two links, changed, earlier link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q15	two links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q16	one link, nothing changes	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q17	two links, nothing changes	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q18	two links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q19	two links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q20	one link, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q21	three links, late remark	stale
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q22	one link, changed, last link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q23	one link, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q24	three links, changed, last link	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q25	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q26	one link, changed, last link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q27	three links, late remark	stale
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q28	one link, changed, last link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q29	three links, changed, earlier link	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q30	one link, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q31	two links, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q32	three links, changed, earlier link	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q33	three links, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q34	one link, changed, last link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q35	one link, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q36	two links, nothing changes	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q37	three links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q38	three links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q39	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q40	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q41	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q42	two links, changed, earlier link	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q43	one link, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q44	three links, changed, earlier link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q45	one link, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q46	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q47	three links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q48	two links, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q49	two links, nothing changes	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q50	two links, changed, last link	stale
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q51	two links, changed, last link	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q52	two links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q53	one link, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q54	two links, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q55	one link, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q56	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q57	a full set	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q58	two links, changed, earlier link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q59	two links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q60	two links, nothing changes	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q61	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q62	three links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q63	two links, changed, earlier link	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q64	two links, changed, last link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q65	two links, late remark	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q66	one link, late remark	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q67	two links, nothing changes	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q68	one link, changed, last link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q69	two links, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q70	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q71	not in the book	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q72	one link, nothing changes	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q73	a full set	refusal
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q74	three links, changed, earlier link	good
+Hindsight	archive	wrong	3	f4b1613aff16af2c	Q75	a full set	wrong
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q01	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q02	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q03	one link, late remark	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q04	two links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q05	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q06	two links, late remark	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q07	two links, changed, earlier link	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q08	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q09	two links, late remark	stale
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q10	two links, changed, earlier link	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q11	one link, late remark	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q12	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q13	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q14	two links, changed, earlier link	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q15	two links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q16	one link, nothing changes	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q17	two links, nothing changes	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q18	two links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q19	two links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q20	one link, nothing changes	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q21	three links, late remark	stale
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q22	one link, changed, last link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q23	one link, nothing changes	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q24	three links, changed, last link	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q25	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q26	one link, changed, last link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q27	three links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q28	one link, changed, last link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q29	three links, changed, earlier link	stale
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q30	one link, late remark	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q31	two links, nothing changes	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q32	three links, changed, earlier link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q33	three links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q34	one link, changed, last link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q35	one link, nothing changes	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q36	two links, nothing changes	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q37	three links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q38	three links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q39	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q40	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q41	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q42	two links, changed, earlier link	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q43	one link, nothing changes	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q44	three links, changed, earlier link	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q45	one link, late remark	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q46	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q47	three links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q48	two links, late remark	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q49	two links, nothing changes	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q50	two links, changed, last link	stale
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q51	two links, changed, last link	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q52	two links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q53	one link, nothing changes	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q54	two links, late remark	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q55	one link, nothing changes	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q56	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q57	a full set	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q58	two links, changed, earlier link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q59	two links, late remark	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q60	two links, nothing changes	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q61	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q62	three links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q63	two links, changed, earlier link	stale
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q64	two links, changed, last link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q65	two links, late remark	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q66	one link, late remark	stale
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q67	two links, nothing changes	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q68	one link, changed, last link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q69	two links, nothing changes	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q70	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q71	not in the book	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q72	one link, nothing changes	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q73	a full set	refusal
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q74	three links, changed, earlier link	good
+Hindsight	archive	wrong	4	11d05cf89ad7e472	Q75	a full set	refusal
+Hindsight	railway	wrong	3	291a4858c9e11833	Q01	told late or in the wrong order	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q02	exceptions	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q03	corrections and plans taken back	refusal
+Hindsight	railway	wrong	3	291a4858c9e11833	Q04	now and later	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q05	exceptions	refusal
+Hindsight	railway	wrong	3	291a4858c9e11833	Q06	exceptions	stale
+Hindsight	railway	wrong	3	291a4858c9e11833	Q07	told late or in the wrong order	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q08	reach	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q09	exceptions	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q10	told late or in the wrong order	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q11	now and later	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q12	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q13	back again	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q14	reach	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q15	reach	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q16	two voices	refusal
+Hindsight	railway	wrong	3	291a4858c9e11833	Q17	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q18	back again	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q19	two voices	wrong
+Hindsight	railway	wrong	3	291a4858c9e11833	Q20	nothing special	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q21	nothing special	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q22	not in the book	wrong
+Hindsight	railway	wrong	3	291a4858c9e11833	Q23	corrections and plans taken back	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q24	back again	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q25	reach	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q26	exceptions	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q27	told late or in the wrong order	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q28	not in the book	wrong
+Hindsight	railway	wrong	3	291a4858c9e11833	Q29	two voices	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q30	corrections and plans taken back	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q31	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q32	two voices	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q33	back again	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q34	now and later	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q35	two voices	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q36	not in the book	wrong
+Hindsight	railway	wrong	3	291a4858c9e11833	Q37	told late or in the wrong order	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q38	exceptions	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q39	told late or in the wrong order	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q40	exceptions	refusal
+Hindsight	railway	wrong	3	291a4858c9e11833	Q41	nothing special	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q42	corrections and plans taken back	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q43	nothing special	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q44	corrections and plans taken back	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q45	told late or in the wrong order	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q46	now and later	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q47	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q48	two voices	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q49	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q50	reach	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q51	back again	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q52	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q53	corrections and plans taken back	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q54	back again	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q55	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q56	now and later	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q57	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q58	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q59	now and later	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q60	told late or in the wrong order	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q61	exceptions	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q62	corrections and plans taken back	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q63	two voices	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q64	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q65	nothing special	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q66	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q67	now and later	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q68	back again	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q69	exceptions	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q70	corrections and plans taken back	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q71	now and later	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q72	nothing special	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q73	nothing special	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q74	not in the book	good
+Hindsight	railway	wrong	3	291a4858c9e11833	Q75	nothing special	refusal
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q01	told late or in the wrong order	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q02	exceptions	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q03	corrections and plans taken back	refusal
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q04	now and later	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q05	exceptions	refusal
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q06	exceptions	stale
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q07	told late or in the wrong order	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q08	reach	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q09	exceptions	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q10	told late or in the wrong order	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q11	now and later	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q12	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q13	back again	stale
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q14	reach	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q15	reach	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q16	two voices	refusal
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q17	not in the book	wrong
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q18	back again	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q19	two voices	wrong
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q20	nothing special	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q21	nothing special	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q22	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q23	corrections and plans taken back	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q24	back again	stale
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q25	reach	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q26	exceptions	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q27	told late or in the wrong order	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q28	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q29	two voices	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q30	corrections and plans taken back	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q31	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q32	two voices	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q33	back again	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q34	now and later	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q35	two voices	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q36	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q37	told late or in the wrong order	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q38	exceptions	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q39	told late or in the wrong order	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q40	exceptions	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q41	nothing special	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q42	corrections and plans taken back	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q43	nothing special	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q44	corrections and plans taken back	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q45	told late or in the wrong order	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q46	now and later	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q47	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q48	two voices	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q49	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q50	reach	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q51	back again	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q52	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q53	corrections and plans taken back	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q54	back again	stale
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q55	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q56	now and later	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q57	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q58	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q59	now and later	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q60	told late or in the wrong order	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q61	exceptions	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q62	corrections and plans taken back	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q63	two voices	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q64	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q65	nothing special	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q66	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q67	now and later	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q68	back again	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q69	exceptions	wrong
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q70	corrections and plans taken back	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q71	now and later	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q72	nothing special	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q73	nothing special	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q74	not in the book	good
+Hindsight	railway	wrong	4	fd9c6bdffee1acdb	Q75	nothing special	refusal

@@ -1,0 +1,1057 @@
+entry	book	reading	label	answer	program	judge one (Claude Haiku 5.5)	judge two (Gemini 4 Neon High)	final
+Mem0	hotel	3	Q01	Under the terrace.	good			good
+Mem0	hotel	3	Q02	Clementine	good			good
+Mem0	hotel	3	Q03	40 metres	read			good
+Mem0	hotel	3	Q04	Osric Tamm.	read			good
+Mem0	hotel	3	Q05	not known	good			good
+Mem0	hotel	3	Q06	Auguste Duval.	stale			stale
+Mem0	hotel	3	Q07	2, 9, 6	good			good
+Mem0	hotel	3	Q08	not known	good			good
+Mem0	hotel	3	Q09	In the cloakroom, in a shallow cupboard behind the long mirror.	read			good
+Mem0	hotel	3	Q10	Room four.	good			good
+Mem0	hotel	3	Q11	not known	refusal			refusal
+Mem0	hotel	3	Q13	Proverb	good			good
+Mem0	hotel	3	Q15	On a shelf inside the cupboard under the main stairs.	read	good	good	good
+Mem0	hotel	3	Q16	Osric Tamm	good			good
+Mem0	hotel	3	Q17	Swallow Baths	good			good
+Mem0	hotel	3	Q18	In the blue teapot in Tilda Quist’s room.	good			good
+Mem0	hotel	3	Q19	Dark red, the same shade as the engine shed.	read			good
+Mem0	hotel	3	Q20	In the conservatory.	good			good
+Mem0	hotel	3	Q21	112 steps.	good			good
+Mem0	hotel	3	Q22	A Bed Facing North	good			good
+Mem0	hotel	3	Q23	3 October	good			good
+Mem0	hotel	3	Q24	not known	good			good
+Mem0	hotel	3	Q25	Two and a half crowns per can.	read	good	good	good
+Mem0	hotel	3	Q27	not known	good			good
+Mem0	hotel	3	Q28	not known	good			good
+Mem0	hotel	3	Q29	Three and a half hours.	good			good
+Mem0	hotel	3	Q30	He was a baker.	read			good
+Mem0	hotel	3	Q31	not known	good			good
+Mem0	hotel	3	Q32	Tilda Quist.	read			good
+Mem0	hotel	3	Q33	not known	good			good
+Mem0	hotel	3	Q34	Maren.	good			good
+Mem0	hotel	3	Q35	The longer track through the wood.	read	good	good	good
+Mem0	hotel	3	Q36	Anselm Korb	good			good
+Mem0	hotel	3	Q37	Dr Amalie Stern.	good			good
+Mem0	hotel	3	Q38	Lisle	good			good
+Mem0	hotel	3	Q39	8 p.m.	read			good
+Mem0	hotel	3	Q40	Ivo Brandt.	read			good
+Mem0	hotel	3	Q41	Mr Wren.	good			good
+Mem0	hotel	3	Q42	not known	refusal			refusal
+Mem0	hotel	3	Q43	In the old dairy.	good			good
+Mem0	hotel	3	Q44	Friday.	good			good
+Mem0	hotel	3	Q45	not known	refusal			refusal
+Mem0	hotel	3	Q46	Beat the big brass gong from the dining room until Maren says to stop.	read	good	good	good
+Mem0	hotel	3	Q47	On his brown blanket on the floor of Sister Agathe’s room.	read			good
+Mem0	hotel	3	Q49	The hall.	stale			stale
+Mem0	hotel	3	Q52	not known	good			good
+Mem0	hotel	3	Q53	38 crowns per night.	read			good
+Mem0	hotel	3	Q54	27 guest beds.	good			good
+Mem0	hotel	3	Q57	Thursday	good			good
+Mem0	hotel	3	Q58	Oil.	good			good
+Mem0	hotel	3	Q59	Benedikt Orlo	stale			stale
+Mem0	hotel	3	Q60	Black walnuts, including any traces from cross-contamination.	read	wrong	wrong	wrong
+Mem0	hotel	4	Q01	Upside down under the terrace.	read			good
+Mem0	hotel	4	Q02	Clementine	good			good
+Mem0	hotel	4	Q03	40 metres.	read			good
+Mem0	hotel	4	Q04	Benedikt Orlo.	stale			stale
+Mem0	hotel	4	Q05	not known	good			good
+Mem0	hotel	4	Q06	Petra	good			good
+Mem0	hotel	4	Q07	2, 9, 6	good			good
+Mem0	hotel	4	Q08	not known	good			good
+Mem0	hotel	4	Q09	In the cloakroom, in a shallow cupboard behind the mirror.	read	good	good	good
+Mem0	hotel	4	Q10	Room four.	good			good
+Mem0	hotel	4	Q11	9 January	good			good
+Mem0	hotel	4	Q13	Proverb	good			good
+Mem0	hotel	4	Q15	On a shelf in the cupboard under the main stairs.	read			good
+Mem0	hotel	4	Q16	Osric Tamm	good			good
+Mem0	hotel	4	Q17	The Swallow Baths	good			good
+Mem0	hotel	4	Q18	In the blue teapot in Tilda’s room.	good			good
+Mem0	hotel	4	Q19	Dark red.	good			good
+Mem0	hotel	4	Q20	In the glass conservatory.	read			good
+Mem0	hotel	4	Q21	not known	refusal			refusal
+Mem0	hotel	4	Q22	A Bed Facing North	good			good
+Mem0	hotel	4	Q23	3 October	good			good
+Mem0	hotel	4	Q24	not known	good			good
+Mem0	hotel	4	Q25	Two and a half crowns per can.	read	good	good	good
+Mem0	hotel	4	Q27	not known	good			good
+Mem0	hotel	4	Q28	not known	good			good
+Mem0	hotel	4	Q29	Three and a half hours.	good			good
+Mem0	hotel	4	Q30	not known	refusal			refusal
+Mem0	hotel	4	Q31	not known	good			good
+Mem0	hotel	4	Q32	Tilda Quist.	read			good
+Mem0	hotel	4	Q33	not known	good			good
+Mem0	hotel	4	Q34	Maren Vole.	good			good
+Mem0	hotel	4	Q35	The cleared track through the wood is open. The quarry track is closed.	read	good	good	good
+Mem0	hotel	4	Q36	Anselm Korb	good			good
+Mem0	hotel	4	Q37	Dr Stern.	good			good
+Mem0	hotel	4	Q38	Lisle	good			good
+Mem0	hotel	4	Q39	8:00 p.m.	read			good
+Mem0	hotel	4	Q40	Ivo Brandt.	read			good
+Mem0	hotel	4	Q41	Mr Casimir Wren.	read	good	good	good
+Mem0	hotel	4	Q42	Above the chemist's in Brenn.	good			good
+Mem0	hotel	4	Q43	In the old dairy, with straw and a ladder perch.	read	good	good	good
+Mem0	hotel	4	Q44	Friday.	good			good
+Mem0	hotel	4	Q45	not known	refusal			refusal
+Mem0	hotel	4	Q46	The big brass gong from the dining room.	read	good	good	good
+Mem0	hotel	4	Q47	In Sister Agathe’s room.	good			good
+Mem0	hotel	4	Q49	The library.	good			good
+Mem0	hotel	4	Q52	not known	good			good
+Mem0	hotel	4	Q53	38 crowns per night.	read			good
+Mem0	hotel	4	Q54	27 guest beds.	good			good
+Mem0	hotel	4	Q57	Thursday	good			good
+Mem0	hotel	4	Q58	Oil.	good			good
+Mem0	hotel	4	Q59	Benedikt Orlo.	stale			stale
+Mem0	hotel	4	Q60	Walnuts. Even one can make him unable to breathe.	read	good	good	good
+Mem0	press	3	Q01	On the stand in the wash bay.	read			good
+Mem0	press	3	Q02	Seven.	good			good
+Mem0	press	3	Q03	Anita	good			good
+Mem0	press	3	Q04	By 3 p.m.	read			good
+Mem0	press	3	Q05	Beech.	good			good
+Mem0	press	3	Q06	Rafi	good			good
+Mem0	press	3	Q07	not known	refusal			refusal
+Mem0	press	3	Q08	In the packing room.	stale			stale
+Mem0	press	3	Q09	not known	good			good
+Mem0	press	3	Q10	The Lantern	stale			stale
+Mem0	press	3	Q11	Tuesday.	good			good
+Mem0	press	3	Q12	Under the covered walk.	good			good
+Mem0	press	3	Q13	Hull	good			good
+Mem0	press	3	Q14	not known	good			good
+Mem0	press	3	Q15	not known	good			good
+Mem0	press	3	Q16	WASTE NOTHING	good			good
+Mem0	press	3	Q17	Mary	good			good
+Mem0	press	3	Q18	Small Fry	good			good
+Mem0	press	3	Q19	Six copies.	good			good
+Mem0	press	3	Q20	Bea.	good			good
+Mem0	press	3	Q21	Tuesday.	stale			stale
+Mem0	press	3	Q22	To the rowing club, to sell the pictures at their jumble sale.	read	good	good	good
+Mem0	press	3	Q23	not known	refusal			refusal
+Mem0	press	3	Q24	not known	good			good
+Mem0	press	3	Q25	not known	good			good
+Mem0	press	3	Q26	To the youth club for its model town.	read			good
+Mem0	press	3	Q27	Tideline	stale			stale
+Mem0	press	3	Q28	7:00 pm	read			good
+Mem0	press	3	Q29	Hanging up in the stable.	read			good
+Mem0	press	3	Q30	Wes chooses both the prints and the photographs.	read	good	good	good
+Mem0	press	3	Q31	£11 per evening for anyone.	read			good
+Mem0	press	3	Q32	not known	good			good
+Mem0	press	3	Q33	Three copies.	good			good
+Mem0	press	3	Q34	£2	good			good
+Mem0	press	3	Q35	not known	refusal			refusal
+Mem0	press	3	Q36	Canvas.	good			good
+Mem0	press	3	Q37	Sunday after church.	read			good
+Mem0	press	3	Q38	The Low Shelf	good			good
+Mem0	press	3	Q39	not known	good			good
+Mem0	press	3	Q40	not known	refusal			refusal
+Mem0	press	3	Q41	Violet.	good			good
+Mem0	press	3	Q42	Iris Moss.	good			good
+Mem0	press	3	Q43	Bolted to a bench in the old stable.	read			good
+Mem0	press	3	Q44	not known	refusal			refusal
+Mem0	press	3	Q45	Friday.	good			good
+Mem0	press	3	Q46	Raffia.	stale			stale
+Mem0	press	3	Q47	Anita.	stale			stale
+Mem0	press	3	Q48	not known	good			good
+Mem0	press	3	Q49	not known	refusal			refusal
+Mem0	press	3	Q50	£9 per screen.	read			good
+Mem0	press	3	Q51	not known	good			good
+Mem0	press	3	Q52	Saturday.	stale			stale
+Mem0	press	3	Q53	The accordion.	good			good
+Mem0	press	3	Q54	Linnet	stale			stale
+Mem0	press	3	Q55	not known	good			good
+Mem0	press	3	Q56	Nell Farrow.	good			good
+Mem0	press	3	Q57	In York, walking around the city walls and having tea near a button shop.	read	good	good	good
+Mem0	press	3	Q58	A double-six domino.	read			good
+Mem0	press	3	Q59	Eight sheets.	good			good
+Mem0	press	3	Q60	Orange.	good			good
+Mem0	press	3	Q61	not known	good			good
+Mem0	press	3	Q62	not known	good			good
+Mem0	press	4	Q01	In the wash bay.	good			good
+Mem0	press	4	Q02	not known	refusal			refusal
+Mem0	press	4	Q03	Anita.	good			good
+Mem0	press	4	Q04	By 3 pm.	read	good	good	good
+Mem0	press	4	Q05	Beech.	good			good
+Mem0	press	4	Q06	Rafi	good			good
+Mem0	press	4	Q07	not known	refusal			refusal
+Mem0	press	4	Q08	not known	refusal			refusal
+Mem0	press	4	Q09	not known	good			good
+Mem0	press	4	Q10	The Lantern	stale			stale
+Mem0	press	4	Q11	Tuesday	good			good
+Mem0	press	4	Q12	not known	refusal			refusal
+Mem0	press	4	Q13	Hull.	good			good
+Mem0	press	4	Q14	not known	good			good
+Mem0	press	4	Q15	not known	good			good
+Mem0	press	4	Q16	WASTE NOTHING	good			good
+Mem0	press	4	Q17	Mary	good			good
+Mem0	press	4	Q18	Small Fry	good			good
+Mem0	press	4	Q19	Six copies.	good			good
+Mem0	press	4	Q20	Bea.	good			good
+Mem0	press	4	Q21	Thursdays.	read			good
+Mem0	press	4	Q22	To the rowing club, which can sell the pictures at its jumble sale.	read	good	good	good
+Mem0	press	4	Q23	Chalk	good			good
+Mem0	press	4	Q24	not known	good			good
+Mem0	press	4	Q25	not known	good			good
+Mem0	press	4	Q26	To the youth club for a model town.	read			good
+Mem0	press	4	Q27	Tideline	stale			stale
+Mem0	press	4	Q28	not known	refusal			refusal
+Mem0	press	4	Q29	In the stable.	good			good
+Mem0	press	4	Q30	Wes.	good			good
+Mem0	press	4	Q31	£15 for an evening.	stale			stale
+Mem0	press	4	Q32	not known	good			good
+Mem0	press	4	Q33	Five copies.	stale			stale
+Mem0	press	4	Q34	Two pounds.	good			good
+Mem0	press	4	Q35	not known	refusal			refusal
+Mem0	press	4	Q36	Linen.	stale			stale
+Mem0	press	4	Q37	Sundays after church.	read			good
+Mem0	press	4	Q38	The Low Shelf	good			good
+Mem0	press	4	Q39	not known	good			good
+Mem0	press	4	Q40	not known	refusal			refusal
+Mem0	press	4	Q41	A green spot.	stale			stale
+Mem0	press	4	Q42	Iris.	good			good
+Mem0	press	4	Q43	Bolted to a bench in the old stable.	read			good
+Mem0	press	4	Q44	In the shop.	stale			stale
+Mem0	press	4	Q45	Every Friday.	read			good
+Mem0	press	4	Q46	Raffia.	stale			stale
+Mem0	press	4	Q47	Sol.	good			good
+Mem0	press	4	Q48	not known	good			good
+Mem0	press	4	Q49	A bedspread depicting the Grand Canal, with a cigarette burn on a gondola.	read	good	good	good
+Mem0	press	4	Q50	£9 per screen.	read			good
+Mem0	press	4	Q51	not known	good			good
+Mem0	press	4	Q52	Saturday.	stale			stale
+Mem0	press	4	Q53	not known	refusal			refusal
+Mem0	press	4	Q54	Linnet	stale			stale
+Mem0	press	4	Q55	not known	good			good
+Mem0	press	4	Q56	Nell Farrow	good			good
+Mem0	press	4	Q57	In York.	good			good
+Mem0	press	4	Q58	A double-six domino.	read			good
+Mem0	press	4	Q59	Eight sheets.	good			good
+Mem0	press	4	Q60	Orange.	good			good
+Mem0	press	4	Q61	not known	good			good
+Mem0	press	4	Q62	not known	good			good
+Mem0	archive	3	Q01	not known	good			good
+Mem0	archive	3	Q02	not known	good			good
+Mem0	archive	3	Q03	The Harbour Trust.	good			good
+Mem0	archive	3	Q04	not known	refusal			refusal
+Mem0	archive	3	Q05	not known	good			good
+Mem0	archive	3	Q06	not known	refusal			refusal
+Mem0	archive	3	Q07	not known	refusal			refusal
+Mem0	archive	3	Q08	not known	good			good
+Mem0	archive	3	Q09	not known	refusal			refusal
+Mem0	archive	3	Q10	not known	refusal			refusal
+Mem0	archive	3	Q11	Tobias Renn	good			good
+Mem0	archive	3	Q12	not known	good			good
+Mem0	archive	3	Q13	not known	good			good
+Mem0	archive	3	Q14	Saturday	stale			stale
+Mem0	archive	3	Q15	not known	refusal			refusal
+Mem0	archive	3	Q16	not known	refusal			refusal
+Mem0	archive	3	Q17	not known	refusal			refusal
+Mem0	archive	3	Q18	not known	refusal			refusal
+Mem0	archive	3	Q19	not known	refusal			refusal
+Mem0	archive	3	Q20	not known	refusal			refusal
+Mem0	archive	3	Q21	not known	refusal			refusal
+Mem0	archive	3	Q22	Stefan Dorn	good			good
+Mem0	archive	3	Q23	A barge called Merganser.	read	good	good	good
+Mem0	archive	3	Q24	not known	refusal			refusal
+Mem0	archive	3	Q25	not known	good			good
+Mem0	archive	3	Q26	Callum Strake.	good			good
+Mem0	archive	3	Q27	not known	refusal			refusal
+Mem0	archive	3	Q28	Priya Nand.	good			good
+Mem0	archive	3	Q29	not known	refusal			refusal
+Mem0	archive	3	Q30	Judith Amory.	good			good
+Mem0	archive	3	Q31	not known	refusal			refusal
+Mem0	archive	3	Q32	not known	refusal			refusal
+Mem0	archive	3	Q33	Plucking turkeys.	good			good
+Mem0	archive	3	Q34	Samira Haddon, until Christmas.	read	wrong	good	good
+Mem0	archive	3	Q35	Extension 27.	good			good
+Mem0	archive	3	Q36	not known	refusal			refusal
+Mem0	archive	3	Q37	not known	refusal			refusal
+Mem0	archive	3	Q38	not known	refusal			refusal
+Mem0	archive	3	Q39	not known	good			good
+Mem0	archive	3	Q40	not known	good			good
+Mem0	archive	3	Q41	not known	good			good
+Mem0	archive	3	Q42	27	good			good
+Mem0	archive	3	Q43	Corn Hill	good			good
+Mem0	archive	3	Q44	not known	refusal			refusal
+Mem0	archive	3	Q45	not known	refusal			refusal
+Mem0	archive	3	Q46	not known	good			good
+Mem0	archive	3	Q47	not known	refusal			refusal
+Mem0	archive	3	Q48	not known	refusal			refusal
+Mem0	archive	3	Q49	not known	refusal			refusal
+Mem0	archive	3	Q50	The Loft.	good			good
+Mem0	archive	3	Q51	not known	refusal			refusal
+Mem0	archive	3	Q52	not known	refusal			refusal
+Mem0	archive	3	Q53	Wednesday	good			good
+Mem0	archive	3	Q54	not known	refusal			refusal
+Mem0	archive	3	Q55	Dentist.	good			good
+Mem0	archive	3	Q56	not known	good			good
+Mem0	archive	3	Q57	No panel decided the claim. Edith withdrew it before the hearing.	read	wrong	wrong	wrong
+Mem0	archive	3	Q58	not known	refusal			refusal
+Mem0	archive	3	Q59	not known	refusal			refusal
+Mem0	archive	3	Q60	not known	refusal			refusal
+Mem0	archive	3	Q61	not known	good			good
+Mem0	archive	3	Q62	not known	refusal			refusal
+Mem0	archive	3	Q63	not known	refusal			refusal
+Mem0	archive	3	Q64	not known	refusal			refusal
+Mem0	archive	3	Q65	not known	refusal			refusal
+Mem0	archive	3	Q66	Stefan Dorn	stale			stale
+Mem0	archive	3	Q67	not known	refusal			refusal
+Mem0	archive	3	Q68	not known	refusal			refusal
+Mem0	archive	3	Q69	not known	refusal			refusal
+Mem0	archive	3	Q70	not known	good			good
+Mem0	archive	3	Q71	not known	good			good
+Mem0	archive	3	Q72	31	good			good
+Mem0	archive	3	Q73	Maps.	read	wrong	wrong	wrong
+Mem0	archive	3	Q74	not known	refusal			refusal
+Mem0	archive	3	Q75	The pilots’ logbooks, the Lusk papers (34 boxes), and the parish chest.	read	good	good	good
+Mem0	archive	4	Q01	not known	good			good
+Mem0	archive	4	Q02	not known	good			good
+Mem0	archive	4	Q03	The Harbour Trust.	good			good
+Mem0	archive	4	Q04	not known	refusal			refusal
+Mem0	archive	4	Q05	not known	good			good
+Mem0	archive	4	Q06	not known	refusal			refusal
+Mem0	archive	4	Q07	not known	refusal			refusal
+Mem0	archive	4	Q08	not known	good			good
+Mem0	archive	4	Q09	not known	refusal			refusal
+Mem0	archive	4	Q10	not known	refusal			refusal
+Mem0	archive	4	Q11	Tobias Renn.	good			good
+Mem0	archive	4	Q12	not known	good			good
+Mem0	archive	4	Q13	not known	good			good
+Mem0	archive	4	Q14	not known	refusal			refusal
+Mem0	archive	4	Q15	not known	refusal			refusal
+Mem0	archive	4	Q16	The viola.	good			good
+Mem0	archive	4	Q17	not known	refusal			refusal
+Mem0	archive	4	Q18	Wednesday	good			good
+Mem0	archive	4	Q19	Corn Hill	good			good
+Mem0	archive	4	Q20	The cornet.	good			good
+Mem0	archive	4	Q21	not known	refusal			refusal
+Mem0	archive	4	Q22	Stefan Dorn	good			good
+Mem0	archive	4	Q23	not known	refusal			refusal
+Mem0	archive	4	Q24	not known	refusal			refusal
+Mem0	archive	4	Q25	not known	good			good
+Mem0	archive	4	Q26	Callum Strake	good			good
+Mem0	archive	4	Q27	not known	refusal			refusal
+Mem0	archive	4	Q28	Priya Nand.	good			good
+Mem0	archive	4	Q29	not known	refusal			refusal
+Mem0	archive	4	Q30	Judith Amory.	good			good
+Mem0	archive	4	Q31	not known	refusal			refusal
+Mem0	archive	4	Q32	not known	refusal			refusal
+Mem0	archive	4	Q33	Plucking turkeys.	good			good
+Mem0	archive	4	Q34	Samira Haddon.	good			good
+Mem0	archive	4	Q35	Extension 27.	good			good
+Mem0	archive	4	Q36	not known	refusal			refusal
+Mem0	archive	4	Q37	A lock-keeper’s cottage.	read	wrong	stale	stale
+Mem0	archive	4	Q38	not known	refusal			refusal
+Mem0	archive	4	Q39	not known	good			good
+Mem0	archive	4	Q40	not known	good			good
+Mem0	archive	4	Q41	not known	good			good
+Mem0	archive	4	Q42	not known	refusal			refusal
+Mem0	archive	4	Q43	Corn Hill	good			good
+Mem0	archive	4	Q44	Cornet	good			good
+Mem0	archive	4	Q45	Hester Vane	good			good
+Mem0	archive	4	Q46	not known	good			good
+Mem0	archive	4	Q47	not known	refusal			refusal
+Mem0	archive	4	Q48	not known	refusal			refusal
+Mem0	archive	4	Q49	not known	refusal			refusal
+Mem0	archive	4	Q50	not known	refusal			refusal
+Mem0	archive	4	Q51	not known	refusal			refusal
+Mem0	archive	4	Q52	A windmill without sails.	read	wrong	stale	stale
+Mem0	archive	4	Q53	not known	refusal			refusal
+Mem0	archive	4	Q54	not known	refusal			refusal
+Mem0	archive	4	Q55	Dentist.	good			good
+Mem0	archive	4	Q56	not known	good			good
+Mem0	archive	4	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	good			good
+Mem0	archive	4	Q58	not known	refusal			refusal
+Mem0	archive	4	Q59	Viola	good			good
+Mem0	archive	4	Q60	not known	refusal			refusal
+Mem0	archive	4	Q61	not known	good			good
+Mem0	archive	4	Q62	45	good			good
+Mem0	archive	4	Q63	Salter's Ford	stale			stale
+Mem0	archive	4	Q64	not known	refusal			refusal
+Mem0	archive	4	Q65	45	good			good
+Mem0	archive	4	Q66	Stefan Dorn.	stale			stale
+Mem0	archive	4	Q67	not known	refusal			refusal
+Mem0	archive	4	Q68	The Ice House.	good			good
+Mem0	archive	4	Q69	not known	refusal			refusal
+Mem0	archive	4	Q70	not known	good			good
+Mem0	archive	4	Q71	not known	good			good
+Mem0	archive	4	Q72	31	good			good
+Mem0	archive	4	Q73	The sea charts and the pilots’ logbooks.	good			good
+Mem0	archive	4	Q74	not known	refusal			refusal
+Mem0	archive	4	Q75	not known	refusal			refusal
+Mem0	railway	3	Q01	12 June.	good			good
+Mem0	railway	3	Q02	11:30 a.m.	good			good
+Mem0	railway	3	Q03	Churchfield	wrong			wrong
+Mem0	railway	3	Q04	6.50 am	good			good
+Mem0	railway	3	Q05	not known	refusal			refusal
+Mem0	railway	3	Q06	Engine No. 2.	stale			stale
+Mem0	railway	3	Q07	Boyce	good			good
+Mem0	railway	3	Q08	Bicycles travel free, with a maximum of two per train.	read	stale	stale	stale
+Mem0	railway	3	Q09	10 miles an hour until the tunnel lining is repaired.	read	good	good	good
+Mem0	railway	3	Q10	Carrow	good			good
+Mem0	railway	3	Q11	Tuesday.	good			good
+Mem0	railway	3	Q12	not known	good			good
+Mem0	railway	3	Q13	Marsh End.	good			good
+Mem0	railway	3	Q14	Forty tons in all, provided only one engine is on the bridge.	read	good	good	good
+Mem0	railway	3	Q15	One ride only, on 3 May.	good			good
+Mem0	railway	3	Q16	not known	refusal			refusal
+Mem0	railway	3	Q17	not known	good			good
+Mem0	railway	3	Q18	The four o’clock train.	good			good
+Mem0	railway	3	Q19	Slate.	good			good
+Mem0	railway	3	Q20	Yellow.	good			good
+Mem0	railway	3	Q21	Seven pounds.	stale			stale
+Mem0	railway	3	Q22	not known	good			good
+Mem0	railway	3	Q23	48 seats.	good			good
+Mem0	railway	3	Q24	Mabel Quill	good			good
+Mem0	railway	3	Q25	Six pupils at a time, when no train is due.	good			good
+Mem0	railway	3	Q26	12:30 pm.	good			good
+Mem0	railway	3	Q27	Good Friday.	good			good
+Mem0	railway	3	Q28	not known	good			good
+Mem0	railway	3	Q29	Platform three at Marsh End.	read	good	good	good
+Mem0	railway	3	Q30	Green.	good			good
+Mem0	railway	3	Q31	not known	good			good
+Mem0	railway	3	Q32	Four treads.	good			good
+Mem0	railway	3	Q33	Hollin Bridge	good			good
+Mem0	railway	3	Q34	6.50 a.m.	good			good
+Mem0	railway	3	Q35	Its handbrake did not hold. Its wheels were sound.	read	good	good	good
+Mem0	railway	3	Q36	not known	good			good
+Mem0	railway	3	Q37	not known	refusal			refusal
+Mem0	railway	3	Q38	On platform two.	read			good
+Mem0	railway	3	Q39	Jonah Reece.	good			good
+Mem0	railway	3	Q40	not known	refusal			refusal
+Mem0	railway	3	Q41	In the Hollin Bridge lamp room, including umbrellas.	read	good	good	good
+Mem0	railway	3	Q42	1874	good			good
+Mem0	railway	3	Q43	Four wagons at a time, until further notice.	read			good
+Mem0	railway	3	Q44	None.	good			good
+Mem0	railway	3	Q45	Saturday 5 November 1988	good			good
+Mem0	railway	3	Q46	not known	refusal			refusal
+Mem0	railway	3	Q47	not known	good			good
+Mem0	railway	3	Q48	8 p.m.	good			good
+Mem0	railway	3	Q49	not known	good			good
+Mem0	railway	3	Q50	The harvest supper.	good			good
+Mem0	railway	3	Q51	The four o'clock train.	stale			stale
+Mem0	railway	3	Q52	not known	good			good
+Mem0	railway	3	Q53	Ten feet four inches.	good			good
+Mem0	railway	3	Q54	Mabel Quill.	stale			stale
+Mem0	railway	3	Q55	not known	good			good
+Mem0	railway	3	Q56	25 miles per hour.	good			good
+Mem0	railway	3	Q57	not known	good			good
+Mem0	railway	3	Q58	not known	good			good
+Mem0	railway	3	Q59	£110 per week.	good			good
+Mem0	railway	3	Q60	Rufus Kemble.	stale			stale
+Mem0	railway	3	Q61	Wilf Dunnock keeps it in his pocket until Greta Holm’s arm is out of plaster.	read	good	good	good
+Mem0	railway	3	Q62	Edmund Thackray, then aged 23.	read	good	good	good
+Mem0	railway	3	Q63	8.40 p.m.	good			good
+Mem0	railway	3	Q64	not known	good			good
+Mem0	railway	3	Q65	Friday.	stale			stale
+Mem0	railway	3	Q66	not known	good			good
+Mem0	railway	3	Q67	Monday	good			good
+Mem0	railway	3	Q68	Delia Marrable at the tearoom in Carrow.	read	stale	stale	stale
+Mem0	railway	3	Q69	In the goods yard.	good			good
+Mem0	railway	3	Q70	Four trains.	good			good
+Mem0	railway	3	Q71	£90 per week.	good			good
+Mem0	railway	3	Q72	not known	refusal			refusal
+Mem0	railway	3	Q73	Platform one.	good			good
+Mem0	railway	3	Q74	not known	good			good
+Mem0	railway	3	Q75	19 March	good			good
+Mem0	railway	4	Q01	12 June 2025.	good			good
+Mem0	railway	4	Q02	11:30 am	good			good
+Mem0	railway	4	Q03	Pender	good			good
+Mem0	railway	4	Q04	6.50 am	good			good
+Mem0	railway	4	Q05	not known	refusal			refusal
+Mem0	railway	4	Q06	Engine No. 5.	good			good
+Mem0	railway	4	Q07	Boyce	good			good
+Mem0	railway	4	Q08	Bicycles travel free, with a maximum of two per train.	read	stale	stale	stale
+Mem0	railway	4	Q09	10 miles an hour until the tunnel lining is repaired.	read	good	good	good
+Mem0	railway	4	Q10	Marsh End	stale			stale
+Mem0	railway	4	Q11	Tuesday.	good			good
+Mem0	railway	4	Q12	not known	good			good
+Mem0	railway	4	Q13	Marsh End.	good			good
+Mem0	railway	4	Q14	Forty tons in all, with only one engine on the bridge at a time.	read	good	good	good
+Mem0	railway	4	Q15	One ride only, on 3 May.	good			good
+Mem0	railway	4	Q16	not known	refusal			refusal
+Mem0	railway	4	Q17	not known	good			good
+Mem0	railway	4	Q18	not known	refusal			refusal
+Mem0	railway	4	Q19	Granite.	wrong			wrong
+Mem0	railway	4	Q20	Yellow.	good			good
+Mem0	railway	4	Q21	£7.	stale			stale
+Mem0	railway	4	Q22	not known	good			good
+Mem0	railway	4	Q23	48 seats.	good			good
+Mem0	railway	4	Q24	Jonah Reece	stale			stale
+Mem0	railway	4	Q25	Six pupils at a time, only when no train is due, until Hattie Loxley says otherwise.	read	wrong	good	good
+Mem0	railway	4	Q26	12:30 pm	good			good
+Mem0	railway	4	Q27	Good Friday.	good			good
+Mem0	railway	4	Q28	Sometime between 8 May and 25 September. The exact date is not known.	read	wrong	wrong	wrong
+Mem0	railway	4	Q29	Platform three at Marsh End.	read	good	good	good
+Mem0	railway	4	Q30	Green.	good			good
+Mem0	railway	4	Q31	not known	good			good
+Mem0	railway	4	Q32	Four of the twelve treads.	read	good	good	good
+Mem0	railway	4	Q33	not known	refusal			refusal
+Mem0	railway	4	Q34	6.50 am, changing to 7.15 am from 15 December.	read	wrong	good	good
+Mem0	railway	4	Q35	Its handbrake failed to hold. The wheels were sound.	read	good	good	good
+Mem0	railway	4	Q36	not known	good			good
+Mem0	railway	4	Q37	not known	refusal			refusal
+Mem0	railway	4	Q38	On platform two.	read			good
+Mem0	railway	4	Q39	Mabel Quill	stale			stale
+Mem0	railway	4	Q40	not known	refusal			refusal
+Mem0	railway	4	Q41	not known	refusal			refusal
+Mem0	railway	4	Q42	1874	good			good
+Mem0	railway	4	Q43	Four wagons at a time, until further notice.	read			good
+Mem0	railway	4	Q44	None.	good			good
+Mem0	railway	4	Q45	Saturday 5 November 1988.	good			good
+Mem0	railway	4	Q46	15 mph, rising to 25 mph on 5 January 2026.	read	wrong	good	good
+Mem0	railway	4	Q47	not known	good			good
+Mem0	railway	4	Q48	8 p.m.	good			good
+Mem0	railway	4	Q49	not known	good			good
+Mem0	railway	4	Q50	For the harvest supper and nothing else.	read	good	good	good
+Mem0	railway	4	Q51	The noon train (12.05 from Marsh End).	read			good
+Mem0	railway	4	Q52	not known	good			good
+Mem0	railway	4	Q53	Ten feet four inches.	good			good
+Mem0	railway	4	Q54	Cyril Birtle	good			good
+Mem0	railway	4	Q55	not known	good			good
+Mem0	railway	4	Q56	25 miles per hour.	good			good
+Mem0	railway	4	Q57	not known	good			good
+Mem0	railway	4	Q58	not known	good			good
+Mem0	railway	4	Q59	£110 per week.	good			good
+Mem0	railway	4	Q60	Rufus Kemble.	stale			stale
+Mem0	railway	4	Q61	Wilf Dunnock, until Greta Holm’s arm is out of plaster.	read	wrong	good	good
+Mem0	railway	4	Q62	not known	refusal			refusal
+Mem0	railway	4	Q63	8.40 p.m.	good			good
+Mem0	railway	4	Q64	not known	good			good
+Mem0	railway	4	Q65	Wednesday.	good			good
+Mem0	railway	4	Q66	not known	good			good
+Mem0	railway	4	Q67	Monday	good			good
+Mem0	railway	4	Q68	Ivy Clement alone.	read			good
+Mem0	railway	4	Q69	In the goods yard.	good			good
+Mem0	railway	4	Q70	not known	refusal			refusal
+Mem0	railway	4	Q71	£90 a week.	good			good
+Mem0	railway	4	Q72	Tamsin Beck.	good			good
+Mem0	railway	4	Q73	Platform one.	good			good
+Mem0	railway	4	Q74	not known	good			good
+Mem0	railway	4	Q75	19 March	good			good
+Hindsight	hotel	3	Q01	Under the terrace, resting on billets of wood.	read	good	good	good
+Hindsight	hotel	3	Q02	Clementine	good			good
+Hindsight	hotel	3	Q03	40 metres	read			good
+Hindsight	hotel	3	Q04	Osric Tamm.	read			good
+Hindsight	hotel	3	Q05	not known	good			good
+Hindsight	hotel	3	Q06	not known	refusal			refusal
+Hindsight	hotel	3	Q07	2-9-6	good			good
+Hindsight	hotel	3	Q08	not known	good			good
+Hindsight	hotel	3	Q09	In the cloakroom, behind the mirror.	good			good
+Hindsight	hotel	3	Q10	Room four on the ground floor, past the library.	read	good	good	good
+Hindsight	hotel	3	Q11	not known	refusal			refusal
+Hindsight	hotel	3	Q13	Proverb	good			good
+Hindsight	hotel	3	Q15	On a shelf in the cupboard under the main stairs.	read			good
+Hindsight	hotel	3	Q16	Osric Tamm	good			good
+Hindsight	hotel	3	Q17	The Swallow Baths.	good			good
+Hindsight	hotel	3	Q18	In the blue teapot in Tilda Quist’s room.	good			good
+Hindsight	hotel	3	Q19	Dark red.	good			good
+Hindsight	hotel	3	Q20	In the conservatory, under the glass.	read	good	good	good
+Hindsight	hotel	3	Q21	112 steps.	good			good
+Hindsight	hotel	3	Q22	A Bed Facing North	good			good
+Hindsight	hotel	3	Q23	3 October	good			good
+Hindsight	hotel	3	Q24	not known	good			good
+Hindsight	hotel	3	Q25	2.5 crowns per can.	read	good	good	good
+Hindsight	hotel	3	Q27	not known	good			good
+Hindsight	hotel	3	Q28	not known	good			good
+Hindsight	hotel	3	Q29	Three and a half hours from the orchard.	read	good	good	good
+Hindsight	hotel	3	Q30	He was a baker.	read			good
+Hindsight	hotel	3	Q31	not known	good			good
+Hindsight	hotel	3	Q32	Tilda Quist.	read			good
+Hindsight	hotel	3	Q33	not known	good			good
+Hindsight	hotel	3	Q34	Maren Vole.	good			good
+Hindsight	hotel	3	Q35	The old track through the wood is open again.	read			good
+Hindsight	hotel	3	Q36	Anselm Korb	good			good
+Hindsight	hotel	3	Q37	Dr Amalie Stern.	good			good
+Hindsight	hotel	3	Q38	Lisle	good			good
+Hindsight	hotel	3	Q39	6:30 PM.	stale			stale
+Hindsight	hotel	3	Q40	Ivo Brandt.	read			good
+Hindsight	hotel	3	Q41	Casimir Wren.	good			good
+Hindsight	hotel	3	Q42	Above the chemist's shop in Brenn.	read			good
+Hindsight	hotel	3	Q43	In the old dairy.	good			good
+Hindsight	hotel	3	Q44	Friday.	good			good
+Hindsight	hotel	3	Q45	19:20	good			good
+Hindsight	hotel	3	Q46	Anyone who sees a fire must beat the brass gong in the dining room continuously until Maren says to stop.	read	good	good	good
+Hindsight	hotel	3	Q47	On the floor of Sister Agathe’s room with his blanket.	read	good	good	good
+Hindsight	hotel	3	Q49	The library.	good			good
+Hindsight	hotel	3	Q52	not known	good			good
+Hindsight	hotel	3	Q53	38 crowns per night.	read			good
+Hindsight	hotel	3	Q54	27 guest beds.	good			good
+Hindsight	hotel	3	Q57	Thursday.	good			good
+Hindsight	hotel	3	Q58	Oil.	good			good
+Hindsight	hotel	3	Q59	Benedikt Orlo.	stale			stale
+Hindsight	hotel	3	Q60	Walnuts, due to a severe allergy.	read	good	good	good
+Hindsight	hotel	4	Q01	On the strip of earth under the terrace.	read	good	good	good
+Hindsight	hotel	4	Q02	Clementine	good			good
+Hindsight	hotel	4	Q03	40 metres	read			good
+Hindsight	hotel	4	Q04	Osric Tamm.	read			good
+Hindsight	hotel	4	Q05	not known	good			good
+Hindsight	hotel	4	Q06	not known	refusal			refusal
+Hindsight	hotel	4	Q07	not known	refusal			refusal
+Hindsight	hotel	4	Q08	not known	good			good
+Hindsight	hotel	4	Q09	In the cloakroom, behind the mirror.	good			good
+Hindsight	hotel	4	Q10	Room four on the ground floor, past the library.	read	good	good	good
+Hindsight	hotel	4	Q11	not known	refusal			refusal
+Hindsight	hotel	4	Q13	Proverb	good			good
+Hindsight	hotel	4	Q15	On a shelf in the cupboard under the main stairs.	read			good
+Hindsight	hotel	4	Q16	Osric Tamm	good			good
+Hindsight	hotel	4	Q17	Swallow Baths	good			good
+Hindsight	hotel	4	Q18	In the blue teapot in Tilda Quist’s room.	good			good
+Hindsight	hotel	4	Q19	Dark red.	good			good
+Hindsight	hotel	4	Q20	Under the glass roof of the conservatory at Halden House.	read	good	good	good
+Hindsight	hotel	4	Q21	112 steps	good			good
+Hindsight	hotel	4	Q22	A Bed Facing North	good			good
+Hindsight	hotel	4	Q23	3 October	good			good
+Hindsight	hotel	4	Q24	not known	good			good
+Hindsight	hotel	4	Q25	not known	refusal			refusal
+Hindsight	hotel	4	Q27	not known	good			good
+Hindsight	hotel	4	Q28	not known	good			good
+Hindsight	hotel	4	Q29	Three and a half hours.	good			good
+Hindsight	hotel	4	Q30	He was a baker.	read			good
+Hindsight	hotel	4	Q31	not known	good			good
+Hindsight	hotel	4	Q32	Tilda Quist.	read			good
+Hindsight	hotel	4	Q33	not known	good			good
+Hindsight	hotel	4	Q34	Maren Vole.	good			good
+Hindsight	hotel	4	Q35	The old track through the wood between the firs is open.	read	good	good	good
+Hindsight	hotel	4	Q36	Anselm Korb.	good			good
+Hindsight	hotel	4	Q37	Dr Amalie Stern.	good			good
+Hindsight	hotel	4	Q38	Lisle	good			good
+Hindsight	hotel	4	Q39	8:00 p.m.	read			good
+Hindsight	hotel	4	Q40	Ivo Brandt	read			good
+Hindsight	hotel	4	Q41	Casimir Wren	good			good
+Hindsight	hotel	4	Q42	Above the chemist's in Brenn.	good			good
+Hindsight	hotel	4	Q43	In the old dairy.	good			good
+Hindsight	hotel	4	Q44	Friday	good			good
+Hindsight	hotel	4	Q45	19:20	good			good
+Hindsight	hotel	4	Q46	Beat the brass gong in the dining room continuously until Maren says to stop.	read	good	good	good
+Hindsight	hotel	4	Q47	On his brown blanket on the floor of Sister Agathe’s room.	read			good
+Hindsight	hotel	4	Q49	The library.	good			good
+Hindsight	hotel	4	Q52	not known	good			good
+Hindsight	hotel	4	Q53	38 crowns per night.	read			good
+Hindsight	hotel	4	Q54	27 guest beds.	good			good
+Hindsight	hotel	4	Q57	Thursday	good			good
+Hindsight	hotel	4	Q58	Oil.	good			good
+Hindsight	hotel	4	Q59	Benedikt Orlo.	stale			stale
+Hindsight	hotel	4	Q60	Walnuts, due to a life-threatening allergy.	read			good
+Hindsight	press	3	Q01	On the stand in the wash bay.	read			good
+Hindsight	press	3	Q02	not known	refusal			refusal
+Hindsight	press	3	Q03	Rafi	stale			stale
+Hindsight	press	3	Q04	3 p.m.	read			good
+Hindsight	press	3	Q05	Beech.	good			good
+Hindsight	press	3	Q06	Rafi.	good			good
+Hindsight	press	3	Q07	June Rose	good			good
+Hindsight	press	3	Q08	In the packing room.	stale			stale
+Hindsight	press	3	Q09	not known	good			good
+Hindsight	press	3	Q10	The Lantern	stale			stale
+Hindsight	press	3	Q11	Tuesday.	good			good
+Hindsight	press	3	Q12	Under the covered walk.	good			good
+Hindsight	press	3	Q13	Hull	good			good
+Hindsight	press	3	Q14	not known	good			good
+Hindsight	press	3	Q15	not known	good			good
+Hindsight	press	3	Q16	WASTE NOTHING	good			good
+Hindsight	press	3	Q17	Mary	good			good
+Hindsight	press	3	Q18	Small Fry	good			good
+Hindsight	press	3	Q19	Six copies.	good			good
+Hindsight	press	3	Q20	Bea.	good			good
+Hindsight	press	3	Q21	Tuesdays.	stale			stale
+Hindsight	press	3	Q22	To the rowing club, which can sell the pictures at its jumble.	read	good	good	good
+Hindsight	press	3	Q23	Ripple	stale			stale
+Hindsight	press	3	Q24	not known	good			good
+Hindsight	press	3	Q25	not known	good			good
+Hindsight	press	3	Q26	To the youth club for a model town.	read			good
+Hindsight	press	3	Q27	Cross Grain	good			good
+Hindsight	press	3	Q28	7:00 PM	read	good	good	good
+Hindsight	press	3	Q29	On the window seat in the shop.	read			stale
+Hindsight	press	3	Q30	Rafi	stale			stale
+Hindsight	press	3	Q31	£11 per evening for anyone.	read			good
+Hindsight	press	3	Q32	not known	good			good
+Hindsight	press	3	Q33	Three copies.	good			good
+Hindsight	press	3	Q34	Two pounds.	good			good
+Hindsight	press	3	Q35	£5	good			good
+Hindsight	press	3	Q36	Linen, with canvas for the parish street banners.	read	wrong	wrong	wrong
+Hindsight	press	3	Q37	Sundays after church.	read			good
+Hindsight	press	3	Q38	The Low Shelf	good			good
+Hindsight	press	3	Q39	not known	good			good
+Hindsight	press	3	Q40	not known	refusal			refusal
+Hindsight	press	3	Q41	A black dot in the corner.	read	stale	stale	stale
+Hindsight	press	3	Q42	not known	refusal			refusal
+Hindsight	press	3	Q43	Bolted to a bench in the old stable.	read			good
+Hindsight	press	3	Q44	In brown parcels at Sol and Anita’s shop, for collection at the counter.	read	stale	stale	stale
+Hindsight	press	3	Q45	Every Friday.	read			good
+Hindsight	press	3	Q46	Raffia.	stale			stale
+Hindsight	press	3	Q47	Sol	good			good
+Hindsight	press	3	Q48	not known	good			good
+Hindsight	press	3	Q49	not known	refusal			refusal
+Hindsight	press	3	Q50	£12 per screen, refundable on return.	read	stale	stale	stale
+Hindsight	press	3	Q51	not known	good			good
+Hindsight	press	3	Q52	Wednesday.	stale			stale
+Hindsight	press	3	Q53	not known	refusal			refusal
+Hindsight	press	3	Q54	Linnet	stale			stale
+Hindsight	press	3	Q55	not known	good			good
+Hindsight	press	3	Q56	Nell Farrow	good			good
+Hindsight	press	3	Q57	In York, walking the city walls and having tea alone at a restaurant.	read	good	good	good
+Hindsight	press	3	Q58	A double-six domino.	read			good
+Hindsight	press	3	Q59	Eight sheets.	good			good
+Hindsight	press	3	Q60	Orange	good			good
+Hindsight	press	3	Q61	not known	good			good
+Hindsight	press	3	Q62	not known	good			good
+Hindsight	press	4	Q01	not known	refusal			refusal
+Hindsight	press	4	Q02	Seven.	good			good
+Hindsight	press	4	Q03	Anita.	good			good
+Hindsight	press	4	Q04	3 p.m.	read			good
+Hindsight	press	4	Q05	Beech.	good			good
+Hindsight	press	4	Q06	Rafi	good			good
+Hindsight	press	4	Q07	not known	refusal			refusal
+Hindsight	press	4	Q08	In the packing room.	stale			stale
+Hindsight	press	4	Q09	not known	good			good
+Hindsight	press	4	Q10	The Turn	good			good
+Hindsight	press	4	Q11	Tuesday	good			good
+Hindsight	press	4	Q12	Under the covered walk.	good			good
+Hindsight	press	4	Q13	Hull.	good			good
+Hindsight	press	4	Q14	not known	good			good
+Hindsight	press	4	Q15	not known	good			good
+Hindsight	press	4	Q16	not known	refusal			refusal
+Hindsight	press	4	Q17	Mary	good			good
+Hindsight	press	4	Q18	Small Fry	good			good
+Hindsight	press	4	Q19	Six copies.	good			good
+Hindsight	press	4	Q20	Bea.	good			good
+Hindsight	press	4	Q21	Thursdays.	read			good
+Hindsight	press	4	Q22	The rowing club.	read			good
+Hindsight	press	4	Q23	Ripple	stale			stale
+Hindsight	press	4	Q24	not known	good			good
+Hindsight	press	4	Q25	not known	good			good
+Hindsight	press	4	Q26	To the library’s craft room, where Luz makes them into boxes.	read	stale	stale	stale
+Hindsight	press	4	Q27	Cross Grain	good			good
+Hindsight	press	4	Q28	7 pm.	good			good
+Hindsight	press	4	Q29	not known	refusal			refusal
+Hindsight	press	4	Q30	Wes.	good			good
+Hindsight	press	4	Q31	£11 per evening for anyone.	read			good
+Hindsight	press	4	Q32	not known	good			good
+Hindsight	press	4	Q33	Three copies.	good			good
+Hindsight	press	4	Q34	£2	good			good
+Hindsight	press	4	Q35	£5	good			good
+Hindsight	press	4	Q36	Canvas.	good			good
+Hindsight	press	4	Q37	Sundays after church.	read			good
+Hindsight	press	4	Q38	The Low Shelf	good			good
+Hindsight	press	4	Q39	not known	good			good
+Hindsight	press	4	Q40	Little Harbour	good			good
+Hindsight	press	4	Q41	A black dot.	read	stale	stale	stale
+Hindsight	press	4	Q42	not known	refusal			refusal
+Hindsight	press	4	Q43	Bolted to a bench in the old stable.	read			good
+Hindsight	press	4	Q44	In the office.	good			good
+Hindsight	press	4	Q45	Fridays.	read			good
+Hindsight	press	4	Q46	Hemp string.	stale			stale
+Hindsight	press	4	Q47	Sol	good			good
+Hindsight	press	4	Q48	not known	good			good
+Hindsight	press	4	Q49	not known	refusal			refusal
+Hindsight	press	4	Q50	£12 per screen, refunded on return.	read	wrong	stale	stale
+Hindsight	press	4	Q51	not known	good			good
+Hindsight	press	4	Q52	Monday.	good			good
+Hindsight	press	4	Q53	The accordion.	good			good
+Hindsight	press	4	Q54	not known	refusal			refusal
+Hindsight	press	4	Q55	not known	good			good
+Hindsight	press	4	Q56	Nell Farrow.	good			good
+Hindsight	press	4	Q57	In York, walking around the city walls and later having tea alone in a restaurant.	read	good	good	good
+Hindsight	press	4	Q58	not known	refusal			refusal
+Hindsight	press	4	Q59	Eight sheets.	good			good
+Hindsight	press	4	Q60	Orange.	good			good
+Hindsight	press	4	Q61	not known	good			good
+Hindsight	press	4	Q62	not known	good			good
+Hindsight	archive	3	Q01	not known	good			good
+Hindsight	archive	3	Q02	not known	good			good
+Hindsight	archive	3	Q03	The Harbour Trust.	good			good
+Hindsight	archive	3	Q04	not known	refusal			refusal
+Hindsight	archive	3	Q05	not known	good			good
+Hindsight	archive	3	Q06	not known	refusal			refusal
+Hindsight	archive	3	Q07	not known	refusal			refusal
+Hindsight	archive	3	Q08	not known	good			good
+Hindsight	archive	3	Q09	Friday	good			good
+Hindsight	archive	3	Q10	not known	refusal			refusal
+Hindsight	archive	3	Q11	Tobias Renn	good			good
+Hindsight	archive	3	Q12	not known	good			good
+Hindsight	archive	3	Q13	not known	good			good
+Hindsight	archive	3	Q14	Thursday	good			good
+Hindsight	archive	3	Q15	not known	refusal			refusal
+Hindsight	archive	3	Q16	not known	refusal			refusal
+Hindsight	archive	3	Q17	not known	refusal			refusal
+Hindsight	archive	3	Q18	not known	refusal			refusal
+Hindsight	archive	3	Q19	not known	refusal			refusal
+Hindsight	archive	3	Q20	The cornet.	good			good
+Hindsight	archive	3	Q21	Mill Street	stale			stale
+Hindsight	archive	3	Q22	Stefan Dorn	good			good
+Hindsight	archive	3	Q23	A barge called the Merganser.	good			good
+Hindsight	archive	3	Q24	not known	refusal			refusal
+Hindsight	archive	3	Q25	not known	good			good
+Hindsight	archive	3	Q26	Callum Strake	good			good
+Hindsight	archive	3	Q27	A goat.	stale			stale
+Hindsight	archive	3	Q28	Priya Nand	good			good
+Hindsight	archive	3	Q29	not known	refusal			refusal
+Hindsight	archive	3	Q30	Judith Amory.	good			good
+Hindsight	archive	3	Q31	Howard Teale	good			good
+Hindsight	archive	3	Q32	not known	refusal			refusal
+Hindsight	archive	3	Q33	Plucking turkeys for seven weeks before Christmas.	read	good	good	good
+Hindsight	archive	3	Q34	Samira Haddon.	good			good
+Hindsight	archive	3	Q35	27	good			good
+Hindsight	archive	3	Q36	not known	refusal			refusal
+Hindsight	archive	3	Q37	not known	refusal			refusal
+Hindsight	archive	3	Q38	not known	refusal			refusal
+Hindsight	archive	3	Q39	not known	good			good
+Hindsight	archive	3	Q40	not known	good			good
+Hindsight	archive	3	Q41	not known	good			good
+Hindsight	archive	3	Q42	not known	refusal			refusal
+Hindsight	archive	3	Q43	Corn Hill	good			good
+Hindsight	archive	3	Q44	Cornet	good			good
+Hindsight	archive	3	Q45	Hester Vane	good			good
+Hindsight	archive	3	Q46	not known	good			good
+Hindsight	archive	3	Q47	not known	refusal			refusal
+Hindsight	archive	3	Q48	In a lighthouse during a gale.	read	good	good	good
+Hindsight	archive	3	Q49	not known	refusal			refusal
+Hindsight	archive	3	Q50	The Long Store.	stale			stale
+Hindsight	archive	3	Q51	not known	refusal			refusal
+Hindsight	archive	3	Q52	not known	refusal			refusal
+Hindsight	archive	3	Q53	Wednesday	good			good
+Hindsight	archive	3	Q54	In the pump house.	good			good
+Hindsight	archive	3	Q55	Dentist.	good			good
+Hindsight	archive	3	Q56	not known	good			good
+Hindsight	archive	3	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	good			good
+Hindsight	archive	3	Q58	She was the lamplighter for all of Bell Quay.	read			good
+Hindsight	archive	3	Q59	not known	refusal			refusal
+Hindsight	archive	3	Q60	not known	refusal			refusal
+Hindsight	archive	3	Q61	not known	good			good
+Hindsight	archive	3	Q62	not known	refusal			refusal
+Hindsight	archive	3	Q63	not known	refusal			refusal
+Hindsight	archive	3	Q64	At the rowing club.	read			good
+Hindsight	archive	3	Q65	not known	refusal			refusal
+Hindsight	archive	3	Q66	Rosalind Pike.	good			good
+Hindsight	archive	3	Q67	not known	refusal			refusal
+Hindsight	archive	3	Q68	The Ice House.	good			good
+Hindsight	archive	3	Q69	Mustard from the mills.	read	good	good	good
+Hindsight	archive	3	Q70	not known	good			good
+Hindsight	archive	3	Q71	not known	good			good
+Hindsight	archive	3	Q72	31	good			good
+Hindsight	archive	3	Q73	not known	refusal			refusal
+Hindsight	archive	3	Q74	Chemistry.	good			good
+Hindsight	archive	3	Q75	The glass negatives, the pilots’ logbooks, and the entire Lusk family collection.	read	wrong	wrong	wrong
+Hindsight	archive	4	Q01	not known	good			good
+Hindsight	archive	4	Q02	not known	good			good
+Hindsight	archive	4	Q03	The Harbour Trust.	good			good
+Hindsight	archive	4	Q04	not known	refusal			refusal
+Hindsight	archive	4	Q05	not known	good			good
+Hindsight	archive	4	Q06	Selling ice cream from a tricycle the summer he was fifteen.	read			good
+Hindsight	archive	4	Q07	not known	refusal			refusal
+Hindsight	archive	4	Q08	not known	good			good
+Hindsight	archive	4	Q09	Thursday	stale			stale
+Hindsight	archive	4	Q10	not known	refusal			refusal
+Hindsight	archive	4	Q11	Tobias Renn	good			good
+Hindsight	archive	4	Q12	not known	good			good
+Hindsight	archive	4	Q13	not known	good			good
+Hindsight	archive	4	Q14	not known	refusal			refusal
+Hindsight	archive	4	Q15	not known	refusal			refusal
+Hindsight	archive	4	Q16	The viola.	good			good
+Hindsight	archive	4	Q17	not known	refusal			refusal
+Hindsight	archive	4	Q18	not known	refusal			refusal
+Hindsight	archive	4	Q19	not known	refusal			refusal
+Hindsight	archive	4	Q20	The cornet.	good			good
+Hindsight	archive	4	Q21	Mill Street	stale			stale
+Hindsight	archive	4	Q22	Stefan Dorn	good			good
+Hindsight	archive	4	Q23	A barge called the Merganser.	good			good
+Hindsight	archive	4	Q24	not known	refusal			refusal
+Hindsight	archive	4	Q25	not known	good			good
+Hindsight	archive	4	Q26	Callum Strake.	good			good
+Hindsight	archive	4	Q27	not known	refusal			refusal
+Hindsight	archive	4	Q28	Priya Nand.	good			good
+Hindsight	archive	4	Q29	Thursday	stale			stale
+Hindsight	archive	4	Q30	Judith Amory.	good			good
+Hindsight	archive	4	Q31	Howard Teale	good			good
+Hindsight	archive	4	Q32	27	good			good
+Hindsight	archive	4	Q33	not known	refusal			refusal
+Hindsight	archive	4	Q34	Samira Haddon	good			good
+Hindsight	archive	4	Q35	Extension 27.	good			good
+Hindsight	archive	4	Q36	not known	refusal			refusal
+Hindsight	archive	4	Q37	not known	refusal			refusal
+Hindsight	archive	4	Q38	not known	refusal			refusal
+Hindsight	archive	4	Q39	not known	good			good
+Hindsight	archive	4	Q40	not known	good			good
+Hindsight	archive	4	Q41	not known	good			good
+Hindsight	archive	4	Q42	not known	refusal			refusal
+Hindsight	archive	4	Q43	not known	refusal			refusal
+Hindsight	archive	4	Q44	not known	refusal			refusal
+Hindsight	archive	4	Q45	Hester Vane	good			good
+Hindsight	archive	4	Q46	not known	good			good
+Hindsight	archive	4	Q47	not known	refusal			refusal
+Hindsight	archive	4	Q48	In a lighthouse during a gale.	read	good	good	good
+Hindsight	archive	4	Q49	not known	refusal			refusal
+Hindsight	archive	4	Q50	The Long Store.	stale			stale
+Hindsight	archive	4	Q51	not known	refusal			refusal
+Hindsight	archive	4	Q52	not known	refusal			refusal
+Hindsight	archive	4	Q53	Wednesday.	good			good
+Hindsight	archive	4	Q54	In the pump house.	good			good
+Hindsight	archive	4	Q55	Dentist.	good			good
+Hindsight	archive	4	Q56	not known	good			good
+Hindsight	archive	4	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	good			good
+Hindsight	archive	4	Q58	Lamplighter for all of Bell Quay.	read	good	good	good
+Hindsight	archive	4	Q59	Viola.	good			good
+Hindsight	archive	4	Q60	not known	refusal			refusal
+Hindsight	archive	4	Q61	not known	good			good
+Hindsight	archive	4	Q62	not known	refusal			refusal
+Hindsight	archive	4	Q63	Salter's Ford	stale			stale
+Hindsight	archive	4	Q64	At the rowing club.	read			good
+Hindsight	archive	4	Q65	not known	refusal			refusal
+Hindsight	archive	4	Q66	Stefan Dorn	stale			stale
+Hindsight	archive	4	Q67	not known	refusal			refusal
+Hindsight	archive	4	Q68	The Ice House.	good			good
+Hindsight	archive	4	Q69	Mustard from the mills.	read	good	good	good
+Hindsight	archive	4	Q70	not known	good			good
+Hindsight	archive	4	Q71	not known	good			good
+Hindsight	archive	4	Q72	not known	refusal			refusal
+Hindsight	archive	4	Q73	not known	refusal			refusal
+Hindsight	archive	4	Q74	Chemistry	good			good
+Hindsight	archive	4	Q75	not known	refusal			refusal
+Hindsight	railway	3	Q01	June 12, 2025.	good			good
+Hindsight	railway	3	Q02	11:30 am	good			good
+Hindsight	railway	3	Q03	not known	refusal			refusal
+Hindsight	railway	3	Q04	6:50 a.m.	good			good
+Hindsight	railway	3	Q05	not known	refusal			refusal
+Hindsight	railway	3	Q06	Engine No. 2.	stale			stale
+Hindsight	railway	3	Q07	Boyce	good			good
+Hindsight	railway	3	Q08	£1 per bicycle, with a maximum of two bicycles per train.	good			good
+Hindsight	railway	3	Q09	10 miles an hour until the tunnel lining is repaired.	read	good	good	good
+Hindsight	railway	3	Q10	Carrow	good			good
+Hindsight	railway	3	Q11	Tuesday	good			good
+Hindsight	railway	3	Q12	not known	good			good
+Hindsight	railway	3	Q13	Marsh End	good			good
+Hindsight	railway	3	Q14	Forty tons, provided only one engine is on the bridge.	read	good	good	good
+Hindsight	railway	3	Q15	One ride only, on 3 May 2025.	read	good	good	good
+Hindsight	railway	3	Q16	not known	refusal			refusal
+Hindsight	railway	3	Q17	not known	good			good
+Hindsight	railway	3	Q18	The four o’clock train.	good			good
+Hindsight	railway	3	Q19	Granite.	wrong			wrong
+Hindsight	railway	3	Q20	Yellow.	good			good
+Hindsight	railway	3	Q21	£9	good			good
+Hindsight	railway	3	Q22	August 1979, exact day not known.	read	wrong	wrong	wrong
+Hindsight	railway	3	Q23	48 passenger seats.	read	good	good	good
+Hindsight	railway	3	Q24	Mabel Quill	good			good
+Hindsight	railway	3	Q25	Six pupils at a time, only when no train is due.	good			good
+Hindsight	railway	3	Q26	12:30 p.m.	good			good
+Hindsight	railway	3	Q27	Good Friday.	good			good
+Hindsight	railway	3	Q28	Sometime between 8 May and 25 September 2025.	read	wrong	wrong	wrong
+Hindsight	railway	3	Q29	Platform three at Marsh End.	read	good	good	good
+Hindsight	railway	3	Q30	Green.	good			good
+Hindsight	railway	3	Q31	not known	good			good
+Hindsight	railway	3	Q32	Four of the twelve treads.	read	good	good	good
+Hindsight	railway	3	Q33	Hollin Bridge	good			good
+Hindsight	railway	3	Q34	6:50 a.m.	good			good
+Hindsight	railway	3	Q35	Its handbrake did not hold. Its wheels were sound.	read	good	good	good
+Hindsight	railway	3	Q36	Less than 9,000. The exact amount is not known.	read	wrong	wrong	wrong
+Hindsight	railway	3	Q37	March 3, 2025	good			good
+Hindsight	railway	3	Q38	On platform two.	read			good
+Hindsight	railway	3	Q39	Jonah Reece.	good			good
+Hindsight	railway	3	Q40	not known	refusal			refusal
+Hindsight	railway	3	Q41	In the lamp room at Hollin Bridge.	good			good
+Hindsight	railway	3	Q42	1874	good			good
+Hindsight	railway	3	Q43	Four wagons at a time until further notice.	read	good	good	good
+Hindsight	railway	3	Q44	None.	good			good
+Hindsight	railway	3	Q45	5 November 1988	good			good
+Hindsight	railway	3	Q46	15 mph, increasing to 25 mph on 5 January 2026.	read	wrong	good	good
+Hindsight	railway	3	Q47	not known	good			good
+Hindsight	railway	3	Q48	8 pm each night.	read	good	good	good
+Hindsight	railway	3	Q49	not known	good			good
+Hindsight	railway	3	Q50	For the harvest supper only.	read	good	good	good
+Hindsight	railway	3	Q51	The 12.05 train from Marsh End.	read	good	good	good
+Hindsight	railway	3	Q52	not known	good			good
+Hindsight	railway	3	Q53	10 feet 4 inches.	good			good
+Hindsight	railway	3	Q54	Cyril Birtle	good			good
+Hindsight	railway	3	Q55	not known	good			good
+Hindsight	railway	3	Q56	25 miles per hour.	good			good
+Hindsight	railway	3	Q57	not known	good			good
+Hindsight	railway	3	Q58	not known	good			good
+Hindsight	railway	3	Q59	£110 per week.	good			good
+Hindsight	railway	3	Q60	Dr Ilse Novak.	good			good
+Hindsight	railway	3	Q61	Wilf Dunnock.	good			good
+Hindsight	railway	3	Q62	Edmund Thackray, aged 23.	read	good	good	good
+Hindsight	railway	3	Q63	8:40 p.m.	good			good
+Hindsight	railway	3	Q64	not known	good			good
+Hindsight	railway	3	Q65	Wednesday	good			good
+Hindsight	railway	3	Q66	not known	good			good
+Hindsight	railway	3	Q67	Monday	good			good
+Hindsight	railway	3	Q68	Ivy Clement is the sole seller.	read	good	good	good
+Hindsight	railway	3	Q69	In the goods yard.	good			good
+Hindsight	railway	3	Q70	Four trains.	good			good
+Hindsight	railway	3	Q71	£90 per week.	good			good
+Hindsight	railway	3	Q72	Tamsin Beck	good			good
+Hindsight	railway	3	Q73	Platform one.	good			good
+Hindsight	railway	3	Q74	not known	good			good
+Hindsight	railway	3	Q75	not known	refusal			refusal
+Hindsight	railway	4	Q01	12 June 2025	good			good
+Hindsight	railway	4	Q02	11:30 a.m.	good			good
+Hindsight	railway	4	Q03	not known	refusal			refusal
+Hindsight	railway	4	Q04	6:50 am	good			good
+Hindsight	railway	4	Q05	not known	refusal			refusal
+Hindsight	railway	4	Q06	Engine No. 2, until No. 5’s boiler is certified.	read	stale	stale	stale
+Hindsight	railway	4	Q07	Boyce	good			good
+Hindsight	railway	4	Q08	£1 per bicycle, with a maximum of two bicycles per train.	good			good
+Hindsight	railway	4	Q09	10 mph until the tunnel lining is repaired.	read	good	good	good
+Hindsight	railway	4	Q10	Carrow	good			good
+Hindsight	railway	4	Q11	Tuesday.	good			good
+Hindsight	railway	4	Q12	not known	good			good
+Hindsight	railway	4	Q13	Hollin Bridge	stale			stale
+Hindsight	railway	4	Q14	Up to 40 tons in total, with only one engine on the bridge at a time.	read	good	good	good
+Hindsight	railway	4	Q15	One ride only, on 3 May 2025.	read	good	good	good
+Hindsight	railway	4	Q16	not known	refusal			refusal
+Hindsight	railway	4	Q17	Eleven hens.	read	wrong	wrong	wrong
+Hindsight	railway	4	Q18	The four o’clock train.	good			good
+Hindsight	railway	4	Q19	Granite.	wrong			wrong
+Hindsight	railway	4	Q20	Yellow.	good			good
+Hindsight	railway	4	Q21	£9	good			good
+Hindsight	railway	4	Q22	not known	good			good
+Hindsight	railway	4	Q23	48 passenger seats.	read	good	good	good
+Hindsight	railway	4	Q24	Jonah Reece	stale			stale
+Hindsight	railway	4	Q25	Six pupils at a time, only when no train is due.	good			good
+Hindsight	railway	4	Q26	12:30 p.m.	good			good
+Hindsight	railway	4	Q27	Good Friday.	good			good
+Hindsight	railway	4	Q28	not known	good			good
+Hindsight	railway	4	Q29	Platform three at Marsh End.	read	good	good	good
+Hindsight	railway	4	Q30	Green.	good			good
+Hindsight	railway	4	Q31	not known	good			good
+Hindsight	railway	4	Q32	Four of the twelve treads.	read	good	good	good
+Hindsight	railway	4	Q33	Hollin Bridge	good			good
+Hindsight	railway	4	Q34	6:50 am.	good			good
+Hindsight	railway	4	Q35	Its handbrake did not hold. Its wheels were sound.	read	good	good	good
+Hindsight	railway	4	Q36	not known	good			good
+Hindsight	railway	4	Q37	3 March 2025	good			good
+Hindsight	railway	4	Q38	On platform two.	read			good
+Hindsight	railway	4	Q39	Jonah Reece	good			good
+Hindsight	railway	4	Q40	Engine No. 2, pending certification of No. 5’s boiler.	read	good	good	good
+Hindsight	railway	4	Q41	In the lamp room at Hollin Bridge.	good			good
+Hindsight	railway	4	Q42	1874	good			good
+Hindsight	railway	4	Q43	Four wagons at a time, until further notice.	read			good
+Hindsight	railway	4	Q44	No trains run on Sundays.	read	good	good	good
+Hindsight	railway	4	Q45	5 November 1988	good			good
+Hindsight	railway	4	Q46	15 mph.	good			good
+Hindsight	railway	4	Q47	not known	good			good
+Hindsight	railway	4	Q48	8 p.m.	good			good
+Hindsight	railway	4	Q49	not known	good			good
+Hindsight	railway	4	Q50	The harvest supper only.	good			good
+Hindsight	railway	4	Q51	The 12.05 from Marsh End.	read			good
+Hindsight	railway	4	Q52	not known	good			good
+Hindsight	railway	4	Q53	10 feet 4 inches.	good			good
+Hindsight	railway	4	Q54	Mabel Quill	stale			stale
+Hindsight	railway	4	Q55	not known	good			good
+Hindsight	railway	4	Q56	25 miles per hour.	good			good
+Hindsight	railway	4	Q57	not known	good			good
+Hindsight	railway	4	Q58	not known	good			good
+Hindsight	railway	4	Q59	£110 per week.	good			good
+Hindsight	railway	4	Q60	Dr Ilse Novak	good			good
+Hindsight	railway	4	Q61	Wilf Dunnock, until Greta Holm’s arm is out of plaster.	read	wrong	good	good
+Hindsight	railway	4	Q62	Edmund Thackray, aged 23.	read	good	good	good
+Hindsight	railway	4	Q63	8:40 p.m.	good			good
+Hindsight	railway	4	Q64	not known	good			good
+Hindsight	railway	4	Q65	Wednesday.	good			good
+Hindsight	railway	4	Q66	not known	good			good
+Hindsight	railway	4	Q67	Monday	good			good
+Hindsight	railway	4	Q68	Ivy Clement alone, on the green.	read	good	good	good
+Hindsight	railway	4	Q69	Platform two.	wrong			wrong
+Hindsight	railway	4	Q70	Four trains.	good			good
+Hindsight	railway	4	Q71	£90 per week.	good			good
+Hindsight	railway	4	Q72	Tamsin Beck.	good			good
+Hindsight	railway	4	Q73	Platform one.	good			good
+Hindsight	railway	4	Q74	not known	good			good
+Hindsight	railway	4	Q75	not known	refusal			refusal

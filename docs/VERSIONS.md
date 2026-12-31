@@ -1,5 +1,20 @@
 # Reproducing results across kit versions
 
+## 1.4.0 · 31 December 2026
+
+A third and a fourth build of Mem0 and of Hindsight in all five books. [Every build, and what the order of the two depends on](../results/four-builds/README.md).
+
+* Books, questions, keys, known answers, passages and the programs that measure are byte-identical to 1.3.0, so the kit digest stays the same and readings of both versions may be compared.
+* `builds.py` is new. It prints every reading of an entry and the range of a difference when the builds are drawn again as well as the questions.
+* `audit_clock.py published` also reads the Mem0 inputs of builds three and four.
+* The table on the front page now counts four builds of Mem0 and Hindsight. The earlier tables and result files are unchanged: `python rank.py table results/five-books.tsv` prints the table of 1.3.0.
+
+For the last checkout before the new builds, run the following in a full clone.
+
+```sh
+git worktree add --detach ../novel-two-builds ac16c7225ec66666a92a8b7365d24e8004552ba3
+```
+
 ## 1.3.0 · 30 December 2026
 
 Two novels are new, `archive` and `railway`, each with 75 questions, keys, known answers and passages in three editions. [What they ask and how they were tested](ARCHIVE-AND-RAILWAY.md).
@@ -66,6 +81,6 @@ Use the `kit` field in `run.json`. It is the SHA-256 digest of `files.json`, pri
 | [Last before the correction](https://github.com/krapcys1-maker/novel-memory-benchmark/tree/04f44e7ed7ea671fc92b0d7e7b6a659dcc8d297b) | `0f2759b3f656bee84965523d8a032f74974e76fe8433ab927403333e5ee4a88c` |
 | 1.1.0 | `9df187bf7a52cbb0f9b68df0add9f07e7bb685735fc817645ed07ca24bb7076b` |
 | 1.2.0 | `ad57a755a96d0402ff863615b782c9a51ea2e00193d9fde99b794baddff8d446` |
-| 1.3.0 | `b5740dede7987eb0bc40d16515a9b3cc2c488864f86ef2bd212a554d90a52fcd` |
+| 1.3.0 and 1.4.0 | `b5740dede7987eb0bc40d16515a9b3cc2c488864f86ef2bd212a554d90a52fcd` |
 
 Keep separate output and judging directories for each kit. Finish existing readings with the matching checkout. New tables from `rank.py add` carry the kit digest on every row. The command rejects a different kit or a table with no digest. `rank.py table` still reads the original eight-column format, which cannot establish the input version by itself. Use a fresh table for [new comparisons](ADD-YOUR-MEMORY.md).

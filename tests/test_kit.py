@@ -154,9 +154,11 @@ class Kit(unittest.TestCase):
         def made(what, name): return [l for l in go("rank.py", what, K / "results" / name).splitlines() if l.startswith("|")]
         def text(name): return (K / name).read_text(encoding="utf8")
         five = made("table", "five-books.tsv")
-        for name, table in (("README.md", five), ("results/README.md", made("table", "states.tsv"))):
+        four = made("table", "five-books-four-builds.tsv")
+        for name, table in (("README.md", four), ("results/README.md", made("table", "states.tsv"))):
             shown = text(name).split("<!-- TABLE -->"); self.assertEqual(len(shown), 3, name); self.assertGreater(len(table), 6)
             self.assertEqual([l for l in shown[1].splitlines() if l.startswith("|")], table, name)
+        self.assertIn("\n".join(four), text("results/four-builds/README.md"))
         page = text("results/archive-railway/README.md")
         for table in (five, made("table", "archive-railway/states.tsv")): self.assertIn("\n".join(table), page)
         for line in made("kinds", "archive-railway/states.tsv"): self.assertIn(line, page)
@@ -166,6 +168,25 @@ class Kit(unittest.TestCase):
         old, new = rows("states.tsv"), rows("archive-railway/states.tsv")
         once = [r for r in old[1:] if not (r.startswith("(the right passages)") and r.split("\t")[3] != "1")]
         self.assertEqual(rows("five-books.tsv"), old[:1] + once + new[1:])
+        more = rows("four-builds/states.tsv")
+        self.assertEqual({(r.split("\t")[0], r.split("\t")[3]) for r in more[1:]}, {(e, n) for e in ("Mem0", "Hindsight") for n in "34"})
+        self.assertEqual(rows("five-books-four-builds.tsv"), rows("five-books.tsv") + more[1:])
+
+    def test_every_build_is_shown_with_its_range(self):
+        if not (K / "results/four-builds/README.md").exists(): self.skipTest("no results in this copy")
+        page = (K / "results/four-builds/README.md").read_text(encoding="utf8")
+        lines = [l for l in go("builds.py", K / "results/five-books-four-builds.tsv", "Hindsight", "Mem0", "Word search").splitlines() if l.startswith("|")]
+        self.assertEqual(len(lines), 2 + 10 + 2 + 3)
+        for line in lines: self.assertIn(line, page)
+
+    def test_drawing_builds_again_widens_the_range(self):
+        """Made by hand: A has a good and a bad build, C is always the same. With fixed builds the range has no width, since every question of a build is alike."""
+        import builds
+        marks = {"A": {"x": {"1": {"Q1": True, "Q2": True}, "2": {"Q1": False, "Q2": False}}}, "C": {"x": {"1": {"Q1": False, "Q2": False}, "2": {"Q1": False, "Q2": False}}}}
+        self.assertEqual(builds.ranges(marks, ["A", "C"], False)["A", "C"], (50, 50, 50))
+        self.assertEqual(builds.ranges(marks, ["A", "C"], True)["A", "C"], (50, 0, 100))
+        self.assertEqual(builds.ranges(dict(marks, B=marks["A"]), ["B", "A", "C"], True)["A", "C"], (50, 0, 100))
+        self.assertIn("not in this file", go("builds.py", K / "results/five-books-four-builds.tsv", "Nobody", ok=False))
 
     def test_places(self):
         """Made by hand: A and B miss different questions, C knows two of five."""

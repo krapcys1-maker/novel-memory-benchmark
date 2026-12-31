@@ -104,9 +104,11 @@ class Clock(unittest.TestCase):
 
     def test_historical_reader_exposure(self):
         files = clock.published()["files"]
-        self.assertEqual(len(files), 8)
+        self.assertEqual(len(files), 16)
         self.assertEqual(files["mem0-press-1.json.gz"], dict(inputs=62, affected=36, mentions=85))
-        self.assertEqual(sum(f["mentions"] for f in files.values()), 85)
+        later = {n for n in files if n.split(".")[0].endswith(("-3", "-4"))}
+        self.assertEqual(sum(f["mentions"] for n, f in files.items() if n not in later), 85)
+        self.assertEqual({n: files[n]["affected"] for n in later if files[n]["affected"]}, {"mem0-press-3.json.gz": 3, "mem0-archive-3.json.gz": 1, "mem0-archive-4.json.gz": 3})
 
     def test_adapter_inputs_match_reconstructed_blocks(self):
         # Run the released chapter loop with a fake store and no external dependencies.
