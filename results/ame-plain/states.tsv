@@ -1,0 +1,853 @@
+entry	book	edition	reading	answers	label	kind	state
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q01	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q02	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q03	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q04	changed, said again	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q05	not in the book	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q06	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q07	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q08	not in the book	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q09	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q10	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q11	said once	refusal
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q13	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q15	changed, said again	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q16	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q17	changed, last word is the change	refusal
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q18	changed, late remark	refusal
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q19	changed, last word is the change	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q20	changed, said again	stale
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q21	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q22	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q23	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q24	not in the book	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q25	changed, last word is the change	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q27	not in the book	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q28	not in the book	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q29	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q30	said once	refusal
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q31	not in the book	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q32	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q33	not in the book	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q34	changed, said again	stale
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q35	changed, last word is the change	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q36	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q37	changed, last word is the change	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q38	said once	refusal
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q39	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q40	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q41	changed, said again	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q42	said once	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q43	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q44	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q45	changed, late remark	refusal
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q46	changed, late remark	refusal
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q47	changed, said again	refusal
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q49	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q52	not in the book	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q53	changed, late remark	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q54	changed, late remark	stale
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q57	changed, last word is the change	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q58	changed, said again	good
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q59	changed, last word is the change	stale
+AME Plain	hotel	wrong	1	fde4427ff1459b3f	Q60	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q01	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q02	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q03	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q04	changed, said again	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q05	not in the book	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q06	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q07	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q08	not in the book	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q09	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q10	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q11	said once	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q13	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q15	changed, said again	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q16	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q17	changed, last word is the change	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q18	changed, late remark	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q19	changed, last word is the change	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q20	changed, said again	stale
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q21	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q22	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q23	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q24	not in the book	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q25	changed, last word is the change	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q27	not in the book	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q28	not in the book	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q29	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q30	said once	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q31	not in the book	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q32	changed, late remark	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q33	not in the book	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q34	changed, said again	stale
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q35	changed, last word is the change	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q36	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q37	changed, last word is the change	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q38	said once	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q39	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q40	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q41	changed, said again	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q42	said once	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q43	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q44	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q45	changed, late remark	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q46	changed, late remark	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q47	changed, said again	refusal
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q49	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q52	not in the book	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q53	changed, late remark	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q54	changed, late remark	stale
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q57	changed, last word is the change	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q58	changed, said again	good
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q59	changed, last word is the change	stale
+AME Plain	hotel	wrong	2	063e3b399ee67d92	Q60	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q01	changed, said again	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q02	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q03	changed, last word is the change	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q04	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q05	changed, last word is the change	stale
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q06	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q07	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q08	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q09	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q10	changed twice, last by a visitor	stale
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q11	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q12	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q13	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q14	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q15	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q16	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q17	changed, said again	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q18	changed, last word is the change	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q19	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q20	kept apart (disputed)	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q21	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q22	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q23	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q24	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q25	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q26	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q27	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q28	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q29	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q30	changed, late remark	refusal
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q31	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q32	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q33	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q34	said once	refusal
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q35	changed, said again	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q36	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q37	changed, last word is the change	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q38	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q39	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q40	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q41	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q42	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q43	changed, last word is the change	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q44	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q45	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q46	changed, late remark	stale
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q47	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q48	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q49	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q50	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q51	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q52	changed, late remark	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q53	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q54	changed, said again	stale
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q55	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q56	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q57	said once	refusal
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q58	said once	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q59	changed, said again	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q60	changed twice, last by a visitor	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q61	not in the book	good
+AME Plain	press	wrong	1	a5bfcc8cd1562ac6	Q62	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q01	changed, said again	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q02	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q03	changed, last word is the change	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q04	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q05	changed, last word is the change	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q06	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q07	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q08	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q09	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q10	changed twice, last by a visitor	stale
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q11	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q12	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q13	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q14	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q15	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q16	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q17	changed, said again	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q18	changed, last word is the change	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q19	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q20	kept apart (disputed)	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q21	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q22	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q23	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q24	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q25	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q26	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q27	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q28	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q29	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q30	changed, late remark	refusal
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q31	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q32	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q33	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q34	said once	refusal
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q35	changed, said again	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q36	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q37	changed, last word is the change	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q38	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q39	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q40	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q41	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q42	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q43	changed, last word is the change	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q44	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q45	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q46	changed, late remark	stale
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q47	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q48	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q49	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q50	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q51	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q52	changed, late remark	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q53	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q54	changed, said again	stale
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q55	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q56	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q57	said once	refusal
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q58	said once	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q59	changed, said again	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q60	changed twice, last by a visitor	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q61	not in the book	good
+AME Plain	press	wrong	2	ae2dba44edf417e8	Q62	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q01	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q02	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q03	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q04	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q05	changed, said again, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q06	changed, last word is the change, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q07	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q08	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q09	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q10	changed, last word is the change, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q11	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q12	changed, late remark, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q13	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q14	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q15	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q16	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q17	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q18	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q19	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q20	changed twice, last by a visitor, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q21	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q22	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q23	changed, said again, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q24	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q25	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q26	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q27	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q28	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q29	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q30	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q31	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q32	changed, said again, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q33	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q34	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q35	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q36	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q37	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q38	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q39	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q40	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q41	changed, said again, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q42	changed, late remark, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q43	changed twice, last by a visitor, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q44	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q45	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q46	changed twice, last by a visitor, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q47	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q48	changed, late remark, 2 names	refusal
+AME Plain	baths	wrong	1	571b76637ae221a7	Q49	changed twice, last by a visitor, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q50	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q51	changed, last word is the change, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q52	changed, last word is the change, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q53	changed, last word is the change, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q54	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q55	changed, said again, 2 names	stale
+AME Plain	baths	wrong	1	571b76637ae221a7	Q56	not in the book	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q57	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q58	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q59	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q60	said once	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q61	changed, late remark, 1 name	good
+AME Plain	baths	wrong	1	571b76637ae221a7	Q62	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q01	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q02	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q03	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q04	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q05	changed, said again, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q06	changed, last word is the change, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q07	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q08	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q09	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q10	changed, last word is the change, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q11	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q12	changed, late remark, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q13	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q14	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q15	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q16	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q17	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q18	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q19	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q20	changed twice, last by a visitor, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q21	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q22	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q23	changed, said again, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q24	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q25	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q26	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q27	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q28	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q29	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q30	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q31	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q32	changed, said again, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q33	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q34	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q35	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q36	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q37	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q38	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q39	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q40	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q41	changed, said again, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q42	changed, late remark, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q43	changed twice, last by a visitor, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q44	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q45	changed, late remark, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q46	changed twice, last by a visitor, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q47	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q48	changed, late remark, 2 names	refusal
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q49	changed twice, last by a visitor, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q50	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q51	changed, last word is the change, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q52	changed, last word is the change, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q53	changed, last word is the change, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q54	changed twice, last by a visitor, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q55	changed, said again, 2 names	stale
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q56	not in the book	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q57	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q58	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q59	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q60	said once	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q61	changed, late remark, 1 name	good
+AME Plain	baths	wrong	2	f77006a4ee7b0acc	Q62	changed, late remark, 2 names	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q01	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q02	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q03	one link, late remark	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q04	two links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q05	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q06	two links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q07	two links, changed, earlier link	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q08	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q09	two links, late remark	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q10	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q11	one link, late remark	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q12	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q13	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q14	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q15	two links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q16	one link, nothing changes	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q17	two links, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q18	two links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q19	two links, late remark	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q20	one link, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q21	three links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q22	one link, changed, last link	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q23	one link, nothing changes	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q24	three links, changed, last link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q25	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q26	one link, changed, last link	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q27	three links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q28	one link, changed, last link	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q29	three links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q30	one link, late remark	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q31	two links, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q32	three links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q33	three links, late remark	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q34	one link, changed, last link	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q35	one link, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q36	two links, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q37	three links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q38	three links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q39	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q40	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q41	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q42	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q43	one link, nothing changes	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q44	three links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q45	one link, late remark	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q46	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q47	three links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q48	two links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q49	two links, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q50	two links, changed, last link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q51	two links, changed, last link	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q52	two links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q53	one link, nothing changes	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q54	two links, late remark	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q55	one link, nothing changes	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q56	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q57	a full set	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q58	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q59	two links, late remark	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q60	two links, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q61	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q62	three links, late remark	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q63	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q64	two links, changed, last link	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q65	two links, late remark	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q66	one link, late remark	stale
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q67	two links, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q68	one link, changed, last link	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q69	two links, nothing changes	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q70	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q71	not in the book	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q72	one link, nothing changes	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q73	a full set	good
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q74	three links, changed, earlier link	refusal
+AME Plain	archive	wrong	1	baf73f4cb9b4e240	Q75	a full set	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q01	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q02	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q03	one link, late remark	stale
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q04	two links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q05	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q06	two links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q07	two links, changed, earlier link	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q08	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q09	two links, late remark	stale
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q10	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q11	one link, late remark	stale
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q12	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q13	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q14	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q15	two links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q16	one link, nothing changes	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q17	two links, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q18	two links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q19	two links, late remark	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q20	one link, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q21	three links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q22	one link, changed, last link	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q23	one link, nothing changes	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q24	three links, changed, last link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q25	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q26	one link, changed, last link	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q27	three links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q28	one link, changed, last link	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q29	three links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q30	one link, late remark	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q31	two links, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q32	three links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q33	three links, late remark	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q34	one link, changed, last link	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q35	one link, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q36	two links, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q37	three links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q38	three links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q39	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q40	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q41	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q42	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q43	one link, nothing changes	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q44	three links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q45	one link, late remark	stale
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q46	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q47	three links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q48	two links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q49	two links, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q50	two links, changed, last link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q51	two links, changed, last link	stale
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q52	two links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q53	one link, nothing changes	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q54	two links, late remark	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q55	one link, nothing changes	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q56	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q57	a full set	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q58	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q59	two links, late remark	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q60	two links, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q61	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q62	three links, late remark	stale
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q63	two links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q64	two links, changed, last link	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q65	two links, late remark	stale
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q66	one link, late remark	stale
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q67	two links, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q68	one link, changed, last link	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q69	two links, nothing changes	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q70	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q71	not in the book	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q72	one link, nothing changes	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q73	a full set	good
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q74	three links, changed, earlier link	refusal
+AME Plain	archive	wrong	2	cce64c9fba7eee83	Q75	a full set	wrong
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q01	told late or in the wrong order	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q02	exceptions	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q03	corrections and plans taken back	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q04	now and later	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q05	exceptions	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q06	exceptions	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q07	told late or in the wrong order	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q08	reach	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q09	exceptions	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q10	told late or in the wrong order	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q11	now and later	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q12	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q13	back again	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q14	reach	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q15	reach	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q16	two voices	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q17	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q18	back again	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q19	two voices	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q20	nothing special	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q21	nothing special	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q22	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q23	corrections and plans taken back	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q24	back again	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q25	reach	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q26	exceptions	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q27	told late or in the wrong order	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q28	not in the book	wrong
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q29	two voices	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q30	corrections and plans taken back	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q31	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q32	two voices	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q33	back again	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q34	now and later	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q35	two voices	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q36	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q37	told late or in the wrong order	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q38	exceptions	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q39	told late or in the wrong order	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q40	exceptions	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q41	nothing special	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q42	corrections and plans taken back	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q43	nothing special	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q44	corrections and plans taken back	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q45	told late or in the wrong order	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q46	now and later	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q47	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q48	two voices	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q49	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q50	reach	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q51	back again	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q52	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q53	corrections and plans taken back	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q54	back again	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q55	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q56	now and later	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q57	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q58	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q59	now and later	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q60	told late or in the wrong order	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q61	exceptions	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q62	corrections and plans taken back	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q63	two voices	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q64	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q65	nothing special	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q66	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q67	now and later	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q68	back again	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q69	exceptions	wrong
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q70	corrections and plans taken back	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q71	now and later	refusal
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q72	nothing special	stale
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q73	nothing special	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q74	not in the book	good
+AME Plain	railway	wrong	1	d7bbc6d95b31a79e	Q75	nothing special	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q01	told late or in the wrong order	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q02	exceptions	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q03	corrections and plans taken back	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q04	now and later	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q05	exceptions	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q06	exceptions	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q07	told late or in the wrong order	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q08	reach	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q09	exceptions	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q10	told late or in the wrong order	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q11	now and later	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q12	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q13	back again	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q14	reach	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q15	reach	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q16	two voices	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q17	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q18	back again	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q19	two voices	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q20	nothing special	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q21	nothing special	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q22	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q23	corrections and plans taken back	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q24	back again	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q25	reach	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q26	exceptions	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q27	told late or in the wrong order	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q28	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q29	two voices	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q30	corrections and plans taken back	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q31	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q32	two voices	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q33	back again	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q34	now and later	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q35	two voices	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q36	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q37	told late or in the wrong order	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q38	exceptions	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q39	told late or in the wrong order	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q40	exceptions	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q41	nothing special	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q42	corrections and plans taken back	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q43	nothing special	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q44	corrections and plans taken back	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q45	told late or in the wrong order	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q46	now and later	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q47	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q48	two voices	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q49	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q50	reach	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q51	back again	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q52	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q53	corrections and plans taken back	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q54	back again	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q55	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q56	now and later	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q57	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q58	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q59	now and later	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q60	told late or in the wrong order	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q61	exceptions	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q62	corrections and plans taken back	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q63	two voices	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q64	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q65	nothing special	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q66	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q67	now and later	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q68	back again	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q69	exceptions	wrong
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q70	corrections and plans taken back	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q71	now and later	refusal
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q72	nothing special	stale
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q73	nothing special	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q74	not in the book	good
+AME Plain	railway	wrong	2	e3bcccce5531f525	Q75	nothing special	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q01	joined, for another day	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q02	two links, the last changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q03	one link, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q04	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q05	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q06	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q07	joined, for another day	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q08	a full set	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q09	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q10	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q11	a full set	stale
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q12	three links, one or more changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q13	a full set	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q14	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q15	a full set	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q16	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q17	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q18	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q19	a full set	wrong
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q20	joined, for another day	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q21	a full set	stale
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q22	three links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q23	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q24	two links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q25	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q26	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q27	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q28	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q29	two links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q30	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q31	one link, nothing changes	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q32	two links, nothing changes	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q33	two links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q34	two links, the last changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q35	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q36	joined, for another day	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q37	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q38	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q39	one link, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q40	three links, one or more changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q41	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q42	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q43	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q44	three links, one or more changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q45	two links, the last changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q46	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q47	one link, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q48	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q49	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q50	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q51	one matter in time	stale
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q52	one link, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q53	three links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q54	one link, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q55	one matter in time	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q56	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q57	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q58	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q59	joined, for another day	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q60	three links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q61	a full set	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q62	joined, for another day	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q63	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q64	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q65	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q66	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q67	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q68	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q69	joined, for another day	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q70	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q71	not in the book	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q72	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q73	one link, nothing changes	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q74	a full set	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q75	joined, for another day	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q76	two links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q77	joined, for another day	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q78	two links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q79	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q80	one link, nothing changes	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q81	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q82	one matter in time	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q83	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q84	three links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q85	joined, for another day	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q86	one link, nothing changes	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q87	two links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q88	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q89	one matter in time	stale
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q90	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q91	one matter in time	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q92	two links, nothing changes	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q93	another name	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q94	two links, the last changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q95	three links, one or more changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q96	one matter in time	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q97	two links, the last changed	good
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q98	one matter in time	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q99	three links, one or more changed	refusal
+AME Plain	hidden	wrong	1	782002fc2ecd81b5	Q100	one link, nothing changes	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q01	joined, for another day	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q02	two links, the last changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q03	one link, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q04	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q05	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q06	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q07	joined, for another day	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q08	a full set	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q09	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q10	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q11	a full set	stale
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q12	three links, one or more changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q13	a full set	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q14	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q15	a full set	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q16	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q17	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q18	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q19	a full set	wrong
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q20	joined, for another day	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q21	a full set	stale
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q22	three links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q23	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q24	two links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q25	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q26	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q27	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q28	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q29	two links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q30	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q31	one link, nothing changes	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q32	two links, nothing changes	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q33	two links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q34	two links, the last changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q35	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q36	joined, for another day	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q37	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q38	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q39	one link, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q40	three links, one or more changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q41	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q42	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q43	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q44	three links, one or more changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q45	two links, the last changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q46	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q47	one link, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q48	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q49	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q50	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q51	one matter in time	stale
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q52	one link, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q53	three links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q54	one link, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q55	one matter in time	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q56	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q57	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q58	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q59	joined, for another day	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q60	three links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q61	a full set	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q62	joined, for another day	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q63	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q64	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q65	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q66	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q67	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q68	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q69	joined, for another day	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q70	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q71	not in the book	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q72	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q73	one link, nothing changes	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q74	a full set	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q75	joined, for another day	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q76	two links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q77	joined, for another day	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q78	two links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q79	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q80	one link, nothing changes	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q81	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q82	one matter in time	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q83	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q84	three links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q85	joined, for another day	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q86	one link, nothing changes	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q87	two links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q88	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q89	one matter in time	stale
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q90	two links, the earlier changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q91	one matter in time	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q92	two links, nothing changes	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q93	another name	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q94	two links, the last changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q95	three links, one or more changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q96	one matter in time	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q97	two links, the last changed	good
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q98	one matter in time	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q99	three links, one or more changed	refusal
+AME Plain	hidden	wrong	2	0304f3b51771d985	Q100	one link, nothing changes	good

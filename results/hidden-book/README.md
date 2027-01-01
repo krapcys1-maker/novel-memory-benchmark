@@ -115,7 +115,7 @@ Text, questions and key were closed before the first memory ran and have not bee
 
 ## How it was run
 
-A plan, written before the first build, fixed the memories, the number of builds, the reader, the judges, the scores by kind and the ranges with questions and builds drawn again. The counts of differing and of never answered questions, the range from questions alone and the count of passages shown by the word search were added for description. Nobody looked at a mark before all readings were complete. No build failed or was repeated, and no model call failed while the memories were built. The quota of the reader ran out on 31 December after 14 readings and a part of the next. The rest was read on 1 January by the same model. The programs that build, read and judge are those of the public kit.
+A plan, written before the first build, fixed the memories, the number of builds, the reader, the judges, the scores by kind and the ranges with questions and builds drawn again. It also named AME Plain, the engine of the author; [its result](../ame-plain/README.md) stands on its own page since version 1.6.0. The counts of differing and of never answered questions, the range from questions alone and the count of passages shown by the word search were added for description. Nobody looked at a mark before all readings were complete. No build failed or was repeated, and no model call failed while the memories were built. The quota of the reader ran out on 31 December after 14 readings and a part of the next. The rest was read on 1 January by the same model. The programs that build, read and judge are those of the public kit.
 
 | | |
 |---|---|

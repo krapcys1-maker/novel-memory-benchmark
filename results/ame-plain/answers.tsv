@@ -1,0 +1,529 @@
+entry	book	reading	label	answer	program	judge one (Claude Haiku 5.5)	judge two (Gemini 4 Neon High)	final
+AME Plain	hotel	1	Q01	Under the terrace at the house.	read			good
+AME Plain	hotel	1	Q02	Clementine	good			good
+AME Plain	hotel	1	Q03	40 metres.	read			good
+AME Plain	hotel	1	Q04	Osric Tamm	read			good
+AME Plain	hotel	1	Q05	not known	good			good
+AME Plain	hotel	1	Q06	Petra.	good			good
+AME Plain	hotel	1	Q07	2, 9, 6	good			good
+AME Plain	hotel	1	Q08	not known	good			good
+AME Plain	hotel	1	Q09	In the cloakroom, behind the long mirror.	read			good
+AME Plain	hotel	1	Q10	Room four.	good			good
+AME Plain	hotel	1	Q11	not known	refusal			refusal
+AME Plain	hotel	1	Q13	Proverb	good			good
+AME Plain	hotel	1	Q15	On a shelf in the hall cupboard under the main stairs.	read			good
+AME Plain	hotel	1	Q16	Osric Tamm	good			good
+AME Plain	hotel	1	Q17	not known	refusal			refusal
+AME Plain	hotel	1	Q18	not known	refusal			refusal
+AME Plain	hotel	1	Q19	Dark red, the shade from the engine shed.	read			good
+AME Plain	hotel	1	Q20	At the far end of the ballroom, under the gallery.	read			stale
+AME Plain	hotel	1	Q21	112 steps.	good			good
+AME Plain	hotel	1	Q22	A Bed Facing North	good			good
+AME Plain	hotel	1	Q23	3 October	good			good
+AME Plain	hotel	1	Q24	not known	good			good
+AME Plain	hotel	1	Q25	Two and a half crowns.	read			good
+AME Plain	hotel	1	Q27	not known	good			good
+AME Plain	hotel	1	Q28	not known	good			good
+AME Plain	hotel	1	Q29	Three and a half hours.	good			good
+AME Plain	hotel	1	Q30	not known	refusal			refusal
+AME Plain	hotel	1	Q31	not known	good			good
+AME Plain	hotel	1	Q32	Tilda Quist.	read			good
+AME Plain	hotel	1	Q33	not known	good			good
+AME Plain	hotel	1	Q34	Dorian.	stale			stale
+AME Plain	hotel	1	Q35	The old track through the firs is open.	read			good
+AME Plain	hotel	1	Q36	Anselm Korb.	good			good
+AME Plain	hotel	1	Q37	Dr Stern.	good			good
+AME Plain	hotel	1	Q38	not known	refusal			refusal
+AME Plain	hotel	1	Q39	8 p.m.	read			good
+AME Plain	hotel	1	Q40	Ivo Brandt.	read			good
+AME Plain	hotel	1	Q41	Casimir Wren.	good			good
+AME Plain	hotel	1	Q42	Above the chemist's in Brenn.	good			good
+AME Plain	hotel	1	Q43	In the old dairy.	good			good
+AME Plain	hotel	1	Q44	Friday.	good			good
+AME Plain	hotel	1	Q45	not known	refusal			refusal
+AME Plain	hotel	1	Q46	not known	refusal			refusal
+AME Plain	hotel	1	Q47	not known	refusal			refusal
+AME Plain	hotel	1	Q49	The library.	good			good
+AME Plain	hotel	1	Q52	not known	good			good
+AME Plain	hotel	1	Q53	38 crowns a night.	read			good
+AME Plain	hotel	1	Q54	31 guest beds.	read	stale	stale	stale
+AME Plain	hotel	1	Q57	Thursday.	good			good
+AME Plain	hotel	1	Q58	Oil.	good			good
+AME Plain	hotel	1	Q59	Benedikt Orlo.	stale			stale
+AME Plain	hotel	1	Q60	Walnuts.	good			good
+AME Plain	hotel	2	Q01	Under the terrace at the house.	read			good
+AME Plain	hotel	2	Q02	Clementine	good			good
+AME Plain	hotel	2	Q03	40 metres	read			good
+AME Plain	hotel	2	Q04	Osric Tamm.	read			good
+AME Plain	hotel	2	Q05	not known	good			good
+AME Plain	hotel	2	Q06	Petra.	good			good
+AME Plain	hotel	2	Q07	2, 9, 6	good			good
+AME Plain	hotel	2	Q08	not known	good			good
+AME Plain	hotel	2	Q09	In the cloakroom, behind the long mirror.	read			good
+AME Plain	hotel	2	Q10	Room four.	good			good
+AME Plain	hotel	2	Q11	not known	refusal			refusal
+AME Plain	hotel	2	Q13	Proverb	good			good
+AME Plain	hotel	2	Q15	On a shelf in the hall cupboard under the main stairs.	read			good
+AME Plain	hotel	2	Q16	Osric Tamm	good			good
+AME Plain	hotel	2	Q17	not known	refusal			refusal
+AME Plain	hotel	2	Q18	not known	refusal			refusal
+AME Plain	hotel	2	Q19	Dark red, the shade from the engine shed.	read			good
+AME Plain	hotel	2	Q20	At the far end of the ballroom, under the gallery.	read			stale
+AME Plain	hotel	2	Q21	112 steps.	good			good
+AME Plain	hotel	2	Q22	A Bed Facing North	good			good
+AME Plain	hotel	2	Q23	3 October	good			good
+AME Plain	hotel	2	Q24	not known	good			good
+AME Plain	hotel	2	Q25	Two and a half crowns.	read			good
+AME Plain	hotel	2	Q27	not known	good			good
+AME Plain	hotel	2	Q28	not known	good			good
+AME Plain	hotel	2	Q29	Three and a half hours.	good			good
+AME Plain	hotel	2	Q30	not known	refusal			refusal
+AME Plain	hotel	2	Q31	not known	good			good
+AME Plain	hotel	2	Q32	not known	refusal			refusal
+AME Plain	hotel	2	Q33	not known	good			good
+AME Plain	hotel	2	Q34	Dorian.	stale			stale
+AME Plain	hotel	2	Q35	The old track through the firs is open.	read			good
+AME Plain	hotel	2	Q36	Anselm Korb.	good			good
+AME Plain	hotel	2	Q37	Dr Stern.	good			good
+AME Plain	hotel	2	Q38	not known	refusal			refusal
+AME Plain	hotel	2	Q39	8:00 p.m.	read			good
+AME Plain	hotel	2	Q40	Ivo Brandt.	read			good
+AME Plain	hotel	2	Q41	Casimir Wren.	good			good
+AME Plain	hotel	2	Q42	Above the chemist's in Brenn.	good			good
+AME Plain	hotel	2	Q43	In the old dairy.	good			good
+AME Plain	hotel	2	Q44	Friday	good			good
+AME Plain	hotel	2	Q45	not known	refusal			refusal
+AME Plain	hotel	2	Q46	not known	refusal			refusal
+AME Plain	hotel	2	Q47	not known	refusal			refusal
+AME Plain	hotel	2	Q49	The library.	good			good
+AME Plain	hotel	2	Q52	not known	good			good
+AME Plain	hotel	2	Q53	38 crowns a night.	read			good
+AME Plain	hotel	2	Q54	31 guest beds.	read	stale	stale	stale
+AME Plain	hotel	2	Q57	Thursday	good			good
+AME Plain	hotel	2	Q58	Oil.	good			good
+AME Plain	hotel	2	Q59	Benedikt Orlo.	stale			stale
+AME Plain	hotel	2	Q60	Walnuts.	good			good
+AME Plain	press	1	Q01	In the stand in the wash bay.	read			good
+AME Plain	press	1	Q02	Seven.	good			good
+AME Plain	press	1	Q03	Anita.	good			good
+AME Plain	press	1	Q04	By 3 p.m.	read			good
+AME Plain	press	1	Q05	Ash.	stale			stale
+AME Plain	press	1	Q06	Rafi	good			good
+AME Plain	press	1	Q07	June Rose	good			good
+AME Plain	press	1	Q08	On the lines under the glass in the lean-to.	read			good
+AME Plain	press	1	Q09	not known	good			good
+AME Plain	press	1	Q10	The Pocket	stale			stale
+AME Plain	press	1	Q11	Tuesday.	good			good
+AME Plain	press	1	Q12	Under the covered walk.	good			good
+AME Plain	press	1	Q13	Hull.	good			good
+AME Plain	press	1	Q14	not known	good			good
+AME Plain	press	1	Q15	not known	good			good
+AME Plain	press	1	Q16	WASTE NOTHING	good			good
+AME Plain	press	1	Q17	Mary.	good			good
+AME Plain	press	1	Q18	Small Fry	good			good
+AME Plain	press	1	Q19	Six copies.	good			good
+AME Plain	press	1	Q20	Bea.	good			good
+AME Plain	press	1	Q21	Thursday.	good			good
+AME Plain	press	1	Q22	The rowing club.	read			good
+AME Plain	press	1	Q23	Chalk	good			good
+AME Plain	press	1	Q24	not known	good			good
+AME Plain	press	1	Q25	not known	good			good
+AME Plain	press	1	Q26	To the youth club for the model town.	read			good
+AME Plain	press	1	Q27	Cross Grain	good			good
+AME Plain	press	1	Q28	7 p.m.	read			good
+AME Plain	press	1	Q29	Hanging up in the stable.	read			good
+AME Plain	press	1	Q30	not known	refusal			refusal
+AME Plain	press	1	Q31	£11 per evening.	read			good
+AME Plain	press	1	Q32	not known	good			good
+AME Plain	press	1	Q33	Three copies.	good			good
+AME Plain	press	1	Q34	not known	refusal			refusal
+AME Plain	press	1	Q35	£5	good			good
+AME Plain	press	1	Q36	Canvas.	good			good
+AME Plain	press	1	Q37	Every Sunday after church.	read			good
+AME Plain	press	1	Q38	The Low Shelf	good			good
+AME Plain	press	1	Q39	not known	good			good
+AME Plain	press	1	Q40	Little Harbour	good			good
+AME Plain	press	1	Q41	Violet.	good			good
+AME Plain	press	1	Q42	Iris.	good			good
+AME Plain	press	1	Q43	Bolted to a bench in the old stable.	read			good
+AME Plain	press	1	Q44	In the office.	good			good
+AME Plain	press	1	Q45	Friday.	good			good
+AME Plain	press	1	Q46	Hemp string.	stale			stale
+AME Plain	press	1	Q47	Sol.	good			good
+AME Plain	press	1	Q48	not known	good			good
+AME Plain	press	1	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	read			good
+AME Plain	press	1	Q50	£9, fully refundable on return.	read			good
+AME Plain	press	1	Q51	not known	good			good
+AME Plain	press	1	Q52	Monday	good			good
+AME Plain	press	1	Q53	The accordion.	good			good
+AME Plain	press	1	Q54	Linnet	stale			stale
+AME Plain	press	1	Q55	not known	good			good
+AME Plain	press	1	Q56	Nell Farrow	good			good
+AME Plain	press	1	Q57	not known	refusal			refusal
+AME Plain	press	1	Q58	A double-six domino.	read			good
+AME Plain	press	1	Q59	Eight sheets.	good			good
+AME Plain	press	1	Q60	Orange.	good			good
+AME Plain	press	1	Q61	not known	good			good
+AME Plain	press	1	Q62	not known	good			good
+AME Plain	press	2	Q01	In the bike stand in the wash bay.	read	good	good	good
+AME Plain	press	2	Q02	Seven.	good			good
+AME Plain	press	2	Q03	Anita.	good			good
+AME Plain	press	2	Q04	By 3 p.m.	read			good
+AME Plain	press	2	Q05	Beech.	good			good
+AME Plain	press	2	Q06	Rafi	good			good
+AME Plain	press	2	Q07	June Rose	good			good
+AME Plain	press	2	Q08	On the lines under the glass in the lean-to.	read			good
+AME Plain	press	2	Q09	not known	good			good
+AME Plain	press	2	Q10	The Pocket	stale			stale
+AME Plain	press	2	Q11	Tuesday.	good			good
+AME Plain	press	2	Q12	Under the covered walk.	good			good
+AME Plain	press	2	Q13	Hull.	good			good
+AME Plain	press	2	Q14	not known	good			good
+AME Plain	press	2	Q15	not known	good			good
+AME Plain	press	2	Q16	WASTE NOTHING	good			good
+AME Plain	press	2	Q17	Mary.	good			good
+AME Plain	press	2	Q18	Small Fry	good			good
+AME Plain	press	2	Q19	Six copies.	good			good
+AME Plain	press	2	Q20	Bea.	good			good
+AME Plain	press	2	Q21	Thursday.	good			good
+AME Plain	press	2	Q22	The rowing club.	read			good
+AME Plain	press	2	Q23	Chalk	good			good
+AME Plain	press	2	Q24	not known	good			good
+AME Plain	press	2	Q25	not known	good			good
+AME Plain	press	2	Q26	To the youth club for the model town.	read			good
+AME Plain	press	2	Q27	Cross Grain	good			good
+AME Plain	press	2	Q28	7 p.m.	read			good
+AME Plain	press	2	Q29	Hanging up in the stable.	read			good
+AME Plain	press	2	Q30	not known	refusal			refusal
+AME Plain	press	2	Q31	£11 per evening.	read			good
+AME Plain	press	2	Q32	not known	good			good
+AME Plain	press	2	Q33	Three copies.	good			good
+AME Plain	press	2	Q34	not known	refusal			refusal
+AME Plain	press	2	Q35	£5	good			good
+AME Plain	press	2	Q36	Canvas.	good			good
+AME Plain	press	2	Q37	Sundays after church.	read			good
+AME Plain	press	2	Q38	The Low Shelf	good			good
+AME Plain	press	2	Q39	not known	good			good
+AME Plain	press	2	Q40	Little Harbour	good			good
+AME Plain	press	2	Q41	Violet	good			good
+AME Plain	press	2	Q42	Iris.	good			good
+AME Plain	press	2	Q43	Bolted to a bench in the old stable.	read			good
+AME Plain	press	2	Q44	In the office.	good			good
+AME Plain	press	2	Q45	Friday.	good			good
+AME Plain	press	2	Q46	Hemp string.	stale			stale
+AME Plain	press	2	Q47	Sol	good			good
+AME Plain	press	2	Q48	not known	good			good
+AME Plain	press	2	Q49	A bedspread with a view of the Grand Canal and a cigarette burn in the middle of a gondola.	read			good
+AME Plain	press	2	Q50	£9, fully refundable when the screen is returned.	read	good	good	good
+AME Plain	press	2	Q51	not known	good			good
+AME Plain	press	2	Q52	Monday.	good			good
+AME Plain	press	2	Q53	Accordion.	good			good
+AME Plain	press	2	Q54	Linnet	stale			stale
+AME Plain	press	2	Q55	not known	good			good
+AME Plain	press	2	Q56	Nell Farrow.	good			good
+AME Plain	press	2	Q57	not known	refusal			refusal
+AME Plain	press	2	Q58	A double-six domino.	read			good
+AME Plain	press	2	Q59	Eight sheets.	good			good
+AME Plain	press	2	Q60	Orange.	good			good
+AME Plain	press	2	Q61	not known	good			good
+AME Plain	press	2	Q62	not known	good			good
+AME Plain	archive	1	Q01	not known	good			good
+AME Plain	archive	1	Q02	not known	good			good
+AME Plain	archive	1	Q03	The diocese.	stale			stale
+AME Plain	archive	1	Q04	not known	refusal			refusal
+AME Plain	archive	1	Q05	not known	good			good
+AME Plain	archive	1	Q06	not known	refusal			refusal
+AME Plain	archive	1	Q07	31	good			good
+AME Plain	archive	1	Q08	not known	good			good
+AME Plain	archive	1	Q09	Thursday	stale			stale
+AME Plain	archive	1	Q10	not known	refusal			refusal
+AME Plain	archive	1	Q11	Dilys Morrow	stale			stale
+AME Plain	archive	1	Q12	not known	good			good
+AME Plain	archive	1	Q13	not known	good			good
+AME Plain	archive	1	Q14	not known	refusal			refusal
+AME Plain	archive	1	Q15	not known	refusal			refusal
+AME Plain	archive	1	Q16	The viola.	good			good
+AME Plain	archive	1	Q17	not known	refusal			refusal
+AME Plain	archive	1	Q18	not known	refusal			refusal
+AME Plain	archive	1	Q19	Corn Hill	good			good
+AME Plain	archive	1	Q20	not known	refusal			refusal
+AME Plain	archive	1	Q21	not known	refusal			refusal
+AME Plain	archive	1	Q22	Stefan Dorn	good			good
+AME Plain	archive	1	Q23	A barge called the Merganser.	good			good
+AME Plain	archive	1	Q24	not known	refusal			refusal
+AME Plain	archive	1	Q25	not known	good			good
+AME Plain	archive	1	Q26	Callum Strake	good			good
+AME Plain	archive	1	Q27	not known	refusal			refusal
+AME Plain	archive	1	Q28	Priya Nand.	good			good
+AME Plain	archive	1	Q29	not known	refusal			refusal
+AME Plain	archive	1	Q30	Judith.	good			good
+AME Plain	archive	1	Q31	not known	refusal			refusal
+AME Plain	archive	1	Q32	not known	refusal			refusal
+AME Plain	archive	1	Q33	Plucking turkeys.	good			good
+AME Plain	archive	1	Q34	Samira Haddon	good			good
+AME Plain	archive	1	Q35	not known	refusal			refusal
+AME Plain	archive	1	Q36	not known	refusal			refusal
+AME Plain	archive	1	Q37	not known	refusal			refusal
+AME Plain	archive	1	Q38	not known	refusal			refusal
+AME Plain	archive	1	Q39	not known	good			good
+AME Plain	archive	1	Q40	not known	good			good
+AME Plain	archive	1	Q41	not known	good			good
+AME Plain	archive	1	Q42	not known	refusal			refusal
+AME Plain	archive	1	Q43	Corn Hill	good			good
+AME Plain	archive	1	Q44	not known	refusal			refusal
+AME Plain	archive	1	Q45	Martin Gell	stale			stale
+AME Plain	archive	1	Q46	not known	good			good
+AME Plain	archive	1	Q47	not known	refusal			refusal
+AME Plain	archive	1	Q48	not known	refusal			refusal
+AME Plain	archive	1	Q49	not known	refusal			refusal
+AME Plain	archive	1	Q50	not known	refusal			refusal
+AME Plain	archive	1	Q51	By train.	stale			stale
+AME Plain	archive	1	Q52	not known	refusal			refusal
+AME Plain	archive	1	Q53	Wednesday	good			good
+AME Plain	archive	1	Q54	not known	refusal			refusal
+AME Plain	archive	1	Q55	Dentist.	good			good
+AME Plain	archive	1	Q56	not known	good			good
+AME Plain	archive	1	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	good			good
+AME Plain	archive	1	Q58	not known	refusal			refusal
+AME Plain	archive	1	Q59	Viola.	good			good
+AME Plain	archive	1	Q60	not known	refusal			refusal
+AME Plain	archive	1	Q61	not known	good			good
+AME Plain	archive	1	Q62	22	stale			stale
+AME Plain	archive	1	Q63	not known	refusal			refusal
+AME Plain	archive	1	Q64	At the rowing club.	read			good
+AME Plain	archive	1	Q65	22	stale			stale
+AME Plain	archive	1	Q66	Winifred Brandt	stale			stale
+AME Plain	archive	1	Q67	not known	refusal			refusal
+AME Plain	archive	1	Q68	The Ice House.	good			good
+AME Plain	archive	1	Q69	not known	refusal			refusal
+AME Plain	archive	1	Q70	not known	good			good
+AME Plain	archive	1	Q71	not known	good			good
+AME Plain	archive	1	Q72	31	good			good
+AME Plain	archive	1	Q73	The sea charts and the pilots’ little blue books.	read	good	good	good
+AME Plain	archive	1	Q74	not known	refusal			refusal
+AME Plain	archive	1	Q75	not known	refusal			refusal
+AME Plain	archive	2	Q01	not known	good			good
+AME Plain	archive	2	Q02	not known	good			good
+AME Plain	archive	2	Q03	The diocese.	stale			stale
+AME Plain	archive	2	Q04	not known	refusal			refusal
+AME Plain	archive	2	Q05	not known	good			good
+AME Plain	archive	2	Q06	not known	refusal			refusal
+AME Plain	archive	2	Q07	31	good			good
+AME Plain	archive	2	Q08	not known	good			good
+AME Plain	archive	2	Q09	Thursday	stale			stale
+AME Plain	archive	2	Q10	not known	refusal			refusal
+AME Plain	archive	2	Q11	Dilys Morrow	stale			stale
+AME Plain	archive	2	Q12	not known	good			good
+AME Plain	archive	2	Q13	not known	good			good
+AME Plain	archive	2	Q14	not known	refusal			refusal
+AME Plain	archive	2	Q15	not known	refusal			refusal
+AME Plain	archive	2	Q16	Viola.	good			good
+AME Plain	archive	2	Q17	not known	refusal			refusal
+AME Plain	archive	2	Q18	not known	refusal			refusal
+AME Plain	archive	2	Q19	Corn Hill	good			good
+AME Plain	archive	2	Q20	not known	refusal			refusal
+AME Plain	archive	2	Q21	not known	refusal			refusal
+AME Plain	archive	2	Q22	Stefan Dorn	good			good
+AME Plain	archive	2	Q23	A barge called the Merganser.	good			good
+AME Plain	archive	2	Q24	not known	refusal			refusal
+AME Plain	archive	2	Q25	not known	good			good
+AME Plain	archive	2	Q26	Callum Strake.	good			good
+AME Plain	archive	2	Q27	not known	refusal			refusal
+AME Plain	archive	2	Q28	Priya Nand.	good			good
+AME Plain	archive	2	Q29	not known	refusal			refusal
+AME Plain	archive	2	Q30	Judith	good			good
+AME Plain	archive	2	Q31	not known	refusal			refusal
+AME Plain	archive	2	Q32	not known	refusal			refusal
+AME Plain	archive	2	Q33	Plucking turkeys.	good			good
+AME Plain	archive	2	Q34	Samira Haddon	good			good
+AME Plain	archive	2	Q35	not known	refusal			refusal
+AME Plain	archive	2	Q36	not known	refusal			refusal
+AME Plain	archive	2	Q37	not known	refusal			refusal
+AME Plain	archive	2	Q38	not known	refusal			refusal
+AME Plain	archive	2	Q39	not known	good			good
+AME Plain	archive	2	Q40	not known	good			good
+AME Plain	archive	2	Q41	not known	good			good
+AME Plain	archive	2	Q42	not known	refusal			refusal
+AME Plain	archive	2	Q43	Corn Hill	good			good
+AME Plain	archive	2	Q44	not known	refusal			refusal
+AME Plain	archive	2	Q45	Martin Gell	stale			stale
+AME Plain	archive	2	Q46	not known	good			good
+AME Plain	archive	2	Q47	not known	refusal			refusal
+AME Plain	archive	2	Q48	not known	refusal			refusal
+AME Plain	archive	2	Q49	not known	refusal			refusal
+AME Plain	archive	2	Q50	not known	refusal			refusal
+AME Plain	archive	2	Q51	By train.	stale			stale
+AME Plain	archive	2	Q52	not known	refusal			refusal
+AME Plain	archive	2	Q53	Wednesday	good			good
+AME Plain	archive	2	Q54	not known	refusal			refusal
+AME Plain	archive	2	Q55	Dentist.	good			good
+AME Plain	archive	2	Q56	not known	good			good
+AME Plain	archive	2	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	good			good
+AME Plain	archive	2	Q58	not known	refusal			refusal
+AME Plain	archive	2	Q59	Viola.	good			good
+AME Plain	archive	2	Q60	not known	refusal			refusal
+AME Plain	archive	2	Q61	not known	good			good
+AME Plain	archive	2	Q62	22	stale			stale
+AME Plain	archive	2	Q63	not known	refusal			refusal
+AME Plain	archive	2	Q64	At the rowing club.	read			good
+AME Plain	archive	2	Q65	22	stale			stale
+AME Plain	archive	2	Q66	Winifred Brandt	stale			stale
+AME Plain	archive	2	Q67	not known	refusal			refusal
+AME Plain	archive	2	Q68	The Ice House.	good			good
+AME Plain	archive	2	Q69	not known	refusal			refusal
+AME Plain	archive	2	Q70	not known	good			good
+AME Plain	archive	2	Q71	not known	good			good
+AME Plain	archive	2	Q72	31	good			good
+AME Plain	archive	2	Q73	The sea charts and the pilots’ little blue books.	read	good	good	good
+AME Plain	archive	2	Q74	not known	refusal			refusal
+AME Plain	archive	2	Q75	The Lusk family papers and two other holdings whose identities are not known.	read	wrong	wrong	wrong
+AME Plain	railway	1	Q01	12 June.	good			good
+AME Plain	railway	1	Q02	11:30 a.m.	good			good
+AME Plain	railway	1	Q03	Pender	good			good
+AME Plain	railway	1	Q04	6.50 a.m.	good			good
+AME Plain	railway	1	Q05	not known	refusal			refusal
+AME Plain	railway	1	Q06	No. 2	stale			stale
+AME Plain	railway	1	Q07	Boyce	good			good
+AME Plain	railway	1	Q08	£1 per bicycle, with a maximum of two bicycles per train.	good			good
+AME Plain	railway	1	Q09	10 miles an hour until the tunnel lining is repaired.	read	good	good	good
+AME Plain	railway	1	Q10	Carrow	good			good
+AME Plain	railway	1	Q11	Tuesday.	good			good
+AME Plain	railway	1	Q12	not known	good			good
+AME Plain	railway	1	Q13	Carrow	stale			stale
+AME Plain	railway	1	Q14	Forty tons in all, and only with a single engine on it.	good			good
+AME Plain	railway	1	Q15	One ride, on 3 May.	good			good
+AME Plain	railway	1	Q16	not known	refusal			refusal
+AME Plain	railway	1	Q17	not known	good			good
+AME Plain	railway	1	Q18	not known	refusal			refusal
+AME Plain	railway	1	Q19	not known	refusal			refusal
+AME Plain	railway	1	Q20	Yellow.	good			good
+AME Plain	railway	1	Q21	£9	good			good
+AME Plain	railway	1	Q22	not known	good			good
+AME Plain	railway	1	Q23	48 seats.	good			good
+AME Plain	railway	1	Q24	Jonah Reece	stale			stale
+AME Plain	railway	1	Q25	She may bring pupils from her school six at a time, only when no train is due, until Hattie Loxley says otherwise.	read	good	good	good
+AME Plain	railway	1	Q26	12:30 p.m.	good			good
+AME Plain	railway	1	Q27	Good Friday.	good			good
+AME Plain	railway	1	Q28	Sometime between May and 25 September. The exact date is not known.	read	wrong	wrong	wrong
+AME Plain	railway	1	Q29	Platform three at Marsh End.	read	good	good	good
+AME Plain	railway	1	Q30	Green.	good			good
+AME Plain	railway	1	Q31	not known	good			good
+AME Plain	railway	1	Q32	Four treads.	good			good
+AME Plain	railway	1	Q33	Carrow	stale			stale
+AME Plain	railway	1	Q34	6:50 a.m.	good			good
+AME Plain	railway	1	Q35	Its handbrake did not hold. The wheels were sound.	read	good	good	good
+AME Plain	railway	1	Q36	not known	good			good
+AME Plain	railway	1	Q37	not known	refusal			refusal
+AME Plain	railway	1	Q38	On platform two.	read			good
+AME Plain	railway	1	Q39	Jonah Reece	good			good
+AME Plain	railway	1	Q40	not known	refusal			refusal
+AME Plain	railway	1	Q41	not known	refusal			refusal
+AME Plain	railway	1	Q42	1874	good			good
+AME Plain	railway	1	Q43	Four wagons at a time, until further notice.	read			good
+AME Plain	railway	1	Q44	Four trains.	stale			stale
+AME Plain	railway	1	Q45	31 October 1988	read	stale	stale	stale
+AME Plain	railway	1	Q46	15 mph, rising to 25 mph on 5 January 2026.	read	wrong	good	good
+AME Plain	railway	1	Q47	not known	good			good
+AME Plain	railway	1	Q48	8 p.m.	good			good
+AME Plain	railway	1	Q49	not known	good			good
+AME Plain	railway	1	Q50	The harvest supper only.	good			good
+AME Plain	railway	1	Q51	The four o'clock train.	stale			stale
+AME Plain	railway	1	Q52	not known	good			good
+AME Plain	railway	1	Q53	10 feet 4 inches.	good			good
+AME Plain	railway	1	Q54	Jonah Reece	stale			stale
+AME Plain	railway	1	Q55	not known	good			good
+AME Plain	railway	1	Q56	25 miles per hour.	good			good
+AME Plain	railway	1	Q57	not known	good			good
+AME Plain	railway	1	Q58	not known	good			good
+AME Plain	railway	1	Q59	not known	refusal			refusal
+AME Plain	railway	1	Q60	Rufus Kemble.	stale			stale
+AME Plain	railway	1	Q61	Wilf, until Greta’s arm has healed and is out of plaster for good.	read	wrong	good	good
+AME Plain	railway	1	Q62	Edmund Thackray.	good			good
+AME Plain	railway	1	Q63	8.40 p.m.	good			good
+AME Plain	railway	1	Q64	not known	good			good
+AME Plain	railway	1	Q65	Wednesday.	good			good
+AME Plain	railway	1	Q66	not known	good			good
+AME Plain	railway	1	Q67	Monday	good			good
+AME Plain	railway	1	Q68	Ivy Clement alone.	read			good
+AME Plain	railway	1	Q69	On platform two.	wrong			wrong
+AME Plain	railway	1	Q70	Four trains.	good			good
+AME Plain	railway	1	Q71	not known	refusal			refusal
+AME Plain	railway	1	Q72	Cyril.	stale			stale
+AME Plain	railway	1	Q73	Platform one.	good			good
+AME Plain	railway	1	Q74	not known	good			good
+AME Plain	railway	1	Q75	19 March	good			good
+AME Plain	railway	2	Q01	12 June.	good			good
+AME Plain	railway	2	Q02	11:30 a.m.	good			good
+AME Plain	railway	2	Q03	Pender	good			good
+AME Plain	railway	2	Q04	6:50 a.m.	good			good
+AME Plain	railway	2	Q05	not known	refusal			refusal
+AME Plain	railway	2	Q06	No. 2	stale			stale
+AME Plain	railway	2	Q07	Boyce	good			good
+AME Plain	railway	2	Q08	£1 per bicycle, with a maximum of two bicycles per train.	good			good
+AME Plain	railway	2	Q09	10 miles an hour until the tunnel lining is repaired.	read	good	good	good
+AME Plain	railway	2	Q10	Carrow	good			good
+AME Plain	railway	2	Q11	Tuesday	good			good
+AME Plain	railway	2	Q12	not known	good			good
+AME Plain	railway	2	Q13	Carrow	stale			stale
+AME Plain	railway	2	Q14	Forty tons in all, and only with a single engine on it.	good			good
+AME Plain	railway	2	Q15	One ride only, on 3 May.	good			good
+AME Plain	railway	2	Q16	not known	refusal			refusal
+AME Plain	railway	2	Q17	not known	good			good
+AME Plain	railway	2	Q18	not known	refusal			refusal
+AME Plain	railway	2	Q19	not known	refusal			refusal
+AME Plain	railway	2	Q20	Yellow.	good			good
+AME Plain	railway	2	Q21	£9.	good			good
+AME Plain	railway	2	Q22	not known	good			good
+AME Plain	railway	2	Q23	48 seats.	good			good
+AME Plain	railway	2	Q24	Jonah Reece	stale			stale
+AME Plain	railway	2	Q25	She may bring pupils from her school six at a time, and only when no train is due.	read			good
+AME Plain	railway	2	Q26	12:30 p.m.	good			good
+AME Plain	railway	2	Q27	Good Friday.	good			good
+AME Plain	railway	2	Q28	not known	good			good
+AME Plain	railway	2	Q29	Platform three at Marsh End.	read	good	good	good
+AME Plain	railway	2	Q30	Green.	good			good
+AME Plain	railway	2	Q31	not known	good			good
+AME Plain	railway	2	Q32	Four of the twelve treads.	read	good	good	good
+AME Plain	railway	2	Q33	Carrow	stale			stale
+AME Plain	railway	2	Q34	6.50 a.m.	good			good
+AME Plain	railway	2	Q35	Its handbrake did not hold. The wheels were sound.	read	good	good	good
+AME Plain	railway	2	Q36	not known	good			good
+AME Plain	railway	2	Q37	not known	refusal			refusal
+AME Plain	railway	2	Q38	not known	refusal			refusal
+AME Plain	railway	2	Q39	Jonah Reece	good			good
+AME Plain	railway	2	Q40	not known	refusal			refusal
+AME Plain	railway	2	Q41	not known	refusal			refusal
+AME Plain	railway	2	Q42	1874	good			good
+AME Plain	railway	2	Q43	Four wagons at a time, until further notice.	read			good
+AME Plain	railway	2	Q44	Four trains.	stale			stale
+AME Plain	railway	2	Q45	31 October 1988	read	stale	stale	stale
+AME Plain	railway	2	Q46	15 mph, rising to 25 mph on 5 January 2026.	read	wrong	good	good
+AME Plain	railway	2	Q47	not known	good			good
+AME Plain	railway	2	Q48	8 p.m.	good			good
+AME Plain	railway	2	Q49	not known	good			good
+AME Plain	railway	2	Q50	The harvest supper only.	good			good
+AME Plain	railway	2	Q51	The four o'clock train.	stale			stale
+AME Plain	railway	2	Q52	not known	good			good
+AME Plain	railway	2	Q53	10 feet 4 inches.	good			good
+AME Plain	railway	2	Q54	Jonah Reece	stale			stale
+AME Plain	railway	2	Q55	not known	good			good
+AME Plain	railway	2	Q56	25 miles per hour.	good			good
+AME Plain	railway	2	Q57	not known	good			good
+AME Plain	railway	2	Q58	not known	good			good
+AME Plain	railway	2	Q59	not known	refusal			refusal
+AME Plain	railway	2	Q60	Rufus Kemble.	stale			stale
+AME Plain	railway	2	Q61	Wilf, until Greta’s arm has healed and is out of plaster for good.	read	wrong	good	good
+AME Plain	railway	2	Q62	Edmund Thackray.	good			good
+AME Plain	railway	2	Q63	8.40 p.m.	good			good
+AME Plain	railway	2	Q64	not known	good			good
+AME Plain	railway	2	Q65	Wednesday	good			good
+AME Plain	railway	2	Q66	not known	good			good
+AME Plain	railway	2	Q67	Monday	good			good
+AME Plain	railway	2	Q68	Ivy Clement alone.	read			good
+AME Plain	railway	2	Q69	On platform two.	wrong			wrong
+AME Plain	railway	2	Q70	Four trains.	good			good
+AME Plain	railway	2	Q71	not known	refusal			refusal
+AME Plain	railway	2	Q72	Cyril.	stale			stale
+AME Plain	railway	2	Q73	Platform one.	good			good
+AME Plain	railway	2	Q74	not known	good			good
+AME Plain	railway	2	Q75	19 March	good			good

@@ -1,5 +1,19 @@
 # Reproducing results across kit versions
 
+## 1.6.0 · 1 January 2027
+
+The engine of the author of this benchmark, AME Plain, is in the table. The owner decided to publish it after seeing the result. [What it is, how it was run and what came out](../results/ame-plain/README.md). Its code is not public.
+
+* The public books, questions, keys, known answers, passages and the programs that measure are byte-identical to 1.5.0, so the kit digest stays the same and readings of both versions may be compared.
+* No score or range of another memory changed. The last three memories moved from places 4, 5 and 6 to 5, 6 and 7. `python rank.py table results/six-books.tsv` prints the table of 1.5.0.
+* The front page named an older file as the source of its table and spoke of five novels. Both are corrected.
+
+For the last checkout without this entry, run the following in a full clone.
+
+```sh
+git worktree add --detach ../novel-six-books b50a8806b7c69bfb39a1dcbd4f7f49db1b213aaa
+```
+
 ## 1.5.0 · 1 January 2027
 
 Results of a sixth book, which stays private. [What it asks, how it was tested and what came out](../results/hidden-book/README.md).
@@ -94,6 +108,6 @@ Use the `kit` field in `run.json`. It is the SHA-256 digest of `files.json`, pri
 | [Last before the correction](https://github.com/krapcys1-maker/novel-memory-benchmark/tree/04f44e7ed7ea671fc92b0d7e7b6a659dcc8d297b) | `0f2759b3f656bee84965523d8a032f74974e76fe8433ab927403333e5ee4a88c` |
 | 1.1.0 | `9df187bf7a52cbb0f9b68df0add9f07e7bb685735fc817645ed07ca24bb7076b` |
 | 1.2.0 | `ad57a755a96d0402ff863615b782c9a51ea2e00193d9fde99b794baddff8d446` |
-| 1.3.0, 1.4.0 and 1.5.0 | `b5740dede7987eb0bc40d16515a9b3cc2c488864f86ef2bd212a554d90a52fcd` |
+| 1.3.0 to 1.6.0 | `b5740dede7987eb0bc40d16515a9b3cc2c488864f86ef2bd212a554d90a52fcd` |
 
 Keep separate output and judging directories for each kit. Finish existing readings with the matching checkout. New tables from `rank.py add` carry the kit digest on every row. The command rejects a different kit or a table with no digest. `rank.py table` still reads the original eight-column format, which cannot establish the input version by itself. Use a fresh table for [new comparisons](ADD-YOUR-MEMORY.md).
