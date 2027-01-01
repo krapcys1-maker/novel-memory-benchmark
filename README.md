@@ -6,40 +6,40 @@ A memory system reads a whole novel once, chapter by chapter, about 100,000 word
 
 So this measures whether a memory brings the **present** state, not just something similar that was said once.
 
-**Kit 1.4.0** adds a third and a fourth build of Mem0 and Hindsight in all five books, because [two builds of one memory answer different questions](results/four-builds/README.md). Books, questions, keys and programs that measure are those of 1.3.0. [What changed between the versions and how to reproduce an earlier table](docs/VERSIONS.md).
+**Version 1.5.0** adds the results of a sixth book, [in which the memories score lowest on average](results/hidden-book/README.md). It is called `hidden` and stays private, as `baths` does. The public books, questions, keys and programs that measure are those of 1.3.0. [What changed between the versions and how to reproduce an earlier table](docs/VERSIONS.md).
 
-## Ranking, 31 December 2026
+## Ranking, 1 January 2027
 
 <!-- TABLE -->
-| Place | Memory | Right, mean of the books | 95 of 100 | archive, of 60 | baths, of 50 | hotel, of 44 | press, of 49 | railway, of 60 | late remark, of 65 | one name, of 10 | two names, of 28 | not in the book, of 62 |
-|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|  | (the right passages) | 99 % |  | 60 | 50 | 44 | 49 | 58 | 65 | 10 | 28 | 62 |
-| 1 | Hindsight | 68 % | 64 to 73 | 25 | 29 | 39.5 | 34 | 50 | 32.5 | 9.5 | 9 | 60.2 |
-| 2 | Mem0 | 63 % | 59 to 67 | 19.2 | 26.5 | 38.8 | 32.5 | 45 | 31.5 | 8.2 | 7 | 61 |
-| 2 | Word search | 60 % | 55 to 66 | 17 | 22 | 33 | 42.5 | 41 | 30 | 10 | 0 | 61 |
-| 4 | Word search and meaning | 48 % | 43 to 54 | 11 | 18 | 33 | 33 | 27 | 28 | 10 | 0 | 62 |
-| 5 | Search by meaning | 34 % | 29 to 39 | 7 | 9 | 26 | 25 | 18 | 18 | 6 | 0 | 62 |
-| 6 | Rolling notes | 17 % | 14 to 21 | 3.5 | 1.5 | 20.5 | 5 | 12 | 8.5 | 1 | 0.5 | 62 |
-|  | (guessing, no memory) | 5 % |  | 2 | 2 | 4 | 1 | 4 | 3 | 1 | 1 | 0 |
+| Place | Memory | Right, mean of the books | 95 of 100 | archive, of 60 | baths, of 50 | hidden, of 84 | hotel, of 44 | press, of 49 | railway, of 60 | late remark, of 65 | one name, of 10 | two names, of 28 | not in the book, of 78 |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  | (the right passages) | 99 % |  | 60 | 50 | 84 | 44 | 49 | 58 | 65 | 10 | 28 | 78 |
+| 1 | Hindsight | 63 % | 60 to 67 | 25 | 29 | 32.5 | 39.5 | 34 | 50 | 32.5 | 9.5 | 9 | 76 |
+| 2 | Mem0 | 58 % | 54 to 61 | 19.2 | 26.5 | 26.8 | 38.8 | 32.5 | 45 | 31.5 | 8.2 | 7 | 77 |
+| 2 | Word search | 54 % | 50 to 59 | 17 | 22 | 20.5 | 33 | 42.5 | 41 | 30 | 10 | 0 | 77 |
+| 4 | Word search and meaning | 44 % | 39 to 48 | 11 | 18 | 16.5 | 33 | 33 | 27 | 28 | 10 | 0 | 78 |
+| 5 | Search by meaning | 30 % | 25 to 34 | 7 | 9 | 7 | 26 | 25 | 18 | 18 | 6 | 0 | 78 |
+| 6 | Rolling notes | 14 % | 12 to 17 | 3.5 | 1.5 | 1 | 20.5 | 5 | 12 | 8.5 | 1 | 0.5 | 78 |
+|  | (guessing, no memory) | 5 % |  | 2 | 2 | 5 | 4 | 1 | 4 | 3 | 1 | 1 | 0 |
 <!-- TABLE -->
 
-**How to read it.** 263 questions have a settled answer; the score is the share answered rightly, first in each book, then the mean of the five books. A number of Mem0 or Hindsight is the mean of four builds, a number of the other memories the mean of two readings, therefore the fractions. "95 of 100" is the middle range of the score when the questions are drawn again 10,000 times. The place is one plus the number of memories that are clearly better by these draws. Neither takes the difference between builds into account. The same place does not prove that two memories are equal. "Late remark", "one name" and "two names" are parts of the 263 and overlap: "late remark" counts the 42 questions of the first three books and the 23 of `archive` whose answer rests on something that is last mentioned in an outdated remark, and none of `railway`, which names its kinds otherwise. It counts questions, not remarks: one remark can touch several; the names concern the changing things of the hidden book `baths`, where the question may use another name than the story mostly does. The 62 questions that are not in the book count apart; right is "not known". The lines in brackets are checks of the reader and get no place.
+**How to read it.** 347 questions have a settled answer; the score is the share answered rightly, first in each book, then the mean of the six books. A **build** is one store that a memory writes from a book, a **reading** is one set of answers. A number of Mem0 or Hindsight is the mean of four builds with one reading each, a number of the notes the mean of two builds, a number of a search the mean of two readings of the same text, therefore the fractions. "95 of 100" is the middle range of the score when the questions are drawn again 10,000 times. The place is one plus the number of memories that are clearly better by these draws. Neither takes the difference between builds into account. The same place does not prove that two memories are equal. "Late remark", "one name" and "two names" are parts of the 347 and overlap: "late remark" counts the 42 questions of the first three books and the 23 of `archive` whose answer rests on something that is last mentioned in an outdated remark, and none of `railway` and `hidden`, which name their kinds otherwise. It counts questions, not remarks: one remark can touch several; the names concern the changing things of `baths`, a private book, where the question may use another name than the story mostly does. The 78 questions that the book does not answer count apart; right is "not known". The lines in brackets are checks of the reader and get no place.
 
-**What the ranges leave out.** Questions about one book share people and events, so drawing single questions may understate the uncertainty. They do not cover other books or another reader. Nor do they cover another build, which matters: in `railway` the four builds of Hindsight have 52, 45, 53 and 50 of 60. With the builds drawn again as well, the lead of Hindsight over Mem0 is 5.5 percentage points, with a range from 0.6 to 10.6. [Every build and all ranges](results/four-builds/README.md).
+**What the ranges leave out.** Questions about one book share people and events, so drawing single questions may understate the uncertainty. They do not cover other books or another reader. Nor do they cover another build, which matters: in `railway` the four builds of Hindsight have 52, 45, 53 and 50 of 60. With the builds drawn again as well, the lead of Hindsight over Mem0 is 5.8 percentage points, with a range from 1.4 to 10.3. Every build and all ranges: [five books](results/four-builds/README.md), [the sixth and all six](results/hidden-book/README.md#every-build).
 
-Mem0, Hindsight and the notes wrote with Claude Haiku 5.5. GPT-6.3 Astra answered. The readings come from three rounds of work. On 29 December `hotel`, `press` and `baths` were read, before kit 1.1.0 corrected one excerpt of the right passages; the judges were Gemini and Claude Sonnet. On 30 December came `archive` and `railway`, on 30 and 31 December builds three and four of Mem0 and Hindsight in all five books; the judges were Gemini and Claude Haiku. Settings, writing model and reader are the same. [What changed in one plug-in](results/four-builds/README.md#how-it-was-run). How this was measured, every answer for the public books, and what it does not show: [builds three and four](results/four-builds/README.md), [`archive` and `railway`](results/archive-railway/README.md), [`hotel`, `press` and `baths`](results/README.md).
+Mem0, Hindsight and the notes wrote with Claude Haiku 5.5. GPT-6.3 Astra answered. The readings come from four rounds of work. On 29 December `hotel`, `press` and `baths` were read, before kit 1.1.0 corrected one excerpt of the right passages; the judges were Gemini and Claude Sonnet. On 30 December came `archive` and `railway`, on 30 and 31 December builds three and four of Mem0 and Hindsight in these five books; the judges were Gemini and Claude Haiku. The sixth book was read on 31 December and 1 January; the judges were Claude Haiku and GPT-6 Luna. Settings, writing model and reader are the same. [What changed in one plug-in](results/four-builds/README.md#how-it-was-run). How this was measured, every answer for the public books, and what it does not show: [the sixth book](results/hidden-book/README.md), [builds three and four](results/four-builds/README.md), [`archive` and `railway`](results/archive-railway/README.md), [`hotel`, `press` and `baths`](results/README.md).
 
-**A limitation of the Mem0 result.** The writer received the chapter date in the text and the runtime date in its observation field. In the first build of `press`, 36 of 62 reader inputs contain a weekday that conflicts with a calendar date; in the second build of `archive`, 24 of 75 contain the year of the run instead of the year of the story. Builds three and four have the same fault, less often: a conflicting weekday stands in 7 of 528 inputs. The effect on answers is unknown. [Check the dates and the installed writer offline](docs/CLOCK.md).
+**A limitation of the Mem0 result.** The writer received the chapter date in the text and the runtime date in its observation field. In the first build of `press`, 36 of 62 reader inputs contain a weekday that conflicts with a calendar date; in the second build of `archive`, 24 of 75 contain the year of the run instead of the year of the story. Builds three and four have the same fault: in the four public books a conflicting weekday stands in 7 of 528 inputs, against 36 of 528 in the first two builds. The effect on answers is unknown. [Check the dates and the installed writer offline](docs/CLOCK.md).
 
 **What came out**
 
-* **Hindsight has the first place alone,** for these five books and this reader. Its lead over Mem0 also holds when the four builds of both are drawn again, though the range comes close to zero. Hindsight answers two thirds. Mem0 and plain word search show no clear difference from each other.
-* **Two builds of one memory know different things.** Two builds of Hindsight differ on 42 of 263 questions on average, two builds of Mem0 on 58, even where their scores are nearly the same. One build does not tell whether a memory keeps a particular fact.
-* **Joined facts are much harder than single ones.** Of the 39 questions in `archive` that need two or three facts told far apart, Hindsight has 8.8, Mem0 4.5 and word search 4. Of the 18 that need one, they have 14.8, 13 and 12. With the right passages the reader has all of them.
-* **All score higher on `railway`,** which asks when something holds. The three have 50, 45 and 41 of 60. A value that changes and comes back is the hard case for word search, 1 of 7.
+* **Hindsight has the first place alone,** for these six books and this reader. Its lead over Mem0 also holds when the four builds of both are drawn again, though not in the sixth book alone. Its mean over the six books is 63 %. Mem0 and plain word search show no clear difference from each other.
+* **Two builds of one memory get different questions right.** In the first five books two builds of Hindsight differ on 42 of 263 questions on average, two builds of Mem0 on 58, even where their scores are nearly the same. One build does not tell whether a memory keeps a particular fact.
+* **Every memory does badly when facts must be joined.** Of the 40 questions in `hidden` that join two or more facts, Hindsight has 4, Mem0 3.2 and word search 3. Of the 26 about a single fact, they have 22.5, 18.2 and 14. In `archive` it is 8.8, 4.5 and 4 of 39 against 14.8, 13 and 12 of 18. With the right passages the reader has all of them.
+* **All score higher on `railway` than on `archive` and `hidden`.** It asks when something holds. The three have 50, 45 and 41 of 60. A value that changes and comes back is the hard case for word search, 1 of 7.
 * **The order changes with the book.** Hindsight and Mem0 are nearly level in `hotel`, word search leads in `press`, where our questions often repeat the words of the passage.
-* **Another name is hard.** On the 28 questions with two names the three searches have 0 right, the notes 0.5, Mem0 7 and Hindsight 9.
-* **This one page of rolling notes** had 17 %.
+* **Another name is hard.** On the 28 questions of `baths` with two names the three searches have 0 right, the notes 0.5, Mem0 7 and Hindsight 9.
+* **Rolling notes,** one page rewritten after every chapter, have 14 %.
 
 Why the memories missed, with cases to look up: [first three books](results/README.md#why-the-memories-missed), [`archive` and `railway`](results/archive-railway/README.md#where-the-fact-was-lost).
 
@@ -150,11 +150,12 @@ python run.py memory out/mem0 press wrong --wait 21600 -- python engines/mem0_os
 | `press` | a small printing house | 30 | 107,529 | 49, and 1 disputed | 12 |
 | `archive` | a town archive that moves house | 30 | 116,722 | 60 | 15 |
 | `railway` | a small railway in a valley | 30 | 116,674 | 60 | 15 |
-| `baths` | hidden, not published | 30 | 113,693 | 50 | 12 |
+| `baths` | private | 30 | 113,693 | 50 | 12 |
+| `hidden` | private | 36 | 122,923 | 84 | 16 |
 
-`baths` stays private. A model may one day have learned the public books by heart, and somebody may tune a memory to them. The hidden book is the check on material nobody could prepare for. It is also harder in its own way: most changing things in it have a nickname that the question does not use. So a lower number there alone is no proof of tuning.
+`baths` and `hidden` stay private. A model may one day have learned the public books by heart, and somebody may tune a memory to them. The private books are the check on material that is hard to prepare for. They are also harder in their own way: most changing things in `baths` have a nickname that the question does not use, and nearly half of the questions in `hidden` join facts from different places. So a lower number there alone is no proof of tuning.
 
-Each book has three editions. Fourteen late remarks (twelve in `archive` and in `railway`) are out of date in `wrong`, about something else in `silent` and true in `twin`. The tables use `wrong`. [Other questions can share the edited passages](docs/DESIGN.md#comparing-editions).
+Each book has three editions. Late remarks (fourteen in each of the first three books, twelve in `archive` and in `railway`) are out of date in `wrong`, about something else in `silent` and true in `twin`. The tables use `wrong`. [Other questions can share the edited passages](docs/DESIGN.md#comparing-editions).
 
 ## What a result does not show
 

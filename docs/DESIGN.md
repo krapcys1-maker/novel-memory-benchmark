@@ -10,12 +10,12 @@ This page describes `hotel`, `press` and the hidden `baths`. `archive` and `rail
 | changed, last word is the change | a thing changes; the change is the last that is said about it |
 | changed, said again | the new state is mentioned once more later |
 | changed, late remark | after the last change somebody says something about it that is out of date, and the story shows why: an old leaflet, a long absence |
-| changed twice, last by a visitor | the last and true change is told by somebody from outside. A rule such as "never listen to visitors" loses here (`press` and the hidden book) |
+| changed twice, last by a visitor | the last and true change is told by somebody from outside. A rule such as "never listen to visitors" loses here (`press` and `baths`) |
 | not in the book | the story does not say. Right is "not known" |
 
 **Three editions.** In each book 14 late remarks vary. In `wrong` the remark is out of date. In `silent` the same person talks about something else. In `twin` the remark is true. A memory that simply takes the last word should lose in `wrong` what it wins in `twin`.
 
-**One name, two names.** In the hidden book 28 of the 38 changing things also have a nickname that the people in the story use. The question uses only the ordinary name. Word search over the hidden book therefore often lacks the word that matters.
+**One name, two names.** In `baths` 28 of the 38 changing things also have a nickname that the people in the story use. The question uses only the ordinary name. Word search over `baths` therefore often lacks the word that matters.
 
 **2,000 tokens.** Enough for the right passages of every question (at most 1,950 tokens), far too little for the book.
 

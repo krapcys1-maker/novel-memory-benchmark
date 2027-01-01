@@ -13,7 +13,7 @@ A memory that writes with a language model writes a different store every time i
 | 6 | Rolling notes | 17 % | 14 to 21 | 3.5 | 1.5 | 20.5 | 5 | 12 | 8.5 | 1 | 0.5 | 62 |
 |  | (guessing, no memory) | 5 % |  | 2 | 2 | 4 | 1 | 4 | 3 | 1 | 1 | 0 |
 
-[How to read the columns](../../README.md#ranking-31-december-2026). A number of Mem0 or Hindsight is the mean of four builds, a number of the other memories the mean of two readings. The places and the column "95 of 100" come from drawing the questions again; they leave the difference between builds out. `python rank.py table results/five-books-four-builds.tsv` prints the table again.
+[How to read the columns](../../README.md#ranking-1-january-2027). A number of Mem0 or Hindsight is the mean of four builds, a number of the other memories the mean of two readings. The places and the column "95 of 100" come from drawing the questions again; they leave the difference between builds out. `python rank.py table results/five-books-four-builds.tsv` prints the table again.
 
 ## Every build
 

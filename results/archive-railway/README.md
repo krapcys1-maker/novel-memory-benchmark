@@ -118,4 +118,4 @@ Of 614 different answers the key decided 413 and the list of known answers (`key
 * `messages/`: exactly what the reader saw.
 * `runs.tsv`: digests of messages, answers and marks.
 
-The readings were made with a private kit that also contains the hidden book. Its files for `archive` and `railway` are byte-identical to the published ones.
+The readings were made with a private kit that also contains the private book `baths`. Its files for `archive` and `railway` are byte-identical to the published ones.

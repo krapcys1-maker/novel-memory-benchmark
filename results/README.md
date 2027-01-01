@@ -39,7 +39,7 @@ Every miss, "not known" included, was opened and followed back: was the deciding
 The lines between the steps are not sharp, and each book was sorted by another helper, so read the table for the large differences only. Labels in brackets can be looked up in `answers.tsv`, `messages/` and `key/`.
 
 * **The question uses other words than the story.** In `hotel` the order is "if anything burns, you beat the brass gong"; the question asks for the alarm in case of fire (Q46). Word search misses it. Mem0 and Hindsight wrote down what the gong is for and were right. They also put names where the story says only "he" or "she" (`hotel` Q47, `press` Q57).
-* **Two names for one thing.** 28 questions of the hidden book, four builds of Mem0 and Hindsight, so 112 cases. The change was somewhere in the store in 109 of them, in at least 22 of these distorted or without its link to the thing. It was among the shown items in 28, and 27 of those were answered rightly. When the stored sentence also held an ordinary word for the thing, it was shown in 10 of 11 cases, otherwise in 18 of 98.
+* **Two names for one thing.** 28 questions of `baths`, four builds of Mem0 and Hindsight, so 112 cases. The change was somewhere in the store in 109 of them, in at least 22 of these distorted or without its link to the thing. It was among the shown items in 28, and 27 of those were answered rightly. When the stored sentence also held an ordinary word for the thing, it was shown in 10 of 11 cases, otherwise in 18 of 98.
 * **Small facts are not in the store.** In `press`, 34 of the 61 misses of Mem0 and Hindsight are facts that we could not find in the store with several search words, such as who taught Jo to swim (Q42). Two builds of the same memory lose different facts. Word search keeps every paragraph and cannot lose any.
 * **The sign that something is old gets lost.** Somebody names a deposit of twelve pounds from last year's slip (`press` Q50). The stored sentence keeps the twelve pounds and today's date, but not always the slip, and then looks newer than the true nine.
 * **Large pieces leave room for fewer.** Our search by meaning uses pieces of about 200 words, so only seven or eight fit. In 16 of its 18 misses in `hotel` the right piece had rank 8 to 18, just below the cut. This is one plain setting, not the best such a search can do. The same holds for the mix, which is therefore not "word search plus something".
@@ -93,10 +93,10 @@ The rules for judges were made clearer after a first try on the same answers, an
 
 ## Files
 
-* `states.tsv`: the state of every question, for every memory, book and reading. `python rank.py table results/states.tsv` makes the table again. For the hidden book the labels stand without the questions.
+* `states.tsv`: the state of every question, for every memory, book and reading. `python rank.py table results/states.tsv` makes the table again. For `baths` the labels stand without the questions.
 * `answers.tsv`: for the two public books every answer, what the program said, what each judge said and the final state.
 * `messages/`: for the two public books exactly what the reader saw. With these files another reader can be tried without building a memory.
-* `runs.tsv`: digests of messages, answers and marks of all readings, also of the hidden book.
+* `runs.tsv`: digests of messages, answers and marks of all readings, also of `baths`.
 
 ## Limits of this table
 

@@ -1,5 +1,18 @@
 # Reproducing results across kit versions
 
+## 1.5.0 · 1 January 2027
+
+Results of a sixth book, which stays private. [What it asks, how it was tested and what came out](../results/hidden-book/README.md).
+
+* The public books, questions, keys, known answers, passages and the programs that measure are byte-identical to 1.4.0, so the kit digest stays the same and readings of both versions may be compared.
+* The table on the front page now counts six books. The six memories have a lower mean than in 1.4.0, because each of them scores lower on the new book than on the five before. The results of those five are unchanged. `python rank.py table results/five-books-four-builds.tsv` prints the table of 1.4.0.
+
+For the last checkout before the sixth book, run the following in a full clone.
+
+```sh
+git worktree add --detach ../novel-five-books 5cd5e58f3c215af2a286f8acdbc3981dafe7a27f
+```
+
 ## 1.4.0 · 31 December 2026
 
 A third and a fourth build of Mem0 and of Hindsight in all five books. [Every build, and what the order of the two depends on](../results/four-builds/README.md).
@@ -81,6 +94,6 @@ Use the `kit` field in `run.json`. It is the SHA-256 digest of `files.json`, pri
 | [Last before the correction](https://github.com/krapcys1-maker/novel-memory-benchmark/tree/04f44e7ed7ea671fc92b0d7e7b6a659dcc8d297b) | `0f2759b3f656bee84965523d8a032f74974e76fe8433ab927403333e5ee4a88c` |
 | 1.1.0 | `9df187bf7a52cbb0f9b68df0add9f07e7bb685735fc817645ed07ca24bb7076b` |
 | 1.2.0 | `ad57a755a96d0402ff863615b782c9a51ea2e00193d9fde99b794baddff8d446` |
-| 1.3.0 and 1.4.0 | `b5740dede7987eb0bc40d16515a9b3cc2c488864f86ef2bd212a554d90a52fcd` |
+| 1.3.0, 1.4.0 and 1.5.0 | `b5740dede7987eb0bc40d16515a9b3cc2c488864f86ef2bd212a554d90a52fcd` |
 
 Keep separate output and judging directories for each kit. Finish existing readings with the matching checkout. New tables from `rank.py add` carry the kit digest on every row. The command rejects a different kit or a table with no digest. `rank.py table` still reads the original eight-column format, which cannot establish the input version by itself. Use a fresh table for [new comparisons](ADD-YOUR-MEMORY.md).

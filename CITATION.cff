@@ -4,8 +4,8 @@ message: If you use this benchmark or its texts, please cite it.
 type: dataset
 authors:
   - alias: krapcys1-maker
-date-released: 2026-12-31
-version: 1.4.0
+date-released: 2027-01-01
+version: 1.5.0
 url: https://github.com/krapcys1-maker/novel-memory-benchmark
 license:
   - MIT

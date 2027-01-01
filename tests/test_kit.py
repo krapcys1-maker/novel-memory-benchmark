@@ -155,7 +155,7 @@ class Kit(unittest.TestCase):
         def text(name): return (K / name).read_text(encoding="utf8")
         five = made("table", "five-books.tsv")
         four = made("table", "five-books-four-builds.tsv")
-        for name, table in (("README.md", four), ("results/README.md", made("table", "states.tsv"))):
+        for name, table in (("README.md", made("table", "six-books.tsv")), ("results/README.md", made("table", "states.tsv"))):
             shown = text(name).split("<!-- TABLE -->"); self.assertEqual(len(shown), 3, name); self.assertGreater(len(table), 6)
             self.assertEqual([l for l in shown[1].splitlines() if l.startswith("|")], table, name)
         self.assertIn("\n".join(four), text("results/four-builds/README.md"))
@@ -171,6 +171,14 @@ class Kit(unittest.TestCase):
         more = rows("four-builds/states.tsv")
         self.assertEqual({(r.split("\t")[0], r.split("\t")[3]) for r in more[1:]}, {(e, n) for e in ("Mem0", "Hindsight") for n in "34"})
         self.assertEqual(rows("five-books-four-builds.tsv"), rows("five-books.tsv") + more[1:])
+
+    def test_the_sixth_book(self):
+        if not (K / "results/hidden-book/states.tsv").exists(): self.skipTest("no results in this copy")
+        def rows(name): return (K / "results" / name).read_text(encoding="utf8").splitlines()
+        hidden = rows("hidden-book/states.tsv"); self.assertEqual(rows("six-books.tsv"), rows("five-books-four-builds.tsv") + hidden[1:]); self.assertEqual({r.split("\t")[1] for r in hidden[1:]}, {"hidden"})
+        page = (K / "results/hidden-book/README.md").read_text(encoding="utf8"); s = K / "results/hidden-book/states.tsv"
+        for line in (go("rank.py", "table", s) + go("rank.py", "kinds", s) + go("builds.py", s).split("| Pair |")[0] + go("builds.py", s, "Hindsight", "Mem0", "Word search")).splitlines():
+            if line.startswith("|"): self.assertIn(line, page)
 
     def test_every_build_is_shown_with_its_range(self):
         if not (K / "results/four-builds/README.md").exists(): self.skipTest("no results in this copy")

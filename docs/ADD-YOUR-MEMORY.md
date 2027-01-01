@@ -58,4 +58,4 @@ Keep the reader and judges fixed across entries. The first published table, of 2
 
 ## Send a result
 
-Open an issue or a pull request with: your plug-in or a link to it, `run.json`, the marks (`marks.json`) of two readings for each public book, the reader and its own test, and the judges. For the hidden book the memory has to be run by the maintainer; that works today for programs that need nothing but Python's standard library ([isolated](ISOLATED.md)), others by agreement.
+Open an issue or a pull request with: your plug-in or a link to it, `run.json`, the marks (`marks.json`) of two readings for each public book, the reader and its own test, and the judges. For the two private books the memory has to be run by the maintainer; that works today for programs that need nothing but Python's standard library ([isolated](ISOLATED.md)), others by agreement.
