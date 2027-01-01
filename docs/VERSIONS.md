@@ -6,6 +6,7 @@ The engine of the author of this benchmark, AME Plain, is in the table. The owne
 
 * The public books, questions, keys, known answers, passages and the programs that measure are byte-identical to 1.5.0, so the kit digest stays the same and readings of both versions may be compared.
 * No score or range of another memory changed. The last three memories moved from places 4, 5 and 6 to 5, 6 and 7. `python rank.py table results/six-books.tsv` prints the table of 1.5.0.
+* `rank.py` and `builds.py` now add fractions in the same way under every Python. Before, the end of one range could be rounded to 48 or to 49, depending on the version. The tables published before come out unchanged.
 * The front page named an older file as the source of its table and spoke of five novels. Both are corrected.
 
 For the last checkout without this entry, run the following in a full clone.

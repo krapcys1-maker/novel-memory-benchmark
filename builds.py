@@ -12,6 +12,7 @@ Then comes, for each pair of entries, the difference of the means over the books
 "includes zero" means: these questions and builds do not show which of the two is better. Four builds are few, so the second range is rough, and more so at its ends.
 """
 import random, sys
+from math import fsum      # sum() adds fractions another way from Python 3.12 on, which can move a rounded number
 from rank import APART, load
 DRAWS, SEED = 10000, 20261230
 
@@ -30,7 +31,7 @@ def ranges(marks, entries, again):
     rnd = random.Random(SEED); own = {(e, b): random.Random(f"{SEED} {e} {b}") for e in entries for b in books}      # so a pair keeps its range whatever other entries are named
     labels = {b: sorted({l for e in entries for r in marks[e][b].values() for l in r}) for b in books}
     row = {e: {b: [[int(r[l]) for l in labels[b]] for _, r in sorted(marks[e][b].items())] for b in books} for e in entries}; pairs = [(e, f) for i, e in enumerate(entries) for f in entries[i + 1:]]; drawn = {p: [] for p in pairs}
-    mean = {e: 100 * sum(sum(map(sum, row[e][b])) / (len(row[e][b]) * len(labels[b])) for b in books) / len(books) for e in entries}
+    mean = {e: 100 * fsum(sum(map(sum, row[e][b])) / (len(row[e][b]) * len(labels[b])) for b in books) / len(books) for e in entries}
     for _ in range(DRAWS):
         m = dict.fromkeys(entries, 0)
         for b in books:
@@ -51,8 +52,8 @@ def main(path, *only):
     size = {b: len(next(iter(next(iter(marks.values()))[b].values()))) for b in books}; print("| Memory | reading | mean of the books | " + " | ".join(f"{b}, of {size[b]}" for b in books) + " |\n|---|---:|---:|" + "---:|" * len(books))
     for e, m in marks.items():
         for r in sorted(m[books[0]], key=lambda x: (len(x), x)):
-            g = [sum(m[b][r].values()) for b in books]; score.setdefault(e, []).append(100 * sum(a / size[b] for a, b in zip(g, books)) / len(books)); print(f"| {e} | {r} | {score[e][-1]:.1f} % | " + " | ".join(map(str, g)) + " |")
-    entries = sorted(score, key=lambda e: -sum(score[e]) / len(score[e])); one, two = ranges(marks, entries, False), ranges(marks, entries, True); f = lambda x: f"{x[0]:+.1f}, {x[1]:+.1f} to {x[2]:+.1f}"
+            g = [sum(m[b][r].values()) for b in books]; score.setdefault(e, []).append(100 * fsum(a / size[b] for a, b in zip(g, books)) / len(books)); print(f"| {e} | {r} | {score[e][-1]:.1f} % | " + " | ".join(map(str, g)) + " |")
+    entries = sorted(score, key=lambda e: -fsum(score[e]) / len(score[e])); one, two = ranges(marks, entries, False), ranges(marks, entries, True); f = lambda x: f"{x[0]:+.1f}, {x[1]:+.1f} to {x[2]:+.1f}"
     print("\n| Pair | questions drawn again | questions and builds drawn again | |\n|---|---:|---:|---|")
     for p in one: print(f"| {p[0]} and {p[1]} | {f(one[p])} | {f(two[p])} | {'includes zero' if round(two[p][1], 1) <= 0 <= round(two[p][2], 1) else 'does not include zero'} |")
 

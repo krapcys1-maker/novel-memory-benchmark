@@ -8,6 +8,7 @@ STATES.tsv has one line per entry, book, reading and question. New tables includ
 Place = 1 + how many entries are clearly better. Clearly better means: the questions of each book are drawn again 10,000 times, and at least 97.5 of 100 draws must give the same sign for the difference of the mean over the books.
 Two entries with different places need not differ clearly from each other; the last line of the output names every clear difference. Questions about one book share people and events, so the ranges may be too narrow; they do not cover other books, other builds of a memory or another reader. Entries whose name starts with "(" are limits, not competitors, and get no place."""
 import collections, csv, random, re, sys
+from math import fsum      # sum() adds fractions another way from Python 3.12 on, which can move a rounded number
 from pathlib import Path
 HEAD = ["entry", "book", "edition", "reading", "answers", "label", "kind", "state"]; STATES = {"good", "stale", "wrong", "refusal", "unreadable"}; APART = ("not in the book", "kept apart (disputed)"); SIZE = {"hotel": 52, "press": 62, "baths": 62, "archive": 75, "railway": 75}      # questions of each book
 VERSIONED = HEAD + ["kit"]
@@ -69,12 +70,12 @@ def table(path, only=(), draws=10000):
     entries = list(dict.fromkeys(r["entry"] for r in rows)); books = sorted({r["book"] for r in rows}); good = collections.defaultdict(list); kind = {}
     for r in rows: good[r["entry"], r["book"], r["label"]].append(r["state"] == "good"); kind[r["book"], r["label"]] = r["kind"]
     def labels(book, want): return sorted(l for (b, l), k in kind.items() if b == book and want(k))
-    def share(e, b, ls): return sum(sum(good[e, b, l]) / len(good[e, b, l]) for l in ls)
+    def share(e, b, ls): return fsum(sum(good[e, b, l]) / len(good[e, b, l]) for l in ls)
     settled = {b: labels(b, lambda k: k not in APART) for b in books}; whole = [e for e in entries if all((e, b, l) in good for b in books for l in settled[b])]; missing = [e for e in entries if e not in whole]
-    mean = {e: sum(share(e, b, settled[b]) / len(settled[b]) for b in books) / len(books) for e in whole}; running = [e for e in whole if not e.startswith("(")]; rnd = random.Random(20261229); wins = collections.Counter()
+    mean = {e: fsum(share(e, b, settled[b]) / len(settled[b]) for b in books) / len(books) for e in whole}; running = [e for e in whole if not e.startswith("(")]; rnd = random.Random(20261229); wins = collections.Counter()
     value = {(e, b): [sum(good[e, b, l]) / len(good[e, b, l]) for l in settled[b]] for e in running for b in books}; spread = collections.defaultdict(list)
     for _ in range(draws):
-        pick = {b: rnd.choices(range(len(settled[b])), k=len(settled[b])) for b in books}; score = {e: sum(sum(value[e, b][i] for i in pick[b]) / len(pick[b]) for b in books) / len(books) for e in running}
+        pick = {b: rnd.choices(range(len(settled[b])), k=len(settled[b])) for b in books}; score = {e: fsum(fsum(value[e, b][i] for i in pick[b]) / len(pick[b]) for b in books) / len(books) for e in running}
         for e in running: spread[e].append(score[e])
         for e in running:
             for f in running: wins[e, f] += score[e] > score[f] + 1e-12
@@ -83,7 +84,7 @@ def table(path, only=(), draws=10000):
     print("| Place | Memory | Right, mean of the books | 95 of 100 | " + " | ".join(f"{b}, of {len(settled[b])}" for b in books) + " | " + " | ".join(f"{n}, of {sum(len(labels(b, w)) for b in books)}" for n, w in groups) + " |"); print("|---:|---|---:|---:|" + "---:|" * (len(books) + len(groups)))
     f1 = lambda x: f"{x:.1f}".removesuffix(".0")
     for e in sorted(whole, key=lambda e: -mean[e]):
-        s = sorted(spread[e]); print(f"| {place.get(e, '')} | {e} | {100 * mean[e]:.0f} % | " + (f"{100 * s[int(.025 * draws)]:.0f} to {100 * s[int(.975 * draws) - 1]:.0f}" if s else "") + " | " + " | ".join(f1(share(e, b, settled[b])) for b in books) + " | " + " | ".join(f1(sum(share(e, b, labels(b, w)) for b in books)) for _, w in groups) + " |")
+        s = sorted(spread[e]); print(f"| {place.get(e, '')} | {e} | {100 * mean[e]:.0f} % | " + (f"{100 * s[int(.025 * draws)]:.0f} to {100 * s[int(.975 * draws) - 1]:.0f}" if s else "") + " | " + " | ".join(f1(share(e, b, settled[b])) for b in books) + " | " + " | ".join(f1(fsum(share(e, b, labels(b, w)) for b in books)) for _, w in groups) + " |")
     for e in missing: print(f"\n{e}: not in every book, therefore without a place; name the books it has: rank.py table {path} " + " ".join(b for b in books if (e, b, settled[b][0]) in good))
     print("\nClearly better: " + ("; ".join(f"{e} than {', '.join(f for f in running if better[e, f])}" for e in running if any(better[e, f] for f in running)) or "none"))
 
