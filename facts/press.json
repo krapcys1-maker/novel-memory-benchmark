@@ -1,0 +1,3843 @@
+{
+ "format": "novel-facts-v1",
+ "book": "press",
+ "last_day": "2025-11-02",
+ "questions": {
+  "Q01": {
+   "facts": [
+    "F01"
+   ],
+   "answer": "in the wash bay",
+   "day": null
+  },
+  "Q02": {
+   "facts": [
+    "F02"
+   ],
+   "answer": "seven",
+   "day": null
+  },
+  "Q03": {
+   "facts": [
+    "F03"
+   ],
+   "answer": "Anita Ghosh",
+   "day": null
+  },
+  "Q04": {
+   "facts": [
+    "F04"
+   ],
+   "answer": "three in the afternoon",
+   "day": null
+  },
+  "Q05": {
+   "facts": [
+    "F05"
+   ],
+   "answer": "beech",
+   "day": null
+  },
+  "Q06": {
+   "facts": [
+    "F06"
+   ],
+   "answer": "Rafi Bell",
+   "day": null
+  },
+  "Q07": {
+   "facts": [
+    "F07"
+   ],
+   "answer": "June Rose",
+   "day": null
+  },
+  "Q08": {
+   "facts": [
+    "F08"
+   ],
+   "answer": "in the lean-to",
+   "day": null
+  },
+  "Q10": {
+   "facts": [
+    "F09"
+   ],
+   "answer": "The Turn",
+   "day": null
+  },
+  "Q11": {
+   "facts": [
+    "F10"
+   ],
+   "answer": "Tuesday",
+   "day": null
+  },
+  "Q12": {
+   "facts": [
+    "F11"
+   ],
+   "answer": "under the covered walk",
+   "day": null
+  },
+  "Q13": {
+   "facts": [
+    "F12"
+   ],
+   "answer": "in Hull",
+   "day": null
+  },
+  "Q16": {
+   "facts": [
+    "F13"
+   ],
+   "answer": "Waste nothing",
+   "day": null
+  },
+  "Q17": {
+   "facts": [
+    "F14"
+   ],
+   "answer": "Mary Fenn",
+   "day": null
+  },
+  "Q18": {
+   "facts": [
+    "F15"
+   ],
+   "answer": "Small Fry",
+   "day": null
+  },
+  "Q19": {
+   "facts": [
+    "F16"
+   ],
+   "answer": "six",
+   "day": null
+  },
+  "Q20": {
+   "facts": [
+    "F17"
+   ],
+   "answer": "Bea King",
+   "day": null
+  },
+  "Q21": {
+   "facts": [
+    "F18"
+   ],
+   "answer": "Thursday",
+   "day": null
+  },
+  "Q22": {
+   "facts": [
+    "F19"
+   ],
+   "answer": "to the rowing club",
+   "day": null
+  },
+  "Q23": {
+   "facts": [
+    "F20"
+   ],
+   "answer": "Chalk",
+   "day": null
+  },
+  "Q26": {
+   "facts": [
+    "F21"
+   ],
+   "answer": "to the youth club",
+   "day": null
+  },
+  "Q27": {
+   "facts": [
+    "F22"
+   ],
+   "answer": "Cross Grain",
+   "day": null
+  },
+  "Q28": {
+   "facts": [
+    "F23"
+   ],
+   "answer": "seven in the evening",
+   "day": null
+  },
+  "Q29": {
+   "facts": [
+    "F24"
+   ],
+   "answer": "in the stable",
+   "day": null
+  },
+  "Q30": {
+   "facts": [
+    "F25"
+   ],
+   "answer": "Wes Oakes",
+   "day": null
+  },
+  "Q31": {
+   "facts": [
+    "F26"
+   ],
+   "answer": "eleven pounds",
+   "day": null
+  },
+  "Q33": {
+   "facts": [
+    "F27"
+   ],
+   "answer": "three",
+   "day": null
+  },
+  "Q34": {
+   "facts": [
+    "F28"
+   ],
+   "answer": "two pounds",
+   "day": null
+  },
+  "Q35": {
+   "facts": [
+    "F29"
+   ],
+   "answer": "five pounds",
+   "day": null
+  },
+  "Q36": {
+   "facts": [
+    "F30"
+   ],
+   "answer": "canvas",
+   "day": null
+  },
+  "Q37": {
+   "facts": [
+    "F31"
+   ],
+   "answer": "Sunday",
+   "day": null
+  },
+  "Q38": {
+   "facts": [
+    "F32"
+   ],
+   "answer": "The Low Shelf",
+   "day": null
+  },
+  "Q40": {
+   "facts": [
+    "F33"
+   ],
+   "answer": "Little Harbour",
+   "day": null
+  },
+  "Q41": {
+   "facts": [
+    "F34"
+   ],
+   "answer": "violet",
+   "day": null
+  },
+  "Q42": {
+   "facts": [
+    "F35"
+   ],
+   "answer": "Iris Moss",
+   "day": null
+  },
+  "Q43": {
+   "facts": [
+    "F36"
+   ],
+   "answer": "in the former stable",
+   "day": null
+  },
+  "Q44": {
+   "facts": [
+    "F37"
+   ],
+   "answer": "in the office",
+   "day": null
+  },
+  "Q45": {
+   "facts": [
+    "F38"
+   ],
+   "answer": "Friday",
+   "day": null
+  },
+  "Q46": {
+   "facts": [
+    "F39"
+   ],
+   "answer": "cotton tape",
+   "day": null
+  },
+  "Q47": {
+   "facts": [
+    "F40"
+   ],
+   "answer": "Sol Dyer",
+   "day": null
+  },
+  "Q49": {
+   "facts": [
+    "F41"
+   ],
+   "answer": "a bedspread",
+   "day": null
+  },
+  "Q50": {
+   "facts": [
+    "F42"
+   ],
+   "answer": "nine pounds",
+   "day": null
+  },
+  "Q52": {
+   "facts": [
+    "F43"
+   ],
+   "answer": "Monday",
+   "day": null
+  },
+  "Q53": {
+   "facts": [
+    "F44"
+   ],
+   "answer": "the accordion",
+   "day": null
+  },
+  "Q54": {
+   "facts": [
+    "F45"
+   ],
+   "answer": "Rather Late",
+   "day": null
+  },
+  "Q56": {
+   "facts": [
+    "F46"
+   ],
+   "answer": "Nell Farrow",
+   "day": null
+  },
+  "Q57": {
+   "facts": [
+    "F47"
+   ],
+   "answer": "in York",
+   "day": null
+  },
+  "Q58": {
+   "facts": [
+    "F48"
+   ],
+   "answer": "a domino",
+   "day": null
+  },
+  "Q59": {
+   "facts": [
+    "F49"
+   ],
+   "answer": "eight",
+   "day": null
+  },
+  "Q60": {
+   "facts": [
+    "F50"
+   ],
+   "answer": "orange",
+   "day": null
+  }
+ },
+ "facts": [
+  {
+   "id": "F01",
+   "ask": "Where does the press leave the house bicycle between trips?",
+   "questions": [
+    "Q01"
+   ],
+   "event": false,
+   "now": "in the wash bay",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 72,
+     "said": "2025-02-01",
+     "speaker": "Wes Oakes",
+     "basis": "one of the house; says what they always do",
+     "value": "under the arch",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We always leave it under the arch when it's in."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 84,
+     "said": "2025-05-01",
+     "speaker": "Sol Dyer",
+     "basis": "put in the stand for it himself",
+     "value": "in the wash bay",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-05-01",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Our bike goes in there between trips from today."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 19,
+     "said": "2025-08-19",
+     "speaker": "narrator",
+     "basis": "saw Jo, who had just put it back",
+     "value": "in the wash bay",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-08-19",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She'd just put the box bike back in its stand in the wash bay."
+    }
+   ],
+   "note": "In the repeat the day is the day on which Jo is seen to have put the bike back in its stand."
+  },
+  {
+   "id": "F02",
+   "ask": "How many of Tern House’s upstairs windows face the river?",
+   "questions": [
+    "Q02"
+   ],
+   "event": false,
+   "now": "seven",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 27,
+     "said": "2025-03-14",
+     "speaker": "narrator",
+     "basis": "drew the house from the Rill landing",
+     "value": "seven",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "There are seven windows upstairs facing the river."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F03",
+   "ask": "Who has the final say on discounts for schools?",
+   "questions": [
+    "Q03"
+   ],
+   "event": false,
+   "now": "Anita Ghosh",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 94,
+     "said": "2025-04-04",
+     "speaker": "Anita Ghosh",
+     "basis": "says it of herself",
+     "value": "Anita Ghosh",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I'm the one who decides what we knock off the bill for a school."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 122,
+     "said": "2025-08-08",
+     "speaker": "Sol Dyer",
+     "basis": "reports what the members decided the day before",
+     "value": "Rafi Bell",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-08-07",
+     "as_of_known": "told",
+     "as_of_words": "the day before",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The members had given Rafi the final say on discounts for schools the day before"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 15,
+     "said": "2025-11-02",
+     "speaker": "Anita Ghosh",
+     "basis": "says it of herself",
+     "value": "Anita Ghosh",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-11-02",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "As of that morning she had the last word on reductions for schools again."
+    }
+   ],
+   "note": "The second value was given the day before the chapter; kept as change, not told late."
+  },
+  {
+   "id": "F04",
+   "ask": "By what time must a parcel reach Tern House to go out on that day’s van?",
+   "questions": [
+    "Q04"
+   ],
+   "event": false,
+   "now": "three in the afternoon",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 91,
+     "said": "2025-03-08",
+     "speaker": "Sol Dyer",
+     "basis": "takes in the parcels at the shop",
+     "value": "two in the afternoon",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Two in the afternoon's the latest we can take a parcel for that day's van."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 90,
+     "said": "2025-05-09",
+     "speaker": "Anita Ghosh",
+     "basis": "moved the deadline herself",
+     "value": "three in the afternoon",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Parcels in by three in the afternoon went out that day."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 21,
+     "paragraph": 101,
+     "said": "2025-08-08",
+     "speaker": "Iris Moss",
+     "basis": "knows by heart the time on her December collection card",
+     "value": "four in the afternoon",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-12",
+     "as_of_known": "told",
+     "as_of_words": "the December collection card",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You've got till four this afternoon to get a parcel in here for today's van."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 101,
+     "said": "2025-08-08",
+     "speaker": "Iris Moss",
+     "basis": "Anita copied out the times from the new card for her",
+     "value": "three in the afternoon",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-08-08",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You've got till three this afternoon to get a parcel in here for today's van."
+    }
+   ],
+   "note": "Chapter 12 does not say on which day Anita moved the deadline; it may be the day of the chapter."
+  },
+  {
+   "id": "F05",
+   "ask": "Which wood does Jo use for the standard picture frames she sells at Tern House?",
+   "questions": [
+    "Q05"
+   ],
+   "event": false,
+   "now": "beech",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 17,
+     "said": "2025-03-14",
+     "speaker": "Jo Reed",
+     "basis": "makes the frames herself",
+     "value": "pine",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The pine ones she made to sell at Tern House all had a lip"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 24,
+     "said": "2025-07-30",
+     "speaker": "Mary Fenn",
+     "basis": "serves in the shop; they sent the pine frames to market",
+     "value": "ash",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Jo had gone over to ash for her whole stock of picture frames."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 46,
+     "said": "2025-10-25",
+     "speaker": "Jo Reed",
+     "basis": "makes the frames herself",
+     "value": "beech",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-10-25",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's beech for all the standard picture frames I sell here from now on."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F06",
+   "ask": "Who looks after complaints about binding jobs at Tern House?",
+   "questions": [
+    "Q06"
+   ],
+   "event": false,
+   "now": "Rafi Bell",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 60,
+     "said": "2025-03-25",
+     "speaker": "Bea King",
+     "basis": "says it of herself",
+     "value": "Bea King",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "If it's the binding you're complaining about, you come to me."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 96,
+     "said": "2025-05-09",
+     "speaker": "Mary Fenn",
+     "basis": "Bea handed the job over to her that morning",
+     "value": "Mary Fenn",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-05-09",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Bea handed the complaints about binding over to me this morning."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 19,
+     "said": "2025-08-08",
+     "speaker": "Nasir Day",
+     "basis": "settled the row that morning and had both sign",
+     "value": "Rafi Bell",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-08-08",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's Rafi's job for good."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F07",
+   "ask": "What is the name of the passenger ferry between Merewick and Rill?",
+   "questions": [
+    "Q07"
+   ],
+   "event": false,
+   "now": "June Rose",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 38,
+     "said": "2025-02-26",
+     "speaker": "Wes Oakes",
+     "basis": "saw the lettering; used to work at the Rill landing",
+     "value": "June Rose",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "you could read the whole of June Rose on the bows of the passenger ferry"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F08",
+   "ask": "Where are the large sheets left to dry overnight?",
+   "questions": [
+    "Q08"
+   ],
+   "event": false,
+   "now": "in the lean-to",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 47,
+     "said": "2025-04-04",
+     "speaker": "Bea King",
+     "basis": "says what they do themselves",
+     "value": "in the workroom",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We take the big sheets up to the workroom to dry overnight."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 96,
+     "said": "2025-06-18",
+     "speaker": "Sol Dyer",
+     "basis": "strung the drying lines there himself",
+     "value": "in the lean-to",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-06-18",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "that was where the big sheets were to dry overnight from now on"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 25,
+     "paragraph": 94,
+     "said": "2025-09-17",
+     "speaker": "Kit Chao",
+     "basis": "went under the lines the week his school sent him there",
+     "value": "in the packing room",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2022",
+     "as_of_known": "estimated",
+     "as_of_words": "three summers ago",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The big sheets dry in the packing room overnight."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 94,
+     "said": "2025-09-17",
+     "speaker": "Kit Chao",
+     "basis": "helped Sol there that morning, under the lines",
+     "value": "in the lean-to",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-09-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The big sheets dry in the lean-to overnight."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F09",
+   "ask": "What is the co-operative's small exhibition room called?",
+   "questions": [
+    "Q10"
+   ],
+   "event": false,
+   "now": "The Turn",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 90,
+     "said": "2025-02-01",
+     "speaker": "words on the door (read by the narrator)",
+     "basis": "read it on the door",
+     "value": "The Pocket",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "THE POCKET, it said on the door"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 18,
+     "said": "2025-05-01",
+     "speaker": "Mary Fenn",
+     "basis": "works there; explains the name to a visitor",
+     "value": "The Lantern",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the little gallery off the shop, rechristened The Lantern"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 23,
+     "said": "2025-07-19",
+     "speaker": "Oona Vale",
+     "basis": "held the sign painter's ladder that morning",
+     "value": "The Turn",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-07-19",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The little gallery off the shop had a new name, The Turn, painted over the door."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F10",
+   "ask": "On which day are photographs taken for the house catalogue each week?",
+   "questions": [
+    "Q11"
+   ],
+   "event": false,
+   "now": "Tuesday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 13,
+     "said": "2025-02-26",
+     "speaker": "Anita Ghosh",
+     "basis": "not told",
+     "value": "Friday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Friday was the day each week when they photographed the work."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 37,
+     "said": "2025-05-29",
+     "speaker": "Sol Dyer",
+     "basis": "one of those who moved it; gives the reason",
+     "value": "Sunday",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "why they'd moved the weekly photographs for the house catalogue to Sundays"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 28,
+     "said": "2025-11-02",
+     "speaker": "Fran Lowe",
+     "basis": "took on the job and put the day in the diary",
+     "value": "Tuesday",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-11-02",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "had moved the weekly sitting to Tuesday"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F11",
+   "ask": "Where does Tern House keep its share of the market tables?",
+   "questions": [
+    "Q12"
+   ],
+   "event": false,
+   "now": "under the covered walk",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 78,
+     "said": "2025-02-09",
+     "speaker": "Jo Reed",
+     "basis": "lives there; says where they keep them",
+     "value": "in the stable",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We keep our half of those on edge in the stable."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 24,
+     "said": "2025-06-07",
+     "speaker": "Wes Oakes",
+     "basis": "lives there; points to the place",
+     "value": "by the fig tree",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-06-07",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "That's where we're keeping our share of the market tables from now on."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 60,
+     "said": "2025-10-25",
+     "speaker": "Kit Chao",
+     "basis": "helped Jo move them at lunchtime",
+     "value": "under the covered walk",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-10-25",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the house's share of the market tables to their new home under the covered walk"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F12",
+   "ask": "Where was Rafi born?",
+   "questions": [
+    "Q13"
+   ],
+   "event": false,
+   "now": "in Hull",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 49,
+     "said": "2025-06-27",
+     "speaker": "Rafi Bell",
+     "basis": "says it of himself",
+     "value": "in Hull",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Hull.\" Rafi pushed his hair up off his forehead."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F13",
+   "ask": "What does the inscription on the yard pump say?",
+   "questions": [
+    "Q16"
+   ],
+   "event": false,
+   "now": "Waste nothing",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 129,
+     "said": "2025-05-29",
+     "speaker": "inscription on the pump (read by the narrator)",
+     "basis": "cleaned the letters and read them",
+     "value": "Waste nothing",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The inscription on the side read WASTE NOTHING."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F14",
+   "ask": "Who keeps the list of volunteers for the press?",
+   "questions": [
+    "Q17"
+   ],
+   "event": false,
+   "now": "Mary Fenn",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 110,
+     "said": "2025-02-26",
+     "speaker": "Sol Dyer",
+     "basis": "says it of himself",
+     "value": "Sol Dyer",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I keep our volunteer list."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 118,
+     "said": "2025-06-18",
+     "speaker": "Mary Fenn",
+     "basis": "took the list over herself",
+     "value": "Mary Fenn",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Mary offered to look in the list of volunteers she'd taken over from Sol."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 82,
+     "said": "2025-10-17",
+     "speaker": "narrator",
+     "basis": "not told",
+     "value": "Mary Fenn",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Mary, who kept the names of all our volunteers"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F15",
+   "ask": "What is the name of the press's cheapest range of cards?",
+   "questions": [
+    "Q18"
+   ],
+   "event": false,
+   "now": "Small Fry",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 40,
+     "said": "2025-05-01",
+     "speaker": "Rafi Bell",
+     "basis": "shows cards from his own sample wallet",
+     "value": "Mackerel",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Mackerel,\" said Rafi on his way to get the milk. \"Cheapest cards we do."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 67,
+     "said": "2025-08-19",
+     "speaker": "Anita Ghosh",
+     "basis": "changed it with the others; corrected the order book",
+     "value": "Shingle",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We've changed the name of that range to Shingle."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 56,
+     "said": "2025-09-06",
+     "speaker": "narrator",
+     "basis": "took part in the vote",
+     "value": "Small Fry",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We'd voted on another change of name for the cheapest cards and Small Fry had won."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F16",
+   "ask": "How many copies of a wedding card does the press give the couple free?",
+   "questions": [
+    "Q19"
+   ],
+   "event": false,
+   "now": "six",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 51,
+     "said": "2025-02-18",
+     "speaker": "narrator",
+     "basis": "watched Mary take a wedding order",
+     "value": "one",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The extra card they ran off for the couple with every wedding order was free"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 109,
+     "said": "2025-06-07",
+     "speaker": "Anita Ghosh",
+     "basis": "they raised the number themselves; tells a customer",
+     "value": "four",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Four wedding cards for the two of you, free, on top of what you order."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 93,
+     "said": "2025-09-27",
+     "speaker": "Dom Seale",
+     "basis": "painted it on the price board himself",
+     "value": "six",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2025-09-23",
+     "as_of_known": "told",
+     "as_of_words": "On his last trip down, on Tuesday",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the new allowance of six free cards for the happy couple on every wedding order"
+    }
+   ],
+   "note": "The first statement says \"the extra card\", so the number one is implied. Tuesday before Saturday 27 September is 23 September."
+  },
+  {
+   "id": "F17",
+   "ask": "Who decides which stalls get a place in the Tern House yard sale?",
+   "questions": [
+    "Q20"
+   ],
+   "event": false,
+   "now": "Bea King",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 86,
+     "said": "2025-02-01",
+     "speaker": "Mary Fenn",
+     "basis": "not told",
+     "value": "Wes Oakes",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Wes picks the stalls for our yard sale"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 92,
+     "said": "2025-04-22",
+     "speaker": "Anita Ghosh",
+     "basis": "says it of herself",
+     "value": "Anita Ghosh",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I've taken over from Wes picking who gets a stall."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 106,
+     "said": "2025-07-30",
+     "speaker": "Fran Lowe",
+     "basis": "sat in and watched the traders vote",
+     "value": "Bea King",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2025-07-28",
+     "as_of_known": "told",
+     "as_of_words": "on Monday night",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "watched the traders vote to put you in charge of picking the stallholders"
+    }
+   ],
+   "note": "Disputed. Bea King (the key): Fran watched the traders vote to put Bea in charge. Anita Ghosh is also arguable: in chapter 10 she took the choice over from Wes; the later vote is by \"the traders\", not the house or its members; only a visitor reports it; Bea does not confirm it; Fran gave her form \"to the chair\", who is not named; nobody says Anita gave the task up; and the book never returns to it. My reading is that the vote holds. Monday before Wednesday 30 July is 28 July."
+  },
+  {
+   "id": "F18",
+   "ask": "On which day do the weekly bills go out to trade customers?",
+   "questions": [
+    "Q21"
+   ],
+   "event": false,
+   "now": "Thursday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 35,
+     "said": "2025-04-04",
+     "speaker": "Anita Ghosh",
+     "basis": "sends them out with the others",
+     "value": "Tuesday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tuesday's when we send the week's invoices out to the trade."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 14,
+     "said": "2025-05-29",
+     "speaker": "Sol Dyer",
+     "basis": "checks the lot before Anita sends it",
+     "value": "Thursday",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Anita sends the trade invoices out on Thursdays now."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 20,
+     "paragraph": 128,
+     "said": "2025-07-30",
+     "speaker": "Mary Fenn",
+     "basis": "read it on the rate card printed in 2023",
+     "value": "Friday",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2023",
+     "as_of_known": "told",
+     "as_of_words": "the rate card they'd printed for the anniversary in 2023",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "there's the day the trade invoices go out. Friday every week."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 128,
+     "said": "2025-07-30",
+     "speaker": "Mary Fenn",
+     "basis": "Anita just checked her note against the office list",
+     "value": "Thursday",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-07-30",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "there's the day the trade invoices go out. Thursday every week."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F19",
+   "ask": "Where are the unsold copies of the town calendar donated?",
+   "questions": [
+    "Q22"
+   ],
+   "event": false,
+   "now": "to the rowing club",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 44,
+     "said": "2025-03-14",
+     "speaker": "Wes Oakes",
+     "basis": "not told",
+     "value": "to the library",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the library, which got all the unsold copies of the town calendar"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 25,
+     "said": "2025-05-17",
+     "speaker": "Mary Fenn",
+     "basis": "one of those who promised them",
+     "value": "to the amateur players",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-05-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We've promised the amateur players all the ones we don't sell from here on."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 53,
+     "said": "2025-10-17",
+     "speaker": "signed agreement (read by Luz Mena)",
+     "basis": "read the signed agreement on the way over",
+     "value": "to the rowing club",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-10-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "All the unsold town calendars go to the rowing club from here on."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F20",
+   "ask": "What name does the press use for its range of pocket notebooks?",
+   "questions": [
+    "Q23"
+   ],
+   "event": false,
+   "now": "Chalk",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 38,
+     "said": "2025-04-22",
+     "speaker": "Rafi Bell",
+     "basis": "shows the band on a packet",
+     "value": "Reed",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Reed was what they called their range of pocket notebooks."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 72,
+     "said": "2025-07-08",
+     "speaker": "narrator",
+     "basis": "made the new wrappers herself",
+     "value": "Ripple",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-07",
+     "as_of_known": "estimated",
+     "as_of_words": "I'd just done the wrappers for Rafi",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "changing the name of the whole range of pocket notebooks to Ripple"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 44,
+     "said": "2025-10-04",
+     "speaker": "Mae Pool",
+     "basis": "helped put the new wrappers on",
+     "value": "Chalk",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-10-04",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Chalk. That's the new name.\""
+    }
+   ],
+   "note": "Chapter 18 says only \"I'd just done the wrappers\": the month is an estimate. In chapter 27 \"a morning\" is taken as the morning of the chapter, because the tape is still on Mae's elbow; the book does not say so outright."
+  },
+  {
+   "id": "F21",
+   "ask": "Where do the offcuts of board go for reuse?",
+   "questions": [
+    "Q26"
+   ],
+   "event": false,
+   "now": "to the youth club",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 114,
+     "said": "2025-05-01",
+     "speaker": "Bea King",
+     "basis": "not told",
+     "value": "to the school",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "All the offcuts of board went to the school to make little easels."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 66,
+     "said": "2025-08-08",
+     "speaker": "Sol Dyer",
+     "basis": "began sending them there himself",
+     "value": "to the youth club",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-08",
+     "as_of_known": "told",
+     "as_of_words": "this week he'd started",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "this week he'd started sending all the board offcuts, greyboard included, to the youth club"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 29,
+     "paragraph": 77,
+     "said": "2025-10-25",
+     "speaker": "Luz Mena",
+     "basis": "goes by what came in when she worked in the craft room",
+     "value": "to the library",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2023",
+     "as_of_known": "told",
+     "as_of_words": "I've been up in cataloguing for two years",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We get all the ends of the greyboard from Tern House at the library."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 77,
+     "said": "2025-10-25",
+     "speaker": "Luz Mena",
+     "basis": "took yesterday's lot over for Sol",
+     "value": "to the youth club",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-10-24",
+     "as_of_known": "told",
+     "as_of_words": "I took yesterday's lot over for Sol",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The youth club gets all the ends of the greyboard from Tern House."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F22",
+   "ask": "What is the little magazine that Tern House sends its members called?",
+   "questions": [
+    "Q27"
+   ],
+   "event": false,
+   "now": "Cross Grain",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 22,
+     "said": "2025-03-08",
+     "speaker": "Mary Fenn",
+     "basis": "offers space in it",
+     "value": "Tideline",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tideline, the little magazine the press sent out to its members"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 62,
+     "said": "2025-07-30",
+     "speaker": "Rafi Bell",
+     "basis": "goes through the pages of the issue",
+     "value": "Cross Grain",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the new name of the members' magazine, Cross Grain, in use from that issue on"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 24,
+     "paragraph": 15,
+     "said": "2025-09-06",
+     "speaker": "Jo Reed",
+     "basis": "has the May number in her hand",
+     "value": "Tideline",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025-05",
+     "as_of_known": "told",
+     "as_of_words": "This was the May number",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tideline. That's what we call the members' magazine."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 15,
+     "said": "2025-09-06",
+     "speaker": "Jo Reed",
+     "basis": "has the latest issue in her hand",
+     "value": "Cross Grain",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-09-06",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Cross Grain. That's what we call the members' magazine."
+    }
+   ],
+   "note": "\"From that issue on\" in chapter 20 gives no date for the issue."
+  },
+  {
+   "id": "F23",
+   "ask": "At what time does the evening drawing group at Tern House start?",
+   "questions": [
+    "Q28"
+   ],
+   "event": false,
+   "now": "seven in the evening",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 90,
+     "said": "2025-02-18",
+     "speaker": "Wes Oakes",
+     "basis": "sits for the circle",
+     "value": "six in the evening",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Come along at six this evening if you like."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 84,
+     "said": "2025-04-12",
+     "speaker": "Bea King",
+     "basis": "goes to the circle; they moved it",
+     "value": "eight in the evening",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They'd put the start of the evening drawing circle at the house back to eight."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 100,
+     "said": "2025-06-18",
+     "speaker": "Iris Moss",
+     "basis": "teaches the circle; agreed the time with them",
+     "value": "seven in the evening",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We agreed on a seven o'clock start in the evening, for every session"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F24",
+   "ask": "Where does Tern House keep the aprons for children?",
+   "questions": [
+    "Q29"
+   ],
+   "event": false,
+   "now": "in the stable",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 20,
+     "said": "2025-02-01",
+     "speaker": "narrator",
+     "basis": "saw Bea fish one out",
+     "value": "under the settle",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "one of the short pinnies they kept under the settle for the children"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 78,
+     "said": "2025-05-01",
+     "speaker": "Jo Reed",
+     "basis": "moved them herself that morning",
+     "value": "in the stable",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-05-01",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Jo had moved the children's pinnies out to the stable that morning."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 19,
+     "paragraph": 117,
+     "said": "2025-07-19",
+     "speaker": "Mae Pool",
+     "basis": "fetched them there until she gave up teaching",
+     "value": "on the window seat in the shop",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-12",
+     "as_of_known": "told",
+     "as_of_words": "right up to Christmas, when I gave up teaching",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The short aprons for the children lived on the window seat in the shop"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 117,
+     "said": "2025-07-19",
+     "speaker": "Mae Pool",
+     "basis": "helped Jo hang them up that morning",
+     "value": "in the stable",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-07-19",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She'd helped Jo hang up the children's aprons in the stable that morning."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F25",
+   "ask": "Who chooses the pictures for the shop window?",
+   "questions": [
+    "Q30"
+   ],
+   "event": false,
+   "now": "Wes Oakes",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 27,
+     "said": "2025-02-26",
+     "speaker": "Mary Fenn",
+     "basis": "says it of herself",
+     "value": "Mary Fenn",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I choose all the pictures for that window."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 102,
+     "said": "2025-06-07",
+     "speaker": "Wes Oakes",
+     "basis": "Mary handed the choice to him",
+     "value": "Wes Oakes",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Mary had handed the choice of pictures for the shop window over to him for good"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 28,
+     "paragraph": 28,
+     "said": "2025-10-17",
+     "speaker": "Fran Lowe",
+     "basis": "read it on the sheet for the 2023 arts trail",
+     "value": "Rafi Bell",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2023",
+     "as_of_known": "told",
+     "as_of_words": "for the arts trail in 2023",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Give Rafi one of the long ones. He picks the pictures for the shop window."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 28,
+     "said": "2025-10-17",
+     "speaker": "Fran Lowe",
+     "basis": "tried him with her pictures that morning",
+     "value": "Wes Oakes",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-10-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Give Wes one of the long ones. He picks the pictures for the shop window."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F26",
+   "ask": "What does it cost to hire the proof press for an evening?",
+   "questions": [
+    "Q31"
+   ],
+   "event": false,
+   "now": "eleven pounds",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 114,
+     "said": "2025-02-26",
+     "speaker": "Anita Ghosh",
+     "basis": "not told",
+     "value": "six pounds",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Six pounds to hire the little proof press for an evening"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 90,
+     "said": "2025-05-17",
+     "speaker": "Rafi Bell",
+     "basis": "they raised the price themselves",
+     "value": "fifteen pounds",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Fifteen pounds for the proof press for an evening."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 19,
+     "said": "2025-07-08",
+     "speaker": "Den Brown",
+     "basis": "holds the first ticket at the new price",
+     "value": "eleven pounds",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Eleven quid a night for anybody."
+    }
+   ],
+   "note": "Den holds the first ticket issued at the new price; the day of issue is not given."
+  },
+  {
+   "id": "F27",
+   "ask": "How many copies of each poster does Tern House save for its own collection?",
+   "questions": [
+    "Q33"
+   ],
+   "event": false,
+   "now": "three",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 23,
+     "said": "2025-04-12",
+     "speaker": "Wes Oakes",
+     "basis": "not told",
+     "value": "two",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Two of every poster they printed went into the house collection"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 108,
+     "said": "2025-07-19",
+     "speaker": "Anita Ghosh",
+     "basis": "reports the vote; bought a chest for them",
+     "value": "three",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-07-18",
+     "as_of_known": "told",
+     "as_of_words": "the night before",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The members had voted the night before to keep three copies of every poster for the house archive."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 30,
+     "paragraph": 68,
+     "said": "2025-11-02",
+     "speaker": "Dom Seale",
+     "basis": "lettered a copy of the house rules on a course",
+     "value": "five",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-01",
+     "as_of_known": "estimated",
+     "as_of_words": "the winter before last",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They keep five of every poster they print for their own collection."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 68,
+     "said": "2025-11-02",
+     "speaker": "Dom Seale",
+     "basis": "helped Anita put the latest batch away that morning",
+     "value": "three",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-11-02",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They keep three of every poster they print for their own collection."
+    }
+   ],
+   "note": "The vote was the night before the chapter; kept as change. In the late remark \"the winter before last\" is the winter of 2023-24."
+  },
+  {
+   "id": "F28",
+   "ask": "How much did Nessa pay for her folding ruler?",
+   "questions": [
+    "Q34"
+   ],
+   "event": true,
+   "now": "two pounds",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 83,
+     "said": "2025-04-22",
+     "speaker": "narrator",
+     "basis": "bought it herself",
+     "value": "two pounds",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I'd paid two pounds for that rule at the market"
+    }
+   ],
+   "note": "A single past event without a date."
+  },
+  {
+   "id": "F29",
+   "ask": "What is the charge for a replacement membership card?",
+   "questions": [
+    "Q35"
+   ],
+   "event": false,
+   "now": "five pounds",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 24,
+     "said": "2025-02-09",
+     "speaker": "Anita Ghosh",
+     "basis": "not told",
+     "value": "one pound",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "was a small price for a replacement membership card"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 25,
+     "said": "2025-05-09",
+     "speaker": "Rafi Bell",
+     "basis": "knows what the last members' meeting decided",
+     "value": "five pounds",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2025",
+     "as_of_known": "estimated",
+     "as_of_words": "They put it up at the last members' meeting",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's a fiver for a replacement card."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 107,
+     "said": "2025-09-17",
+     "speaker": "narrator",
+     "basis": "Anita had taken the money from Wes",
+     "value": "five pounds",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She'd had the usual five pounds off Wes for a replacement membership card."
+    }
+   ],
+   "note": "The day of the members' meeting is not given. It lies between 9 February, when the price was a pound, and 9 May 2025."
+  },
+  {
+   "id": "F30",
+   "ask": "What material does the press use for its outdoor banners?",
+   "questions": [
+    "Q36"
+   ],
+   "event": false,
+   "now": "canvas",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 76,
+     "said": "2025-04-04",
+     "speaker": "Sol Dyer",
+     "basis": "says what they do themselves",
+     "value": "calico",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We do all our outdoor banners in calico."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 98,
+     "said": "2025-06-27",
+     "speaker": "Bea King",
+     "basis": "voted on it; irons the cloth",
+     "value": "linen",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They'd gone over to it for all the outdoor banners"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 34,
+     "said": "2025-09-06",
+     "speaker": "Edie Ford",
+     "basis": "signed the new contract; has a sample",
+     "value": "canvas",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They're doing all the outdoor ones on canvas."
+    }
+   ],
+   "note": "Edie does not say when she signed the contract."
+  },
+  {
+   "id": "F31",
+   "ask": "Which day is set aside for the life stories workshop?",
+   "questions": [
+    "Q37"
+   ],
+   "event": false,
+   "now": "Sunday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 94,
+     "said": "2025-03-08",
+     "speaker": "Anita Ghosh",
+     "basis": "invites a visitor to it",
+     "value": "Sunday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Come on a Sunday when we've got the life stories workshop"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 69,
+     "said": "2025-06-27",
+     "speaker": "Wes Oakes",
+     "basis": "helps get the table through for it",
+     "value": "Saturday",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The life stories workshop had changed to Saturday"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 23,
+     "said": "2025-10-04",
+     "speaker": "Mary Fenn",
+     "basis": "did the booking herself",
+     "value": "Sunday",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2025-10-05",
+     "as_of_known": "told",
+     "as_of_words": "starting tomorrow",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The life stories workshop's back on Sundays after church, starting tomorrow."
+    }
+   ],
+   "note": "The last statement is made on Saturday for the next day, so it is a plan; nothing later contradicts it."
+  },
+  {
+   "id": "F32",
+   "ask": "What is the press's club for new readers called?",
+   "questions": [
+    "Q38"
+   ],
+   "event": false,
+   "now": "The Low Shelf",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 25,
+     "said": "2025-03-25",
+     "speaker": "Anita Ghosh",
+     "basis": "they gave the club its name",
+     "value": "The Harbour",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"The Harbour,\" she repeated very distinctly"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 45,
+     "said": "2025-05-17",
+     "speaker": "Wes Oakes",
+     "basis": "the club is named after his poems",
+     "value": "The Low Shelf",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "had voted to change the name of their club at the press to The Low Shelf"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 22,
+     "paragraph": 47,
+     "said": "2025-08-19",
+     "speaker": "Oona Vale",
+     "basis": "read it on last year's thank-you letter",
+     "value": "The Rookery",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024",
+     "as_of_known": "told",
+     "as_of_words": "at the river dinner last year",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "How about The Rookery?"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 47,
+     "said": "2025-08-19",
+     "speaker": "Oona Vale",
+     "basis": "sat in on the club yesterday and got a badge",
+     "value": "The Low Shelf",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-08-18",
+     "as_of_known": "told",
+     "as_of_words": "I sat in yesterday",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "How about The Low Shelf?"
+    }
+   ],
+   "note": "The speaker in chapter 13 is Wes. \"At the end of their meeting\" gives no date. The Rookery is taken as an earlier name, since a letter from the press used it."
+  },
+  {
+   "id": "F33",
+   "ask": "What is the title of the tune Sol played solo at the summer fair?",
+   "questions": [
+    "Q40"
+   ],
+   "event": true,
+   "now": "Little Harbour",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 91,
+     "said": "2025-07-19",
+     "speaker": "Sol Dyer",
+     "basis": "played it himself",
+     "value": "Little Harbour",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Little Harbour, the tune he'd played on his own at the fair that afternoon"
+    }
+   ],
+   "note": "A single event, on the day of the chapter."
+  },
+  {
+   "id": "F34",
+   "ask": "What colour marks paper that anyone may use for trials?",
+   "questions": [
+    "Q41"
+   ],
+   "event": false,
+   "now": "violet",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 60,
+     "said": "2025-03-14",
+     "speaker": "Rafi Bell",
+     "basis": "shows a marked sheet",
+     "value": "black",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He showed me a black dot in the corner with the wet end of his brush."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 65,
+     "said": "2025-06-27",
+     "speaker": "Mary Fenn",
+     "basis": "stamped the whole pile herself",
+     "value": "violet",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "A spot of violet in the corner meant anybody could have a trial pull on that sheet."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 26,
+     "paragraph": 49,
+     "said": "2025-09-27",
+     "speaker": "Sid Penn",
+     "basis": "read it on the list that came with borrowed stock",
+     "value": "green",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-12",
+     "as_of_known": "estimated",
+     "as_of_words": "at the end of the previous year",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Anybody can have a trial on a sheet with a green spot."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 49,
+     "said": "2025-09-27",
+     "speaker": "Sid Penn",
+     "basis": "Mary showed him what to look for when he arrived",
+     "value": "violet",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-09-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Anybody can have a trial on a sheet with a violet spot."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F35",
+   "ask": "Who, if anyone, taught Jo to swim?",
+   "questions": [
+    "Q42"
+   ],
+   "event": true,
+   "now": "Iris Moss",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 98,
+     "said": "2025-08-08",
+     "speaker": "Jo Reed",
+     "basis": "remembers it herself",
+     "value": "Iris Moss",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She'd had the giggles when Iris taught her to swim, too."
+    }
+   ],
+   "note": "A past event without a date."
+  },
+  {
+   "id": "F36",
+   "ask": "Where is the long paper trimmer kept?",
+   "questions": [
+    "Q43"
+   ],
+   "event": false,
+   "now": "in the former stable",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 76,
+     "said": "2025-02-18",
+     "speaker": "Jo Reed",
+     "basis": "offers to cut labels on it",
+     "value": "in the upstairs workroom",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the long paper trimmer they kept in the upstairs workroom"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 33,
+     "said": "2025-05-17",
+     "speaker": "narrator",
+     "basis": "helped find the place",
+     "value": "in the office",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-05-16",
+     "as_of_known": "told",
+     "as_of_words": "the night before",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We'd found a permanent home for the long trimmer in the office the night before."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 86,
+     "said": "2025-09-06",
+     "speaker": "Sol Dyer",
+     "basis": "bolted it down himself",
+     "value": "in the former stable",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-09-06",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He'd bolted the long paper trimmer to a bench in the old stable"
+    }
+   ],
+   "note": "The office was found the night before the chapter; kept as change. Chapter 24 does not give the day outright: noise is heard from the stable, then Sol comes out and tells it, so same day."
+  },
+  {
+   "id": "F37",
+   "ask": "Where are the finished orders that customers collect in person kept?",
+   "questions": [
+    "Q44"
+   ],
+   "event": false,
+   "now": "in the office",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 77,
+     "said": "2025-03-08",
+     "speaker": "Sol Dyer",
+     "basis": "serves at the counter",
+     "value": "in the shop",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's where we keep the finished orders for people coming in for them."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 34,
+     "said": "2025-05-09",
+     "speaker": "Mary Fenn",
+     "basis": "gave the lockers over to the orders herself",
+     "value": "in the passage lockers",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Mary had turned the lockers in the passage over to orders waiting for people to collect them."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 91,
+     "said": "2025-08-19",
+     "speaker": "Mae Pool",
+     "basis": "carried them there herself that afternoon",
+     "value": "in the office",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-08-19",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She'd emptied the passage lockers for Mary and carried all the orders through to the office."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F38",
+   "ask": "On which day does the press take work from the public for valuation?",
+   "questions": [
+    "Q45"
+   ],
+   "event": false,
+   "now": "Friday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 97,
+     "said": "2025-03-25",
+     "speaker": "Anita Ghosh",
+     "basis": "not told",
+     "value": "Monday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Monday, Anita told them as she came out from behind the desk"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 112,
+     "said": "2025-06-18",
+     "speaker": "Rafi Bell",
+     "basis": "values the frames himself",
+     "value": "Thursday",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They'd changed the day for bringing pictures in for valuation to Thursday."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 59,
+     "said": "2025-09-17",
+     "speaker": "sign at the press (read by Arthur Kells)",
+     "basis": "drove the valuer over; she put the sign up",
+     "value": "Friday",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-09-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Bring your pictures in on Fridays for valuation."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F39",
+   "ask": "What does the house use to tie up orders for the post?",
+   "questions": [
+    "Q46"
+   ],
+   "event": false,
+   "now": "cotton tape",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 14,
+     "said": "2025-04-22",
+     "speaker": "Sol Dyer",
+     "basis": "was winding it off the reel",
+     "value": "hemp string",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The big reel held the hemp string they used for tying up orders to go by post"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 93,
+     "said": "2025-07-08",
+     "speaker": "Bea King",
+     "basis": "ties the parcels; shows one",
+     "value": "cotton tape",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "they'd gone over to the tape for everything they sent by post"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 27,
+     "paragraph": 71,
+     "said": "2025-10-04",
+     "speaker": "Edie Ford",
+     "basis": "looked at a parcel posted four years ago",
+     "value": "raffia",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2021",
+     "as_of_known": "told",
+     "as_of_words": "four years ago",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They tie the orders they send by post with raffia at the house."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 71,
+     "said": "2025-10-04",
+     "speaker": "Edie Ford",
+     "basis": "tied a dozen with Bea before they set off",
+     "value": "cotton tape",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-10-04",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They tie the orders they send by post with cotton tape at the house."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F40",
+   "ask": "Who takes the forms from people booking places on courses at the press?",
+   "questions": [
+    "Q47"
+   ],
+   "event": false,
+   "now": "Sol Dyer",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 60,
+     "said": "2025-02-09",
+     "speaker": "Anita Ghosh",
+     "basis": "says it of herself",
+     "value": "Anita Ghosh",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I take all the course bookings."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 74,
+     "said": "2025-04-22",
+     "speaker": "Sol Dyer",
+     "basis": "Anita handed them to him; holds the forms",
+     "value": "Sol Dyer",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Since Anita had handed over the course bookings to him for good, all the forms came to him"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 18,
+     "paragraph": 38,
+     "said": "2025-07-08",
+     "speaker": "Wes Oakes",
+     "basis": "repeats the directions he gave a pupil in February",
+     "value": "Anita Ghosh",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025-02",
+     "as_of_known": "told",
+     "as_of_words": "I've only had the one pupil, in February",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Take your form to Anita. She takes all the course bookings."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 38,
+     "said": "2025-07-08",
+     "speaker": "Wes Oakes",
+     "basis": "sat beside Sol that morning while he did them",
+     "value": "Sol Dyer",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-07-08",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Take your form to Sol. He takes all the course bookings."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F41",
+   "ask": "What did Wes win in the draw at the rowing club?",
+   "questions": [
+    "Q49"
+   ],
+   "event": true,
+   "now": "a bedspread",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 98,
+     "said": "2025-10-17",
+     "speaker": "Wes Oakes",
+     "basis": "won it himself",
+     "value": "a bedspread",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He'd won it in the draw at the rowing club"
+    }
+   ],
+   "note": "A past event without a date."
+  },
+  {
+   "id": "F42",
+   "ask": "What deposit does the press take on a borrowed screen?",
+   "questions": [
+    "Q50"
+   ],
+   "event": false,
+   "now": "nine pounds",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 89,
+     "said": "2025-02-09",
+     "speaker": "Mary Fenn",
+     "basis": "offers to lend a screen",
+     "value": "four pounds",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We take four quid on a screen and you get the lot back when you bring it in."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 78,
+     "said": "2025-05-29",
+     "speaker": "Anita Ghosh",
+     "basis": "tells a borrower the new deposit",
+     "value": "nine pounds",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-05-29",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "as of that morning the deposit was nine pounds on every silk screen they lent out"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 23,
+     "paragraph": 84,
+     "said": "2025-08-28",
+     "speaker": "Den Brown",
+     "basis": "read it on his daughter's slip from the Christmas course",
+     "value": "twelve pounds",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-12",
+     "as_of_known": "told",
+     "as_of_words": "the slip she kept from the Christmas course",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Twelve pounds, all back when she brings it in."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 84,
+     "said": "2025-08-28",
+     "speaker": "Den Brown",
+     "basis": "read it on the slip Anita gave that morning",
+     "value": "nine pounds",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-08-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Nine pounds, all back when she brings it in."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F43",
+   "ask": "Which day is reserved for people to print without music?",
+   "questions": [
+    "Q52"
+   ],
+   "event": false,
+   "now": "Monday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 96,
+     "said": "2025-02-18",
+     "speaker": "Rafi Bell",
+     "basis": "works there; tells the narrator when to come",
+     "value": "Wednesday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "That's the day for printing without music."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 34,
+     "said": "2025-04-12",
+     "speaker": "Bea King",
+     "basis": "one of those who changed it",
+     "value": "Monday",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-04",
+     "as_of_known": "told",
+     "as_of_words": "that very week",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They'd changed the day for printing without music to Monday that very week"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 17,
+     "paragraph": 105,
+     "said": "2025-06-27",
+     "speaker": "Arthur Kells",
+     "basis": "read it on a booking slip given him in December",
+     "value": "Saturday",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-12",
+     "as_of_known": "told",
+     "as_of_words": "in December when he tuned for the carols",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Saturday's your day for printing without music."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 105,
+     "said": "2025-06-27",
+     "speaker": "Arthur Kells",
+     "basis": "Bea told him on his way in",
+     "value": "Monday",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-06-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I'd come in on Monday if I were you. That's your day for printing without music."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F44",
+   "ask": "Which instrument does Anita play?",
+   "questions": [
+    "Q53"
+   ],
+   "event": false,
+   "now": "the accordion",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 12,
+     "said": "2025-04-12",
+     "speaker": "narrator",
+     "basis": "watched Anita tell the story",
+     "value": "the accordion",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "how she played her accordion when the strap broke in the middle of a polka"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F45",
+   "ask": "What is the name of the boat the household shares?",
+   "questions": [
+    "Q54"
+   ],
+   "event": false,
+   "now": "Rather Late",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 55,
+     "said": "2025-04-12",
+     "speaker": "name on the stern (read by the narrator)",
+     "basis": "read it from the quay",
+     "value": "Linnet",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I could read Linnet on the stern of the little dinghy from where I stood."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 56,
+     "said": "2025-07-19",
+     "speaker": "Wes Oakes",
+     "basis": "took part in the naming that morning",
+     "value": "Rather Late",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-07-19",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We've renamed our dinghy Rather Late, which is exactly what I was."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 111,
+     "said": "2025-09-27",
+     "speaker": "Sol Dyer",
+     "basis": "worked on the boat before breakfast",
+     "value": "Rather Late",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-09-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "That's where I was before breakfast, seeing to the painter on Rather Late."
+    }
+   ],
+   "note": "In the repeat the day is the day on which Sol worked on the boat, before breakfast."
+  },
+  {
+   "id": "F46",
+   "ask": "Who made the brass fish on the river door?",
+   "questions": [
+    "Q56"
+   ],
+   "event": true,
+   "now": "Nell Farrow",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 104,
+     "said": "2025-02-09",
+     "speaker": "Jo Reed",
+     "basis": "Nell was apprenticed to her old boss",
+     "value": "Nell Farrow",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Nell Farrow made it when she was apprenticed to my old boss"
+    }
+   ],
+   "note": "A past event without a date."
+  },
+  {
+   "id": "F47",
+   "ask": "Where did Bea spend her last birthday?",
+   "questions": [
+    "Q57"
+   ],
+   "event": true,
+   "now": "in York",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 79,
+     "said": "2025-09-17",
+     "speaker": "Bea King",
+     "basis": "was there",
+     "value": "in York",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I walked right round the walls in York on my birthday last week"
+    }
+   ],
+   "note": "A single event, in the week before the chapter."
+  },
+  {
+   "id": "F48",
+   "ask": "What did Alf find when the lining of his school bag gave way?",
+   "questions": [
+    "Q58"
+   ],
+   "event": true,
+   "now": "a domino",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 49,
+     "said": "2025-08-28",
+     "speaker": "Jo Reed",
+     "basis": "found the bumps with a torch; Alf's mother",
+     "value": "a domino",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "a double six Alf had found when the lining of his school bag gave way"
+    }
+   ],
+   "note": "A past event without a date. In chapter 7 Alf finds something, not named, in the lining of his winter coat; that is another matter."
+  },
+  {
+   "id": "F49",
+   "ask": "How many sheets of marbled paper are sold in a packet?",
+   "questions": [
+    "Q59"
+   ],
+   "event": false,
+   "now": "eight",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 91,
+     "said": "2025-03-25",
+     "speaker": "Jo Reed",
+     "basis": "advises a customer",
+     "value": "ten",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You get ten in a packet."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 12,
+     "said": "2025-06-07",
+     "speaker": "Rafi Bell",
+     "basis": "they changed the sheets and the price",
+     "value": "eight",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "there were eight in a packet now"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 28,
+     "said": "2025-08-28",
+     "speaker": "Mary Fenn",
+     "basis": "counted the sheets in a packet herself",
+     "value": "eight",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "There were eight. I counted them myself."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F50",
+   "ask": "What colour label goes on tools that stay on the premises?",
+   "questions": [
+    "Q60"
+   ],
+   "event": false,
+   "now": "orange",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 51,
+     "said": "2025-03-14",
+     "speaker": "Bea King",
+     "basis": "puts the labels on with the others",
+     "value": "white",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Bea ran a nail round the edge of the white label on the handle."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 111,
+     "said": "2025-05-29",
+     "speaker": "Sol Dyer",
+     "basis": "they changed it; gives the reason",
+     "value": "blue",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They'd changed to blue on all the tools that had to stay in the building"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 110,
+     "said": "2025-08-28",
+     "speaker": "Sid Penn",
+     "basis": "spent the afternoon putting on the new labels",
+     "value": "orange",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-08-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "orange for everything that had to stay on the premises"
+    }
+   ],
+   "note": null
+  }
+ ]
+}

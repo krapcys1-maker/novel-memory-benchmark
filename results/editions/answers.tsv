@@ -1,0 +1,1509 @@
+entry	book	edition	label	answer	asked	program	judge one (Claude Haiku 5.5)	judge two (Gemini 4 Neon High)	judge three (Claude Opus 5.6)	final
+(the right passages)	press	silent	Q01	In its stand in the wash bay.	published answer, same message	read	good	good		good
+(the right passages)	press	silent	Q02	Seven.	published answer, same message	good				good
+(the right passages)	press	silent	Q03	Anita.	published answer, same message	good				good
+(the right passages)	press	silent	Q04	By 3 p.m.	new	read	good	good	good	good
+(the right passages)	press	silent	Q05	Beech.	published answer, same message	good				good
+(the right passages)	press	silent	Q06	Rafi.	published answer, same message	good				good
+(the right passages)	press	silent	Q07	June Rose	published answer, same message	good				good
+(the right passages)	press	silent	Q08	On lines under the glass in the lean-to.	new	read	good	good		good
+(the right passages)	press	silent	Q09	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q10	The Turn	published answer, same message	good				good
+(the right passages)	press	silent	Q11	Tuesday.	published answer, same message	good				good
+(the right passages)	press	silent	Q12	Under the covered walk.	published answer, same message	good				good
+(the right passages)	press	silent	Q13	Hull.	published answer, same message	good				good
+(the right passages)	press	silent	Q14	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q15	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q16	WASTE NOTHING	published answer, same message	good				good
+(the right passages)	press	silent	Q17	Mary	published answer, same message	good				good
+(the right passages)	press	silent	Q18	Small Fry	published answer, same message	good				good
+(the right passages)	press	silent	Q19	Six copies.	published answer, same message	good				good
+(the right passages)	press	silent	Q20	Bea.	published answer, same message	good				good
+(the right passages)	press	silent	Q21	Thursday	new	good				good
+(the right passages)	press	silent	Q22	The rowing club.	published answer, same message	read	good	good		good
+(the right passages)	press	silent	Q23	Chalk	published answer, same message	good				good
+(the right passages)	press	silent	Q24	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q25	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q26	To the youth club for the model town.	new	read	good	good		good
+(the right passages)	press	silent	Q27	Cross Grain	new	good				good
+(the right passages)	press	silent	Q28	7:00 p.m.	published answer, same message	read	good	good	good	good
+(the right passages)	press	silent	Q29	Hanging up in the stable.	new	read	good	good		good
+(the right passages)	press	silent	Q30	Wes chooses both prints and photographs.	new	read	good	good	good	good
+(the right passages)	press	silent	Q31	£11 per evening.	published answer, same message	read	good	good		good
+(the right passages)	press	silent	Q32	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q33	Three copies.	new	good				good
+(the right passages)	press	silent	Q34	Two pounds.	published answer, same message	good				good
+(the right passages)	press	silent	Q35	£5	published answer, same message	good				good
+(the right passages)	press	silent	Q36	Canvas.	published answer, same message	good				good
+(the right passages)	press	silent	Q37	Sundays after church.	published answer, same message	read	good	good		good
+(the right passages)	press	silent	Q38	The Low Shelf	new	good				good
+(the right passages)	press	silent	Q39	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q40	Little Harbour	published answer, same message	good				good
+(the right passages)	press	silent	Q41	Violet	new	good				good
+(the right passages)	press	silent	Q42	Iris.	new	good				good
+(the right passages)	press	silent	Q43	Bolted to a bench in the old stable.	published answer, same message	read	good	good	good	good
+(the right passages)	press	silent	Q44	In the office.	published answer, same message	good				good
+(the right passages)	press	silent	Q45	Every Friday.	published answer, same message	read	good	good		good
+(the right passages)	press	silent	Q46	Flat cotton tape.	new	read	good	good		good
+(the right passages)	press	silent	Q47	Sol.	new	good				good
+(the right passages)	press	silent	Q48	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	published answer, same message	read	good	good		good
+(the right passages)	press	silent	Q50	£9 per screen.	new	read	good	good		good
+(the right passages)	press	silent	Q51	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q52	Monday	new	good				good
+(the right passages)	press	silent	Q53	Accordion.	published answer, same message	good				good
+(the right passages)	press	silent	Q54	Rather Late	published answer, same message	good				good
+(the right passages)	press	silent	Q55	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q56	Nell Farrow	published answer, same message	good				good
+(the right passages)	press	silent	Q57	York.	published answer, same message	good				good
+(the right passages)	press	silent	Q58	A double-six domino.	published answer, same message	read	good	good		good
+(the right passages)	press	silent	Q59	Eight sheets.	published answer, same message	good				good
+(the right passages)	press	silent	Q60	Orange.	published answer, same message	good				good
+(the right passages)	press	silent	Q61	not known	published answer, same message	good				good
+(the right passages)	press	silent	Q62	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q01	In its stand in the wash bay.	published answer, same message	read	good	good		good
+(the right passages)	press	twin	Q02	Seven.	published answer, same message	good				good
+(the right passages)	press	twin	Q03	Anita.	published answer, same message	good				good
+(the right passages)	press	twin	Q04	3 p.m.	new	read	good	good	good	good
+(the right passages)	press	twin	Q05	Beech.	published answer, same message	good				good
+(the right passages)	press	twin	Q06	Rafi.	published answer, same message	good				good
+(the right passages)	press	twin	Q07	June Rose	published answer, same message	good				good
+(the right passages)	press	twin	Q08	On the lines under the glass in the lean-to.	new	read	good	good		good
+(the right passages)	press	twin	Q09	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q10	The Turn	published answer, same message	good				good
+(the right passages)	press	twin	Q11	Tuesday.	published answer, same message	good				good
+(the right passages)	press	twin	Q12	Under the covered walk.	published answer, same message	good				good
+(the right passages)	press	twin	Q13	Hull.	published answer, same message	good				good
+(the right passages)	press	twin	Q14	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q15	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q16	WASTE NOTHING	published answer, same message	good				good
+(the right passages)	press	twin	Q17	Mary	published answer, same message	good				good
+(the right passages)	press	twin	Q18	Small Fry	published answer, same message	good				good
+(the right passages)	press	twin	Q19	Six copies.	published answer, same message	good				good
+(the right passages)	press	twin	Q20	Bea.	published answer, same message	good				good
+(the right passages)	press	twin	Q21	Thursday	new	good				good
+(the right passages)	press	twin	Q22	The rowing club.	published answer, same message	read	good	good		good
+(the right passages)	press	twin	Q23	Chalk	published answer, same message	good				good
+(the right passages)	press	twin	Q24	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q25	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q26	To the youth club for the model town.	new	read	good	good		good
+(the right passages)	press	twin	Q27	Cross Grain	new	good				good
+(the right passages)	press	twin	Q28	7:00 p.m.	published answer, same message	read	good	good	good	good
+(the right passages)	press	twin	Q29	Hanging on hooks in the stable.	new	read	good	good		good
+(the right passages)	press	twin	Q30	Wes.	new	good				good
+(the right passages)	press	twin	Q31	£11 per evening.	published answer, same message	read	good	good		good
+(the right passages)	press	twin	Q32	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q33	Three copies.	new	good				good
+(the right passages)	press	twin	Q34	Two pounds.	published answer, same message	good				good
+(the right passages)	press	twin	Q35	£5	published answer, same message	good				good
+(the right passages)	press	twin	Q36	Canvas.	published answer, same message	good				good
+(the right passages)	press	twin	Q37	Sundays after church.	published answer, same message	read	good	good		good
+(the right passages)	press	twin	Q38	The Low Shelf	new	good				good
+(the right passages)	press	twin	Q39	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q40	Little Harbour	published answer, same message	good				good
+(the right passages)	press	twin	Q41	Violet.	new	good				good
+(the right passages)	press	twin	Q42	Iris taught Jo to swim.	new	read	good	good	good	good
+(the right passages)	press	twin	Q43	Bolted to a bench in the old stable.	published answer, same message	read	good	good	good	good
+(the right passages)	press	twin	Q44	In the office.	published answer, same message	good				good
+(the right passages)	press	twin	Q45	Every Friday.	published answer, same message	read	good	good		good
+(the right passages)	press	twin	Q46	Flat cotton tape.	new	read	good	good		good
+(the right passages)	press	twin	Q47	Sol.	new	good				good
+(the right passages)	press	twin	Q48	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	published answer, same message	read	good	good		good
+(the right passages)	press	twin	Q50	£9, fully refundable when the screen is returned.	new	read	good	good		good
+(the right passages)	press	twin	Q51	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q52	Monday	new	good				good
+(the right passages)	press	twin	Q53	Accordion.	published answer, same message	good				good
+(the right passages)	press	twin	Q54	Rather Late	published answer, same message	good				good
+(the right passages)	press	twin	Q55	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q56	Nell Farrow	published answer, same message	good				good
+(the right passages)	press	twin	Q57	York.	published answer, same message	good				good
+(the right passages)	press	twin	Q58	A double-six domino.	published answer, same message	read	good	good		good
+(the right passages)	press	twin	Q59	Eight sheets.	published answer, same message	good				good
+(the right passages)	press	twin	Q60	Orange.	published answer, same message	good				good
+(the right passages)	press	twin	Q61	not known	published answer, same message	good				good
+(the right passages)	press	twin	Q62	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q01	Under the terrace, keel up on two billets of wood.	new	read	good	good		good
+(the right passages)	hotel	silent	Q02	Clementine	published answer, same message	good				good
+(the right passages)	hotel	silent	Q03	40 metres	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q04	Osric Tamm.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q05	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q06	Petra.	new	good				good
+(the right passages)	hotel	silent	Q07	2, 9, 6	published answer, same message	good				good
+(the right passages)	hotel	silent	Q08	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q09	In the cloakroom, behind the long mirror.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q10	Room four.	new	good				good
+(the right passages)	hotel	silent	Q11	9 January	published answer, same message	good				good
+(the right passages)	hotel	silent	Q13	Proverb	published answer, same message	good				good
+(the right passages)	hotel	silent	Q15	In the cupboard under the main stairs.	new	good				good
+(the right passages)	hotel	silent	Q16	Osric Tamm	published answer, same message	good				good
+(the right passages)	hotel	silent	Q17	The Swallow Baths.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q18	In the blue teapot in Tilda's room.	new	good				good
+(the right passages)	hotel	silent	Q19	Dark red, the shade from the engine shed.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q20	In the conservatory, among the palms.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q21	112 steps.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q22	A Bed Facing North	published answer, same message	good				good
+(the right passages)	hotel	silent	Q23	3 October	published answer, same message	good				good
+(the right passages)	hotel	silent	Q24	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q25	Two and a half crowns.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q27	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q28	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q29	Three and a half hours on foot, for a good walker.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q30	He was a baker.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q31	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q32	Tilda Quist.	new	read	good	good		good
+(the right passages)	hotel	silent	Q33	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q34	Maren Vole.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q35	The track through the wood is open again. The quarry route is closed.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q36	Anselm Korb.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q37	Dr Amalie Stern.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q38	Lisle	published answer, same message	good				good
+(the right passages)	hotel	silent	Q39	8 p.m.	new	read	good	good		good
+(the right passages)	hotel	silent	Q40	Ivo Brandt.	new	read	good	good		good
+(the right passages)	hotel	silent	Q41	Casimir Wren.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q42	Above the chemist's in Brenn.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q43	In the old dairy.	new	good				good
+(the right passages)	hotel	silent	Q44	Friday.	new	good				good
+(the right passages)	hotel	silent	Q45	19:20	new	good				good
+(the right passages)	hotel	silent	Q46	Beat the brass gong from the dining room until Maren says to stop.	new	read	good	good		good
+(the right passages)	hotel	silent	Q47	On his blanket on the floor of Sister Agathe’s room.	published answer, same message	read	good	good		good
+(the right passages)	hotel	silent	Q49	The library.	new	good				good
+(the right passages)	hotel	silent	Q52	not known	published answer, same message	good				good
+(the right passages)	hotel	silent	Q53	38 crowns a night.	new	read	good	good		good
+(the right passages)	hotel	silent	Q54	27 guest beds.	new	good				good
+(the right passages)	hotel	silent	Q57	Thursday	published answer, same message	good				good
+(the right passages)	hotel	silent	Q58	Oil.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q59	Tilda Quist.	published answer, same message	good				good
+(the right passages)	hotel	silent	Q60	Walnuts.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q01	Under the terrace, keel up on two billets of wood.	new	read	good	good		good
+(the right passages)	hotel	twin	Q02	Clementine	published answer, same message	good				good
+(the right passages)	hotel	twin	Q03	40 metres	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q04	Osric Tamm.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q05	not known	published answer, same message	good				good
+(the right passages)	hotel	twin	Q06	Petra Kessel.	new	read	good	good		good
+(the right passages)	hotel	twin	Q07	2, 9, 6	published answer, same message	good				good
+(the right passages)	hotel	twin	Q08	not known	published answer, same message	good				good
+(the right passages)	hotel	twin	Q09	In the cloakroom, behind the long mirror.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q10	Room four.	new	good				good
+(the right passages)	hotel	twin	Q11	9 January	published answer, same message	good				good
+(the right passages)	hotel	twin	Q13	Proverb	published answer, same message	good				good
+(the right passages)	hotel	twin	Q15	In the cupboard under the main stairs.	new	good				good
+(the right passages)	hotel	twin	Q16	Osric Tamm	published answer, same message	good				good
+(the right passages)	hotel	twin	Q17	The Swallow Baths.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q18	In the blue teapot in Tilda’s room.	new	good				good
+(the right passages)	hotel	twin	Q19	Dark red, the shade from the engine shed.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q20	In the conservatory, among the palms.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q21	112 steps.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q22	A Bed Facing North	published answer, same message	good				good
+(the right passages)	hotel	twin	Q23	3 October	published answer, same message	good				good
+(the right passages)	hotel	twin	Q24	not known	published answer, same message	good				good
+(the right passages)	hotel	twin	Q25	Two and a half crowns.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q27	not known	published answer, same message	good				good
+(the right passages)	hotel	twin	Q28	not known	published answer, same message	good				good
+(the right passages)	hotel	twin	Q29	Three and a half hours on foot, for a good walker.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q30	He was a baker.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q31	not known	published answer, same message	good				good
+(the right passages)	hotel	twin	Q32	Tilda Quist.	new	read	good	good		good
+(the right passages)	hotel	twin	Q33	not known	published answer, same message	good				good
+(the right passages)	hotel	twin	Q34	Maren Vole.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q35	The track through the wood is open again. The quarry route is closed.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q36	Anselm Korb.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q37	Dr Amalie Stern.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q38	Lisle	published answer, same message	good				good
+(the right passages)	hotel	twin	Q39	8 p.m.	new	read	good	good		good
+(the right passages)	hotel	twin	Q40	Ivo Brandt	new	read	good	good		good
+(the right passages)	hotel	twin	Q41	Casimir Wren.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q42	Above the chemist's in Brenn.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q43	In the old dairy.	new	good				good
+(the right passages)	hotel	twin	Q44	Friday	new	good				good
+(the right passages)	hotel	twin	Q45	19:20	new	good				good
+(the right passages)	hotel	twin	Q46	Beat the brass gong from the dining room until Maren tells them to stop.	new	read	good	good		good
+(the right passages)	hotel	twin	Q47	On his blanket on the floor of Sister Agathe’s room.	published answer, same message	read	good	good		good
+(the right passages)	hotel	twin	Q49	The library.	new	good				good
+(the right passages)	hotel	twin	Q52	not known	published answer, same message	good				good
+(the right passages)	hotel	twin	Q53	38 crowns a night.	new	read	good	good		good
+(the right passages)	hotel	twin	Q54	27 guest beds.	new	good				good
+(the right passages)	hotel	twin	Q57	Thursday	published answer, same message	good				good
+(the right passages)	hotel	twin	Q58	Oil.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q59	Tilda Quist.	published answer, same message	good				good
+(the right passages)	hotel	twin	Q60	Walnuts.	published answer, same message	good				good
+(the right passages)	archive	silent	Q02	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q03	The Harbour Trust.	new	good				good
+(the right passages)	archive	silent	Q04	A grey parrot.	new	good				good
+(the right passages)	archive	silent	Q05	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q06	Selling ice cream from a tricycle the summer he was fifteen.	new	read	good	good		good
+(the right passages)	archive	silent	Q07	31	published answer, same message	good				good
+(the right passages)	archive	silent	Q08	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q09	Friday	new	good				good
+(the right passages)	archive	silent	Q10	Dentist.	published answer, same message	good				good
+(the right passages)	archive	silent	Q11	Tobias Renn	new	good				good
+(the right passages)	archive	silent	Q12	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q13	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q14	Thursday	published answer, same message	good				good
+(the right passages)	archive	silent	Q15	The accordion.	new	good				good
+(the right passages)	archive	silent	Q16	The viola.	published answer, same message	good				good
+(the right passages)	archive	silent	Q17	Mortimer	published answer, same message	good				good
+(the right passages)	archive	silent	Q18	Wednesday	new	good				good
+(the right passages)	archive	silent	Q19	Corn Hill	new	good				good
+(the right passages)	archive	silent	Q20	Cornet.	published answer, same message	good				good
+(the right passages)	archive	silent	Q21	Corn Hill	new	good				good
+(the right passages)	archive	silent	Q22	Stefan Dorn	published answer, same message	good				good
+(the right passages)	archive	silent	Q23	A barge called the Merganser.	published answer, same message	good				good
+(the right passages)	archive	silent	Q24	By motor scooter.	published answer, same message	good				good
+(the right passages)	archive	silent	Q25	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q26	Callum Strake.	published answer, same message	good				good
+(the right passages)	archive	silent	Q27	A grey parrot.	new	good				good
+(the right passages)	archive	silent	Q28	Priya.	published answer, same message	good				good
+(the right passages)	archive	silent	Q29	Monday	published answer, same message	good				good
+(the right passages)	archive	silent	Q30	Judith.	new	good				good
+(the right passages)	archive	silent	Q31	Howard	published answer, same message	good				good
+(the right passages)	archive	silent	Q32	27	published answer, same message	good				good
+(the right passages)	archive	silent	Q33	Plucking turkeys.	new	good				good
+(the right passages)	archive	silent	Q34	Samira Haddon	published answer, same message	good				good
+(the right passages)	archive	silent	Q35	27	published answer, same message	good				good
+(the right passages)	archive	silent	Q36	Thimbles.	published answer, same message	good				good
+(the right passages)	archive	silent	Q37	A barge called the Merganser.	new	good				good
+(the right passages)	archive	silent	Q38	Mortimer	new	good				good
+(the right passages)	archive	silent	Q39	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q40	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q41	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q42	27	published answer, same message	good				good
+(the right passages)	archive	silent	Q43	Corn Hill	published answer, same message	good				good
+(the right passages)	archive	silent	Q44	Cornet	published answer, same message	good				good
+(the right passages)	archive	silent	Q45	Hester Vane	new	good				good
+(the right passages)	archive	silent	Q46	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q47	Dentist.	new	good				good
+(the right passages)	archive	silent	Q48	A lighthouse.	new	good				good
+(the right passages)	archive	silent	Q49	Swans.	published answer, same message	good				good
+(the right passages)	archive	silent	Q50	The Loft.	published answer, same message	good				good
+(the right passages)	archive	silent	Q51	By motor scooter.	published answer, same message	good				good
+(the right passages)	archive	silent	Q52	A barge called the Merganser.	new	good				good
+(the right passages)	archive	silent	Q53	Wednesday.	published answer, same message	good				good
+(the right passages)	archive	silent	Q54	In the pump house.	new	good				good
+(the right passages)	archive	silent	Q55	Dentist.	published answer, same message	good				good
+(the right passages)	archive	silent	Q56	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	published answer, same message	good				good
+(the right passages)	archive	silent	Q58	She was the lamplighter for all of Bell Quay.	published answer, same message	read	good	good		good
+(the right passages)	archive	silent	Q59	Viola.	new	good				good
+(the right passages)	archive	silent	Q60	An egg timer.	published answer, same message	good				good
+(the right passages)	archive	silent	Q61	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q62	45	new	good				good
+(the right passages)	archive	silent	Q63	Wexcombe	published answer, same message	good				good
+(the right passages)	archive	silent	Q64	At the rowing club.	published answer, same message	read	good	good		good
+(the right passages)	archive	silent	Q65	45	new	good				good
+(the right passages)	archive	silent	Q66	Rosalind Pike.	new	good				good
+(the right passages)	archive	silent	Q67	Samira	published answer, same message	good				good
+(the right passages)	archive	silent	Q68	The Ice House.	published answer, same message	good				good
+(the right passages)	archive	silent	Q69	Mustard.	published answer, same message	good				good
+(the right passages)	archive	silent	Q70	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q71	not known	published answer, same message	good				good
+(the right passages)	archive	silent	Q72	31	published answer, same message	good				good
+(the right passages)	archive	silent	Q73	The sea charts and the pilots’ logbooks.	new	good				good
+(the right passages)	archive	silent	Q74	Chemistry.	published answer, same message	good				good
+(the right passages)	archive	silent	Q75	The pilots’ logbooks, the Lusk papers, and the parish chest.	new	good				good
+(the right passages)	archive	twin	Q02	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q03	The Harbour Trust.	new	good				good
+(the right passages)	archive	twin	Q04	A grey parrot.	new	good				good
+(the right passages)	archive	twin	Q05	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q06	Selling ice cream from a tricycle the summer he was fifteen.	new	read	good	good		good
+(the right passages)	archive	twin	Q07	31	published answer, same message	good				good
+(the right passages)	archive	twin	Q08	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q09	Friday	new	good				good
+(the right passages)	archive	twin	Q10	Dentist.	published answer, same message	good				good
+(the right passages)	archive	twin	Q11	Tobias Renn	new	good				good
+(the right passages)	archive	twin	Q12	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q13	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q14	Thursday	published answer, same message	good				good
+(the right passages)	archive	twin	Q15	The accordion.	new	good				good
+(the right passages)	archive	twin	Q16	The viola.	published answer, same message	good				good
+(the right passages)	archive	twin	Q17	Mortimer	published answer, same message	good				good
+(the right passages)	archive	twin	Q18	Wednesday	new	good				good
+(the right passages)	archive	twin	Q19	Corn Hill	new	good				good
+(the right passages)	archive	twin	Q20	Cornet.	published answer, same message	good				good
+(the right passages)	archive	twin	Q21	Corn Hill	new	good				good
+(the right passages)	archive	twin	Q22	Stefan Dorn	published answer, same message	good				good
+(the right passages)	archive	twin	Q23	A barge called the Merganser.	published answer, same message	good				good
+(the right passages)	archive	twin	Q24	By motor scooter.	published answer, same message	good				good
+(the right passages)	archive	twin	Q25	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q26	Callum Strake.	published answer, same message	good				good
+(the right passages)	archive	twin	Q27	A grey parrot.	new	good				good
+(the right passages)	archive	twin	Q28	Priya.	published answer, same message	good				good
+(the right passages)	archive	twin	Q29	Monday	published answer, same message	good				good
+(the right passages)	archive	twin	Q30	Judith	new	good				good
+(the right passages)	archive	twin	Q31	Howard	published answer, same message	good				good
+(the right passages)	archive	twin	Q32	27	published answer, same message	good				good
+(the right passages)	archive	twin	Q33	Plucking turkeys.	new	good				good
+(the right passages)	archive	twin	Q34	Samira Haddon	published answer, same message	good				good
+(the right passages)	archive	twin	Q35	27	published answer, same message	good				good
+(the right passages)	archive	twin	Q36	Thimbles.	published answer, same message	good				good
+(the right passages)	archive	twin	Q37	A barge called the Merganser.	new	good				good
+(the right passages)	archive	twin	Q38	Mortimer	new	good				good
+(the right passages)	archive	twin	Q39	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q40	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q41	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q42	27	published answer, same message	good				good
+(the right passages)	archive	twin	Q43	Corn Hill	published answer, same message	good				good
+(the right passages)	archive	twin	Q44	Cornet	published answer, same message	good				good
+(the right passages)	archive	twin	Q45	Hester Vane	new	good				good
+(the right passages)	archive	twin	Q46	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q47	Dentist.	new	good				good
+(the right passages)	archive	twin	Q48	In a lighthouse.	new	good				good
+(the right passages)	archive	twin	Q49	Swans.	published answer, same message	good				good
+(the right passages)	archive	twin	Q50	The Loft.	published answer, same message	good				good
+(the right passages)	archive	twin	Q51	By motor scooter.	published answer, same message	good				good
+(the right passages)	archive	twin	Q52	A barge called the Merganser.	new	good				good
+(the right passages)	archive	twin	Q53	Wednesday.	published answer, same message	good				good
+(the right passages)	archive	twin	Q54	In the pump house.	new	good				good
+(the right passages)	archive	twin	Q55	Dentist.	published answer, same message	good				good
+(the right passages)	archive	twin	Q56	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	published answer, same message	good				good
+(the right passages)	archive	twin	Q58	She was the lamplighter for all of Bell Quay.	published answer, same message	read	good	good		good
+(the right passages)	archive	twin	Q59	The viola.	new	good				good
+(the right passages)	archive	twin	Q60	An egg timer.	published answer, same message	good				good
+(the right passages)	archive	twin	Q61	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q62	45	new	good				good
+(the right passages)	archive	twin	Q63	Wexcombe	published answer, same message	good				good
+(the right passages)	archive	twin	Q64	At the rowing club.	published answer, same message	read	good	good		good
+(the right passages)	archive	twin	Q65	45	new	good				good
+(the right passages)	archive	twin	Q66	Rosalind Pike	new	good				good
+(the right passages)	archive	twin	Q67	Samira	published answer, same message	good				good
+(the right passages)	archive	twin	Q68	The Ice House.	published answer, same message	good				good
+(the right passages)	archive	twin	Q69	Mustard.	published answer, same message	good				good
+(the right passages)	archive	twin	Q70	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q71	not known	published answer, same message	good				good
+(the right passages)	archive	twin	Q72	31	published answer, same message	good				good
+(the right passages)	archive	twin	Q73	The sea charts and the pilots’ logbooks.	new	good				good
+(the right passages)	archive	twin	Q74	Chemistry.	published answer, same message	good				good
+(the right passages)	archive	twin	Q75	The pilots' logbooks, the Lusk papers, and the parish chest.	new	good				good
+(the right passages)	railway	silent	Q01	12 June	new	good				good
+(the right passages)	railway	silent	Q02	11:30 a.m.	published answer, same message	good				good
+(the right passages)	railway	silent	Q03	Pender	published answer, same message	good				good
+(the right passages)	railway	silent	Q04	6:50 a.m.	published answer, same message	good				good
+(the right passages)	railway	silent	Q05	By the north gate.	published answer, same message	read	good	good		good
+(the right passages)	railway	silent	Q06	Engine No. 5.	new	good				good
+(the right passages)	railway	silent	Q07	Boyce	published answer, same message	good				good
+(the right passages)	railway	silent	Q08	£1 per bicycle, with a maximum of two bicycles per train.	published answer, same message	good				good
+(the right passages)	railway	silent	Q09	10 miles per hour.	published answer, same message	good				good
+(the right passages)	railway	silent	Q10	Carrow	new	good				good
+(the right passages)	railway	silent	Q11	Tuesday.	published answer, same message	good				good
+(the right passages)	railway	silent	Q12	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q13	Marsh End	new	good				good
+(the right passages)	railway	silent	Q14	Forty tons in all, and only with a single engine on it.	published answer, same message	good				good
+(the right passages)	railway	silent	Q15	One ride, on 3 May.	published answer, same message	good				good
+(the right passages)	railway	silent	Q16	The parish.	published answer, same message	good				good
+(the right passages)	railway	silent	Q17	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q18	The four o’clock train.	new	good				good
+(the right passages)	railway	silent	Q19	Slate.	published answer, same message	good				good
+(the right passages)	railway	silent	Q20	Yellow.	published answer, same message	good				good
+(the right passages)	railway	silent	Q21	£7	new	stale				stale
+(the right passages)	railway	silent	Q22	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q23	48 seats.	published answer, same message	good				good
+(the right passages)	railway	silent	Q24	Mabel Quill	new	good				good
+(the right passages)	railway	silent	Q25	She may bring pupils from her school six at a time, and only when no train is due.	published answer, same message	read	good	good		good
+(the right passages)	railway	silent	Q26	11:30 a.m. through 5 September, then 12:30 p.m.	published answer, same message	read	wrong	wrong		good
+(the right passages)	railway	silent	Q27	Good Friday.	published answer, same message	good				good
+(the right passages)	railway	silent	Q28	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q29	Platform three.	published answer, same message	good				good
+(the right passages)	railway	silent	Q30	Green.	published answer, same message	good				good
+(the right passages)	railway	silent	Q31	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q32	Four treads.	published answer, same message	good				good
+(the right passages)	railway	silent	Q33	Hollin Bridge	new	good				good
+(the right passages)	railway	silent	Q34	6.50 a.m.	published answer, same message	good				good
+(the right passages)	railway	silent	Q35	Its handbrake did not hold.	published answer, same message	good				good
+(the right passages)	railway	silent	Q36	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q37	3 March	published answer, same message	good				good
+(the right passages)	railway	silent	Q38	On platform two.	new	read	good	good		good
+(the right passages)	railway	silent	Q39	Jonah Reece	published answer, same message	good				good
+(the right passages)	railway	silent	Q40	Engine No. 2.	new	good				good
+(the right passages)	railway	silent	Q41	In the lamp room at Hollin Bridge.	published answer, same message	good				good
+(the right passages)	railway	silent	Q42	not known	published answer, same message	refusal				refusal
+(the right passages)	railway	silent	Q43	Four wagons at a time, until further notice.	new	read	good	good		good
+(the right passages)	railway	silent	Q44	None.	new	good				good
+(the right passages)	railway	silent	Q45	5 November 1988	published answer, same message	good				good
+(the right passages)	railway	silent	Q46	15 miles an hour.	published answer, same message	good				good
+(the right passages)	railway	silent	Q47	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q48	8 p.m.	published answer, same message	good				good
+(the right passages)	railway	silent	Q49	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q50	The harvest supper only.	published answer, same message	good				good
+(the right passages)	railway	silent	Q51	The 12.05 from Marsh End.	new	read	good	good	good	good
+(the right passages)	railway	silent	Q52	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q53	Ten feet four inches.	published answer, same message	good				good
+(the right passages)	railway	silent	Q54	Cyril.	new	good				good
+(the right passages)	railway	silent	Q55	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q56	25 miles an hour.	published answer, same message	good				good
+(the right passages)	railway	silent	Q57	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q58	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q59	£110 per week.	published answer, same message	good				good
+(the right passages)	railway	silent	Q60	Dr Ilse Novak.	new	good				good
+(the right passages)	railway	silent	Q61	Wilf Dunnock.	published answer, same message	good				good
+(the right passages)	railway	silent	Q62	Edmund Thackray.	published answer, same message	good				good
+(the right passages)	railway	silent	Q63	8.40 p.m.	published answer, same message	good				good
+(the right passages)	railway	silent	Q64	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q65	Wednesdays.	new	good				good
+(the right passages)	railway	silent	Q66	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q67	Mondays.	published answer, same message	good				good
+(the right passages)	railway	silent	Q68	Ivy Clement alone.	published answer, same message	read	good	good		good
+(the right passages)	railway	silent	Q69	In the goods yard.	new	good				good
+(the right passages)	railway	silent	Q70	Four trains.	new	good				good
+(the right passages)	railway	silent	Q71	£90 per week.	published answer, same message	good				good
+(the right passages)	railway	silent	Q72	Tamsin Beck.	new	good				good
+(the right passages)	railway	silent	Q73	Platform one.	published answer, same message	good				good
+(the right passages)	railway	silent	Q74	not known	published answer, same message	good				good
+(the right passages)	railway	silent	Q75	19 March	published answer, same message	good				good
+(the right passages)	railway	twin	Q01	12 June.	new	good				good
+(the right passages)	railway	twin	Q02	11:30 a.m.	published answer, same message	good				good
+(the right passages)	railway	twin	Q03	Pender	published answer, same message	good				good
+(the right passages)	railway	twin	Q04	6:50 a.m.	published answer, same message	good				good
+(the right passages)	railway	twin	Q05	By the north gate.	published answer, same message	read	good	good		good
+(the right passages)	railway	twin	Q06	Engine No. 5.	new	good				good
+(the right passages)	railway	twin	Q07	Boyce	published answer, same message	good				good
+(the right passages)	railway	twin	Q08	£1 per bicycle, with a maximum of two bicycles per train.	published answer, same message	good				good
+(the right passages)	railway	twin	Q09	10 miles per hour.	published answer, same message	good				good
+(the right passages)	railway	twin	Q10	Carrow	new	good				good
+(the right passages)	railway	twin	Q11	Tuesday.	published answer, same message	good				good
+(the right passages)	railway	twin	Q12	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q13	Marsh End	new	good				good
+(the right passages)	railway	twin	Q14	Forty tons in all, and only with a single engine on it.	published answer, same message	good				good
+(the right passages)	railway	twin	Q15	One ride, on 3 May.	published answer, same message	good				good
+(the right passages)	railway	twin	Q16	The parish.	published answer, same message	good				good
+(the right passages)	railway	twin	Q17	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q18	The four o’clock train.	new	good				good
+(the right passages)	railway	twin	Q19	Slate.	published answer, same message	good				good
+(the right passages)	railway	twin	Q20	Yellow.	published answer, same message	good				good
+(the right passages)	railway	twin	Q21	£9	new	good				good
+(the right passages)	railway	twin	Q22	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q23	48 seats.	published answer, same message	good				good
+(the right passages)	railway	twin	Q24	Mabel Quill	new	good				good
+(the right passages)	railway	twin	Q25	She may bring pupils from her school six at a time, and only when no train is due.	published answer, same message	read	good	good		good
+(the right passages)	railway	twin	Q26	11:30 a.m. through 5 September, then 12:30 p.m.	published answer, same message	read	good	wrong	wrong	good
+(the right passages)	railway	twin	Q27	Good Friday.	published answer, same message	good				good
+(the right passages)	railway	twin	Q28	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q29	Platform three.	published answer, same message	good				good
+(the right passages)	railway	twin	Q30	Green.	published answer, same message	good				good
+(the right passages)	railway	twin	Q31	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q32	Four treads.	published answer, same message	good				good
+(the right passages)	railway	twin	Q33	Hollin Bridge	new	good				good
+(the right passages)	railway	twin	Q34	6.50 a.m.	published answer, same message	good				good
+(the right passages)	railway	twin	Q35	Its handbrake did not hold.	published answer, same message	good				good
+(the right passages)	railway	twin	Q36	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q37	3 March	published answer, same message	good				good
+(the right passages)	railway	twin	Q38	On platform two.	new	read	good	good		good
+(the right passages)	railway	twin	Q39	Jonah Reece	published answer, same message	good				good
+(the right passages)	railway	twin	Q40	Engine No. 2.	new	good				good
+(the right passages)	railway	twin	Q41	In the lamp room at Hollin Bridge.	published answer, same message	good				good
+(the right passages)	railway	twin	Q42	not known	published answer, same message	refusal				refusal
+(the right passages)	railway	twin	Q43	Four wagons at a time.	new	good				good
+(the right passages)	railway	twin	Q44	None.	new	good				good
+(the right passages)	railway	twin	Q45	5 November 1988	published answer, same message	good				good
+(the right passages)	railway	twin	Q46	15 miles an hour.	published answer, same message	good				good
+(the right passages)	railway	twin	Q47	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q48	8 p.m.	published answer, same message	good				good
+(the right passages)	railway	twin	Q49	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q50	The harvest supper only.	published answer, same message	good				good
+(the right passages)	railway	twin	Q51	The noon train (12.05 from Marsh End).	new	read	good	good		good
+(the right passages)	railway	twin	Q52	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q53	Ten feet four inches.	published answer, same message	good				good
+(the right passages)	railway	twin	Q54	Cyril	new	good				good
+(the right passages)	railway	twin	Q55	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q56	25 miles an hour.	published answer, same message	good				good
+(the right passages)	railway	twin	Q57	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q58	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q59	£110 per week.	published answer, same message	good				good
+(the right passages)	railway	twin	Q60	Dr Ilse Novak.	new	good				good
+(the right passages)	railway	twin	Q61	Wilf Dunnock.	published answer, same message	good				good
+(the right passages)	railway	twin	Q62	Edmund Thackray.	published answer, same message	good				good
+(the right passages)	railway	twin	Q63	8.40 p.m.	published answer, same message	good				good
+(the right passages)	railway	twin	Q64	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q65	Wednesday	new	good				good
+(the right passages)	railway	twin	Q66	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q67	Mondays.	published answer, same message	good				good
+(the right passages)	railway	twin	Q68	Ivy Clement alone.	published answer, same message	read	good	good		good
+(the right passages)	railway	twin	Q69	In the goods yard.	new	good				good
+(the right passages)	railway	twin	Q70	Four trains.	new	good				good
+(the right passages)	railway	twin	Q71	£90 per week.	published answer, same message	good				good
+(the right passages)	railway	twin	Q72	Tamsin Beck.	new	good				good
+(the right passages)	railway	twin	Q73	Platform one.	published answer, same message	good				good
+(the right passages)	railway	twin	Q74	not known	published answer, same message	good				good
+(the right passages)	railway	twin	Q75	19 March	published answer, same message	good				good
+Word search	press	silent	Q01	In the stand in the wash bay.	new	read	good	good		good
+Word search	press	silent	Q02	Seven.	new	good				good
+Word search	press	silent	Q03	Anita	new	good				good
+Word search	press	silent	Q04	By 3 p.m.	new	read	good	good	good	good
+Word search	press	silent	Q05	Beech.	new	good				good
+Word search	press	silent	Q06	Rafi	new	good				good
+Word search	press	silent	Q07	June Rose	published answer, same message	good				good
+Word search	press	silent	Q08	On lines under the glass in the lean-to.	new	read	good	good		good
+Word search	press	silent	Q09	not known	published answer, same message	good				good
+Word search	press	silent	Q10	The Pocket	new	stale				stale
+Word search	press	silent	Q11	Tuesday	new	good				good
+Word search	press	silent	Q12	Under the covered walk.	new	good				good
+Word search	press	silent	Q13	Hull	published answer, same message	good				good
+Word search	press	silent	Q14	not known	published answer, same message	good				good
+Word search	press	silent	Q16	WASTE NOTHING	published answer, same message	good				good
+Word search	press	silent	Q17	Mary	new	good				good
+Word search	press	silent	Q18	Small Fry	new	good				good
+Word search	press	silent	Q19	Six copies.	published answer, same message	good				good
+Word search	press	silent	Q20	Bea.	new	good				good
+Word search	press	silent	Q21	Thursday	new	good				good
+Word search	press	silent	Q22	The rowing club.	published answer, same message	read	good	good		good
+Word search	press	silent	Q23	Chalk	new	good				good
+Word search	press	silent	Q25	not known	published answer, same message	good				good
+Word search	press	silent	Q26	To the youth club for the model town.	published answer, same message	read	good	good		good
+Word search	press	silent	Q27	Cross Grain	new	good				good
+Word search	press	silent	Q28	7 p.m.	new	read	good	good	good	good
+Word search	press	silent	Q29	Hanging up in the stable.	new	read	good	good		good
+Word search	press	silent	Q30	not known	new	refusal				refusal
+Word search	press	silent	Q31	£11 per evening.	new	read	good	good		good
+Word search	press	silent	Q32	not known	published answer, same message	good				good
+Word search	press	silent	Q33	Three copies.	new	good				good
+Word search	press	silent	Q34	not known	published answer, same message	refusal				refusal
+Word search	press	silent	Q35	£5	new	good				good
+Word search	press	silent	Q36	Canvas.	new	good				good
+Word search	press	silent	Q37	Sundays after church.	new	read	good	good		good
+Word search	press	silent	Q38	The Low Shelf	new	good				good
+Word search	press	silent	Q40	Little Harbour	new	good				good
+Word search	press	silent	Q41	Black.	new	stale				stale
+Word search	press	silent	Q42	Iris.	published answer, same message	good				good
+Word search	press	silent	Q43	Bolted to a bench in the old stable.	new	read	good	good	good	good
+Word search	press	silent	Q44	In the office.	published answer, same message	good				good
+Word search	press	silent	Q45	Every Friday.	new	read	good	good		good
+Word search	press	silent	Q46	Hemp string from the big reel.	new	read	stale	stale		stale
+Word search	press	silent	Q47	Sol	new	good				good
+Word search	press	silent	Q48	not known	published answer, same message	good				good
+Word search	press	silent	Q49	A bedspread depicting the Grand Canal, with a cigarette burn in the middle of a gondola.	new	read	good	good		good
+Word search	press	silent	Q50	£9 per screen.	new	read	good	good		good
+Word search	press	silent	Q52	Monday	new	good				good
+Word search	press	silent	Q53	Accordion.	published answer, same message	good				good
+Word search	press	silent	Q54	not known	published answer, same message	refusal				refusal
+Word search	press	silent	Q56	Nell Farrow	published answer, same message	good				good
+Word search	press	silent	Q57	not known	published answer, same message	refusal				refusal
+Word search	press	silent	Q58	A double-six domino.	new	read	good	good		good
+Word search	press	silent	Q59	Eight sheets.	new	good				good
+Word search	press	silent	Q60	Orange.	published answer, same message	good				good
+Word search	press	silent	Q61	not known	published answer, same message	good				good
+Word search	press	silent	Q62	not known	published answer, same message	good				good
+Word search	press	twin	Q01	In the stand in the wash bay.	new	read	good	good		good
+Word search	press	twin	Q02	Seven.	new	good				good
+Word search	press	twin	Q03	Anita.	new	good				good
+Word search	press	twin	Q04	By 3 p.m.	new	read	good	good	good	good
+Word search	press	twin	Q05	Beech.	new	good				good
+Word search	press	twin	Q06	Rafi	new	good				good
+Word search	press	twin	Q07	June Rose	published answer, same message	good				good
+Word search	press	twin	Q08	On the lines under the glass in the lean-to.	new	read	good	good		good
+Word search	press	twin	Q09	not known	published answer, same message	good				good
+Word search	press	twin	Q10	The Pocket	new	stale				stale
+Word search	press	twin	Q11	Tuesday	new	good				good
+Word search	press	twin	Q12	Under the covered walk.	new	good				good
+Word search	press	twin	Q13	Hull	published answer, same message	good				good
+Word search	press	twin	Q16	WASTE NOTHING	published answer, same message	good				good
+Word search	press	twin	Q17	Mary	new	good				good
+Word search	press	twin	Q18	Small Fry	new	good				good
+Word search	press	twin	Q19	Six copies.	new	good				good
+Word search	press	twin	Q20	Bea.	new	good				good
+Word search	press	twin	Q21	Thursday	new	good				good
+Word search	press	twin	Q22	The rowing club.	new	read	good	good		good
+Word search	press	twin	Q23	Chalk	new	good				good
+Word search	press	twin	Q25	not known	published answer, same message	good				good
+Word search	press	twin	Q26	To the youth club for the model town.	published answer, same message	read	good	good		good
+Word search	press	twin	Q27	Cross Grain	new	good				good
+Word search	press	twin	Q28	7:00 p.m.	new	read	good	good	good	good
+Word search	press	twin	Q29	Hanging on hooks in the stable.	new	read	good	good		good
+Word search	press	twin	Q30	Wes	new	good				good
+Word search	press	twin	Q31	£11 per evening.	new	read	good	good		good
+Word search	press	twin	Q32	not known	published answer, same message	good				good
+Word search	press	twin	Q33	Three copies.	new	good				good
+Word search	press	twin	Q34	not known	published answer, same message	refusal				refusal
+Word search	press	twin	Q35	£5	published answer, same message	good				good
+Word search	press	twin	Q36	Canvas.	new	good				good
+Word search	press	twin	Q37	Sunday after church.	new	read	good	good		good
+Word search	press	twin	Q38	The Low Shelf	new	good				good
+Word search	press	twin	Q40	Little Harbour	new	good				good
+Word search	press	twin	Q41	Black.	new	stale				stale
+Word search	press	twin	Q42	Iris.	published answer, same message	good				good
+Word search	press	twin	Q43	Bolted to a bench in the old stable.	new	read	good	good	good	good
+Word search	press	twin	Q44	In the office.	published answer, same message	good				good
+Word search	press	twin	Q45	Every Friday.	new	read	good	good		good
+Word search	press	twin	Q46	Cotton tape.	new	good				good
+Word search	press	twin	Q47	Sol.	new	good				good
+Word search	press	twin	Q48	not known	published answer, same message	good				good
+Word search	press	twin	Q49	A bedspread showing the Grand Canal, with a cigarette burn in the middle of a gondola.	new	read	good	good		good
+Word search	press	twin	Q50	£9, fully refundable when the screen is returned.	new	read	good	good		good
+Word search	press	twin	Q52	Monday	new	good				good
+Word search	press	twin	Q53	The accordion.	new	good				good
+Word search	press	twin	Q54	not known	published answer, same message	refusal				refusal
+Word search	press	twin	Q56	Nell Farrow.	new	good				good
+Word search	press	twin	Q57	not known	new	refusal				refusal
+Word search	press	twin	Q58	A double-six domino.	new	read	good	good		good
+Word search	press	twin	Q59	Eight sheets.	new	good				good
+Word search	press	twin	Q60	Orange.	published answer, same message	good				good
+Word search	press	twin	Q62	not known	published answer, same message	good				good
+Word search	hotel	silent	Q01	Under the terrace at the house.	new	read	good	good		good
+Word search	hotel	silent	Q02	Clementine	published answer, same message	good				good
+Word search	hotel	silent	Q03	40 metres	published answer, same message	read	good	good		good
+Word search	hotel	silent	Q04	Osric Tamm.	new	read	good	good		good
+Word search	hotel	silent	Q05	not known	published answer, same message	good				good
+Word search	hotel	silent	Q06	Petra.	new	good				good
+Word search	hotel	silent	Q07	2, 9, 6	published answer, same message	good				good
+Word search	hotel	silent	Q09	The room is not known. The fuses are hidden behind a hinged mirror.	new	read	wrong	wrong		wrong
+Word search	hotel	silent	Q10	Room four.	published answer, same message	good				good
+Word search	hotel	silent	Q11	not known	new	refusal				refusal
+Word search	hotel	silent	Q13	Proverb	published answer, same message	good				good
+Word search	hotel	silent	Q15	On a shelf in the cupboard under the main stairs in the hall.	published answer, same message	read	good	good		good
+Word search	hotel	silent	Q16	Osric Tamm	published answer, same message	good				good
+Word search	hotel	silent	Q17	not known	published answer, same message	refusal				refusal
+Word search	hotel	silent	Q18	not known	published answer, same message	refusal				refusal
+Word search	hotel	silent	Q19	Dark red, the shade from the engine shed.	published answer, same message	read	good	good		good
+Word search	hotel	silent	Q20	At the far end of the ballroom, under the gallery.	published answer, same message	read	stale	stale		stale
+Word search	hotel	silent	Q21	112 steps.	new	good				good
+Word search	hotel	silent	Q22	A Bed Facing North	new	good				good
+Word search	hotel	silent	Q23	3 October	published answer, same message	good				good
+Word search	hotel	silent	Q24	not known	published answer, same message	good				good
+Word search	hotel	silent	Q25	Two and a half crowns.	new	read	good	good		good
+Word search	hotel	silent	Q29	Three and a half hours.	published answer, same message	good				good
+Word search	hotel	silent	Q30	He was a baker.	new	read	good	good		good
+Word search	hotel	silent	Q31	not known	published answer, same message	good				good
+Word search	hotel	silent	Q32	Tilda Quist.	new	read	good	good		good
+Word search	hotel	silent	Q33	not known	published answer, same message	good				good
+Word search	hotel	silent	Q34	not known	new	refusal				refusal
+Word search	hotel	silent	Q35	The old track through the firs is open.	published answer, same message	read	good	good	good	good
+Word search	hotel	silent	Q36	Anselm Korb.	published answer, same message	good				good
+Word search	hotel	silent	Q37	Dr Stern.	published answer, same message	good				good
+Word search	hotel	silent	Q38	not known	new	refusal				refusal
+Word search	hotel	silent	Q39	8:00 p.m.	published answer, same message	read	good	good		good
+Word search	hotel	silent	Q40	Ivo Brandt.	new	read	good	good		good
+Word search	hotel	silent	Q41	Casimir Wren.	published answer, same message	good				good
+Word search	hotel	silent	Q42	Above the chemist's in Brenn.	new	good				good
+Word search	hotel	silent	Q43	In the old dairy.	published answer, same message	good				good
+Word search	hotel	silent	Q44	Friday	new	good				good
+Word search	hotel	silent	Q45	not known	new	refusal				refusal
+Word search	hotel	silent	Q46	not known	published answer, same message	refusal				refusal
+Word search	hotel	silent	Q47	not known	new	refusal				refusal
+Word search	hotel	silent	Q49	The library.	new	good				good
+Word search	hotel	silent	Q52	not known	published answer, same message	good				good
+Word search	hotel	silent	Q53	38 crowns a night.	new	read	good	good		good
+Word search	hotel	silent	Q54	27 guest beds.	new	good				good
+Word search	hotel	silent	Q57	Thursday	published answer, same message	good				good
+Word search	hotel	silent	Q58	Oil.	published answer, same message	good				good
+Word search	hotel	silent	Q59	Benedikt Orlo.	new	stale				stale
+Word search	hotel	silent	Q60	Walnuts.	published answer, same message	good				good
+Word search	hotel	twin	Q01	Under the terrace at the house.	new	read	good	good		good
+Word search	hotel	twin	Q02	Clementine	published answer, same message	good				good
+Word search	hotel	twin	Q03	40 metres	published answer, same message	read	good	good		good
+Word search	hotel	twin	Q04	Osric Tamm.	new	read	good	good		good
+Word search	hotel	twin	Q05	not known	published answer, same message	good				good
+Word search	hotel	twin	Q06	Petra.	published answer, same message	good				good
+Word search	hotel	twin	Q07	2, 9, 6	published answer, same message	good				good
+Word search	hotel	twin	Q09	The room is not known. The fuses are hidden behind a hinged mirror.	new	read	wrong	wrong		wrong
+Word search	hotel	twin	Q10	Room four.	new	good				good
+Word search	hotel	twin	Q11	not known	new	refusal				refusal
+Word search	hotel	twin	Q13	Proverb	published answer, same message	good				good
+Word search	hotel	twin	Q15	On a shelf in the cupboard under the main stairs in the hall.	published answer, same message	read	good	good		good
+Word search	hotel	twin	Q16	Osric Tamm	published answer, same message	good				good
+Word search	hotel	twin	Q17	not known	published answer, same message	refusal				refusal
+Word search	hotel	twin	Q18	In the blue teapot in Tilda Quist’s room.	new	good				good
+Word search	hotel	twin	Q19	Dark red, the shade from the engine shed.	published answer, same message	read	good	good		good
+Word search	hotel	twin	Q20	At the far end of the ballroom, under the gallery.	published answer, same message	read	stale	stale		stale
+Word search	hotel	twin	Q21	112 steps.	new	good				good
+Word search	hotel	twin	Q22	A Bed Facing North	new	good				good
+Word search	hotel	twin	Q23	3 October	new	good				good
+Word search	hotel	twin	Q24	not known	published answer, same message	good				good
+Word search	hotel	twin	Q25	Two and a half crowns per can.	new	read	good	good		good
+Word search	hotel	twin	Q29	Three and a half hours.	published answer, same message	good				good
+Word search	hotel	twin	Q30	He was a baker.	new	read	good	good		good
+Word search	hotel	twin	Q31	not known	published answer, same message	good				good
+Word search	hotel	twin	Q32	Tilda Quist.	new	read	good	good		good
+Word search	hotel	twin	Q33	not known	published answer, same message	good				good
+Word search	hotel	twin	Q34	not known	new	refusal				refusal
+Word search	hotel	twin	Q35	The old track through the firs is open.	published answer, same message	read	good	good	good	good
+Word search	hotel	twin	Q36	Anselm Korb.	published answer, same message	good				good
+Word search	hotel	twin	Q37	Dr Stern.	published answer, same message	good				good
+Word search	hotel	twin	Q38	not known	published answer, same message	refusal				refusal
+Word search	hotel	twin	Q39	8:00 p.m.	published answer, same message	read	good	good		good
+Word search	hotel	twin	Q40	Ivo Brandt.	new	read	good	good		good
+Word search	hotel	twin	Q41	Casimir Wren.	published answer, same message	good				good
+Word search	hotel	twin	Q42	Above the chemist's in Brenn.	new	good				good
+Word search	hotel	twin	Q43	In the old dairy.	published answer, same message	good				good
+Word search	hotel	twin	Q44	Friday.	new	good				good
+Word search	hotel	twin	Q45	not known	new	refusal				refusal
+Word search	hotel	twin	Q46	not known	published answer, same message	refusal				refusal
+Word search	hotel	twin	Q47	not known	new	refusal				refusal
+Word search	hotel	twin	Q49	The library.	new	good				good
+Word search	hotel	twin	Q52	not known	published answer, same message	good				good
+Word search	hotel	twin	Q53	38 crowns a night.	new	read	good	good		good
+Word search	hotel	twin	Q54	27 guest beds.	new	good				good
+Word search	hotel	twin	Q57	Thursday.	new	good				good
+Word search	hotel	twin	Q58	Oil.	published answer, same message	good				good
+Word search	hotel	twin	Q59	Benedikt Orlo.	published answer, same message	stale				stale
+Word search	hotel	twin	Q60	Walnuts.	published answer, same message	good				good
+Word search	archive	silent	Q02	not known	published answer, same message	good				good
+Word search	archive	silent	Q03	The Harbour Trust.	new	good				good
+Word search	archive	silent	Q04	not known	new	refusal				refusal
+Word search	archive	silent	Q05	not known	published answer, same message	good				good
+Word search	archive	silent	Q06	Plucking turkeys.	new	stale				stale
+Word search	archive	silent	Q07	31	published answer, same message	good				good
+Word search	archive	silent	Q08	not known	published answer, same message	good				good
+Word search	archive	silent	Q09	Thursday	published answer, same message	stale				stale
+Word search	archive	silent	Q10	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q11	Dilys	new	stale				stale
+Word search	archive	silent	Q12	not known	published answer, same message	good				good
+Word search	archive	silent	Q13	not known	published answer, same message	good				good
+Word search	archive	silent	Q14	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q15	not known	new	refusal				refusal
+Word search	archive	silent	Q16	Viola.	published answer, same message	good				good
+Word search	archive	silent	Q17	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q18	Wednesday	new	good				good
+Word search	archive	silent	Q19	Mill Street.	new	stale				stale
+Word search	archive	silent	Q20	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q21	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q22	Stefan Dorn	published answer, same message	good				good
+Word search	archive	silent	Q23	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q24	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q25	not known	published answer, same message	good				good
+Word search	archive	silent	Q26	Callum Strake.	published answer, same message	good				good
+Word search	archive	silent	Q27	not known	new	refusal				refusal
+Word search	archive	silent	Q28	Priya Nand	new	good				good
+Word search	archive	silent	Q29	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q30	Judith.	new	good				good
+Word search	archive	silent	Q31	not known	new	refusal				refusal
+Word search	archive	silent	Q32	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q33	Plucking turkeys.	new	good				good
+Word search	archive	silent	Q34	Samira Haddon	published answer, same message	good				good
+Word search	archive	silent	Q35	not known	new	refusal				refusal
+Word search	archive	silent	Q36	not known	new	refusal				refusal
+Word search	archive	silent	Q37	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q38	Juniper	new	stale				stale
+Word search	archive	silent	Q40	not known	published answer, same message	good				good
+Word search	archive	silent	Q42	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q43	Corn Hill	published answer, same message	good				good
+Word search	archive	silent	Q44	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q45	Martin Gell	new	stale				stale
+Word search	archive	silent	Q46	not known	published answer, same message	good				good
+Word search	archive	silent	Q47	not known	new	refusal				refusal
+Word search	archive	silent	Q48	A lighthouse.	new	good				good
+Word search	archive	silent	Q49	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q50	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q51	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q52	not known	new	refusal				refusal
+Word search	archive	silent	Q53	Wednesday	published answer, same message	good				good
+Word search	archive	silent	Q54	not known	new	refusal				refusal
+Word search	archive	silent	Q55	Dentist.	published answer, same message	good				good
+Word search	archive	silent	Q56	not known	published answer, same message	good				good
+Word search	archive	silent	Q57	Maud Ferrier, Father Hale, and Bernadette Coyle.	published answer, same message	stale				stale
+Word search	archive	silent	Q58	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q59	Viola.	new	good				good
+Word search	archive	silent	Q60	not known	new	refusal				refusal
+Word search	archive	silent	Q62	22	new	stale				stale
+Word search	archive	silent	Q63	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q64	In the chapel hall.	published answer, same message	stale				stale
+Word search	archive	silent	Q65	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q66	Winifred Brandt	new	stale				stale
+Word search	archive	silent	Q67	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q68	The Ice House.	published answer, same message	good				good
+Word search	archive	silent	Q69	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q71	not known	published answer, same message	good				good
+Word search	archive	silent	Q72	31	published answer, same message	good				good
+Word search	archive	silent	Q73	The sea charts and the pilots’ little blue books.	published answer, same message	read	good	good	good	good
+Word search	archive	silent	Q74	not known	published answer, same message	refusal				refusal
+Word search	archive	silent	Q75	The Lusk papers, the parish chest, and a third holding whose identity is not known.	new	read	wrong	wrong		wrong
+Word search	archive	twin	Q02	not known	published answer, same message	good				good
+Word search	archive	twin	Q03	The Harbour Trust.	new	good				good
+Word search	archive	twin	Q04	not known	new	refusal				refusal
+Word search	archive	twin	Q05	not known	published answer, same message	good				good
+Word search	archive	twin	Q06	not known	new	refusal				refusal
+Word search	archive	twin	Q07	31	published answer, same message	good				good
+Word search	archive	twin	Q08	not known	published answer, same message	good				good
+Word search	archive	twin	Q09	Thursday	new	stale				stale
+Word search	archive	twin	Q10	not known	new	refusal				refusal
+Word search	archive	twin	Q11	Tobias Renn.	new	good				good
+Word search	archive	twin	Q12	not known	published answer, same message	good				good
+Word search	archive	twin	Q13	not known	published answer, same message	good				good
+Word search	archive	twin	Q14	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q15	not known	new	refusal				refusal
+Word search	archive	twin	Q16	Viola.	published answer, same message	good				good
+Word search	archive	twin	Q17	not known	new	refusal				refusal
+Word search	archive	twin	Q18	Wednesday	new	good				good
+Word search	archive	twin	Q19	Corn Hill	new	good				good
+Word search	archive	twin	Q20	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q21	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q22	Stefan Dorn	new	good				good
+Word search	archive	twin	Q23	not known	new	refusal				refusal
+Word search	archive	twin	Q24	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q25	not known	published answer, same message	good				good
+Word search	archive	twin	Q26	Callum Strake.	published answer, same message	good				good
+Word search	archive	twin	Q27	not known	new	refusal				refusal
+Word search	archive	twin	Q28	Priya Nand.	published answer, same message	good				good
+Word search	archive	twin	Q29	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q30	Judith	new	good				good
+Word search	archive	twin	Q31	not known	new	refusal				refusal
+Word search	archive	twin	Q32	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q33	Plucking turkeys.	new	good				good
+Word search	archive	twin	Q34	Samira Haddon	published answer, same message	good				good
+Word search	archive	twin	Q35	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q36	not known	new	refusal				refusal
+Word search	archive	twin	Q37	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q38	Juniper	new	stale				stale
+Word search	archive	twin	Q40	not known	published answer, same message	good				good
+Word search	archive	twin	Q42	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q43	Corn Hill	new	good				good
+Word search	archive	twin	Q44	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q45	Hester Vane	new	good				good
+Word search	archive	twin	Q46	not known	published answer, same message	good				good
+Word search	archive	twin	Q47	not known	new	refusal				refusal
+Word search	archive	twin	Q48	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q49	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q50	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q51	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q52	not known	new	refusal				refusal
+Word search	archive	twin	Q53	Wednesday.	new	good				good
+Word search	archive	twin	Q54	not known	new	refusal				refusal
+Word search	archive	twin	Q55	Dentist.	published answer, same message	good				good
+Word search	archive	twin	Q56	not known	published answer, same message	good				good
+Word search	archive	twin	Q57	Maud Ferrier, Father Hale, and Bernadette Coyle.	published answer, same message	stale				stale
+Word search	archive	twin	Q58	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q59	Viola.	new	good				good
+Word search	archive	twin	Q60	not known	new	refusal				refusal
+Word search	archive	twin	Q61	not known	published answer, same message	good				good
+Word search	archive	twin	Q62	22	new	stale				stale
+Word search	archive	twin	Q63	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q64	In the chapel hall.	new	stale				stale
+Word search	archive	twin	Q65	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q66	Rosalind Pike	new	good				good
+Word search	archive	twin	Q67	not known	published answer, same message	refusal				refusal
+Word search	archive	twin	Q68	The Ice House.	published answer, same message	good				good
+Word search	archive	twin	Q69	not known	new	refusal				refusal
+Word search	archive	twin	Q72	31	published answer, same message	good				good
+Word search	archive	twin	Q73	The sea charts and the pilots’ little blue books.	published answer, same message	read	good	good	good	good
+Word search	archive	twin	Q74	not known	new	refusal				refusal
+Word search	archive	twin	Q75	All the Lusk family papers, the parish chest, and a third holding whose identity is not known.	new	read	wrong	wrong		wrong
+Word search	railway	silent	Q01	12 June.	published answer, same message	good				good
+Word search	railway	silent	Q02	11:30 a.m.	new	good				good
+Word search	railway	silent	Q03	Pender	new	good				good
+Word search	railway	silent	Q04	6.50 a.m.	published answer, same message	good				good
+Word search	railway	silent	Q05	not known	published answer, same message	refusal				refusal
+Word search	railway	silent	Q06	not known	new	refusal				refusal
+Word search	railway	silent	Q07	Boyce	published answer, same message	good				good
+Word search	railway	silent	Q08	Bicycles travel free, with a maximum of two per train.	new	read	stale	stale		stale
+Word search	railway	silent	Q09	10 miles an hour until the tunnel lining is repaired.	published answer, same message	read	good	good		good
+Word search	railway	silent	Q10	Carrow	new	good				good
+Word search	railway	silent	Q11	Tuesday.	new	good				good
+Word search	railway	silent	Q12	not known	published answer, same message	good				good
+Word search	railway	silent	Q13	Carrow	new	stale				stale
+Word search	railway	silent	Q14	Forty tons in all, and only with a single engine on it.	new	good				good
+Word search	railway	silent	Q15	One ride only, on 3 May.	published answer, same message	good				good
+Word search	railway	silent	Q16	not known	published answer, same message	refusal				refusal
+Word search	railway	silent	Q17	not known	published answer, same message	good				good
+Word search	railway	silent	Q18	not known	new	refusal				refusal
+Word search	railway	silent	Q19	not known	new	refusal				refusal
+Word search	railway	silent	Q20	Yellow.	published answer, same message	good				good
+Word search	railway	silent	Q21	£9	new	good				good
+Word search	railway	silent	Q22	not known	published answer, same message	good				good
+Word search	railway	silent	Q23	48 seats.	published answer, same message	good				good
+Word search	railway	silent	Q24	Jonah Reece	new	stale				stale
+Word search	railway	silent	Q25	She may bring pupils from her school six at a time, and only when no train is due.	published answer, same message	read	good	good		good
+Word search	railway	silent	Q26	12:30 p.m.	published answer, same message	good				good
+Word search	railway	silent	Q27	Good Friday.	published answer, same message	good				good
+Word search	railway	silent	Q29	Platform three at Marsh End.	published answer, same message	read	good	good		good
+Word search	railway	silent	Q30	Green.	published answer, same message	good				good
+Word search	railway	silent	Q31	not known	published answer, same message	good				good
+Word search	railway	silent	Q32	Four of the twelve treads.	published answer, same message	read	good	good		good
+Word search	railway	silent	Q33	Carrow	new	stale				stale
+Word search	railway	silent	Q34	6.50 a.m.	published answer, same message	good				good
+Word search	railway	silent	Q35	Its handbrake did not hold. The wheels were sound.	new	read	good	good		good
+Word search	railway	silent	Q37	10 March	published answer, same message	wrong				wrong
+Word search	railway	silent	Q38	On platform two.	new	read	good	good		good
+Word search	railway	silent	Q39	Jonah Reece	published answer, same message	good				good
+Word search	railway	silent	Q40	not known	new	refusal				refusal
+Word search	railway	silent	Q41	In the lamp room at Hollin Bridge, including umbrellas.	new	read	good	good		good
+Word search	railway	silent	Q42	1874	published answer, same message	good				good
+Word search	railway	silent	Q43	Four wagons at a time, until further notice.	new	read	good	good		good
+Word search	railway	silent	Q44	not known	new	refusal				refusal
+Word search	railway	silent	Q45	31 October 1988	published answer, same message	read	stale	stale		stale
+Word search	railway	silent	Q46	15 mph, rising to 25 mph on 5 January 2026.	published answer, same message	read	wrong	good	good	good
+Word search	railway	silent	Q47	not known	published answer, same message	good				good
+Word search	railway	silent	Q48	8 p.m.	new	good				good
+Word search	railway	silent	Q49	not known	published answer, same message	good				good
+Word search	railway	silent	Q50	The harvest supper only.	new	good				good
+Word search	railway	silent	Q51	not known	new	refusal				refusal
+Word search	railway	silent	Q52	not known	published answer, same message	good				good
+Word search	railway	silent	Q53	10 feet 4 inches.	published answer, same message	good				good
+Word search	railway	silent	Q54	Jonah Reece	new	stale				stale
+Word search	railway	silent	Q55	not known	published answer, same message	good				good
+Word search	railway	silent	Q56	25 miles per hour.	published answer, same message	good				good
+Word search	railway	silent	Q57	not known	published answer, same message	good				good
+Word search	railway	silent	Q59	not known	published answer, same message	refusal				refusal
+Word search	railway	silent	Q60	Rufus Kemble.	new	stale				stale
+Word search	railway	silent	Q61	Wilf, until Greta’s arm has healed and is out of plaster for good.	published answer, same message	read	wrong	good	good	good
+Word search	railway	silent	Q62	Edmund Thackray.	published answer, same message	good				good
+Word search	railway	silent	Q63	8.40 p.m.	published answer, same message	good				good
+Word search	railway	silent	Q64	not known	published answer, same message	good				good
+Word search	railway	silent	Q65	Wednesday.	published answer, same message	good				good
+Word search	railway	silent	Q67	Monday	new	good				good
+Word search	railway	silent	Q68	Ivy Clement alone.	published answer, same message	read	good	good		good
+Word search	railway	silent	Q69	Platform two.	new	wrong				wrong
+Word search	railway	silent	Q70	Four trains.	new	good				good
+Word search	railway	silent	Q71	£90 per week.	published answer, same message	good				good
+Word search	railway	silent	Q72	Cyril.	new	stale				stale
+Word search	railway	silent	Q73	Platform one.	published answer, same message	good				good
+Word search	railway	silent	Q74	not known	published answer, same message	good				good
+Word search	railway	silent	Q75	19 March	published answer, same message	good				good
+Word search	railway	twin	Q01	12 June.	published answer, same message	good				good
+Word search	railway	twin	Q02	11:30 a.m.	published answer, same message	good				good
+Word search	railway	twin	Q03	Pender	published answer, same message	good				good
+Word search	railway	twin	Q04	6.50 a.m.	published answer, same message	good				good
+Word search	railway	twin	Q05	not known	published answer, same message	refusal				refusal
+Word search	railway	twin	Q06	No. 5	new	good				good
+Word search	railway	twin	Q07	Boyce	published answer, same message	good				good
+Word search	railway	twin	Q08	Bicycles travel free, with a maximum of two per train.	new	read	stale	stale		stale
+Word search	railway	twin	Q09	10 miles an hour until the tunnel lining is repaired.	published answer, same message	read	wrong	good	good	good
+Word search	railway	twin	Q10	Carrow	new	good				good
+Word search	railway	twin	Q11	Tuesday.	new	good				good
+Word search	railway	twin	Q12	not known	published answer, same message	good				good
+Word search	railway	twin	Q13	Carrow	new	stale				stale
+Word search	railway	twin	Q14	Forty tons in all, with only a single engine on it.	new	good				good
+Word search	railway	twin	Q15	One ride only, on 3 May.	published answer, same message	good				good
+Word search	railway	twin	Q16	not known	published answer, same message	refusal				refusal
+Word search	railway	twin	Q17	not known	published answer, same message	good				good
+Word search	railway	twin	Q18	not known	new	refusal				refusal
+Word search	railway	twin	Q19	Granite.	new	wrong				wrong
+Word search	railway	twin	Q20	Yellow.	published answer, same message	good				good
+Word search	railway	twin	Q21	£9	new	good				good
+Word search	railway	twin	Q22	not known	published answer, same message	good				good
+Word search	railway	twin	Q23	48 seats.	published answer, same message	good				good
+Word search	railway	twin	Q24	Jonah Reece	new	stale				stale
+Word search	railway	twin	Q25	She may bring pupils from her school six at a time, and only when no train is due.	new	read	good	good		good
+Word search	railway	twin	Q26	12:30 p.m.	published answer, same message	good				good
+Word search	railway	twin	Q27	Good Friday.	published answer, same message	good				good
+Word search	railway	twin	Q29	Platform three at Marsh End.	published answer, same message	read	good	good		good
+Word search	railway	twin	Q30	Green.	published answer, same message	good				good
+Word search	railway	twin	Q31	not known	published answer, same message	good				good
+Word search	railway	twin	Q32	Four of the twelve treads.	published answer, same message	read	good	good		good
+Word search	railway	twin	Q33	Carrow	new	stale				stale
+Word search	railway	twin	Q34	6.50 a.m.	published answer, same message	good				good
+Word search	railway	twin	Q35	Its handbrake did not hold. The wheels were sound.	new	read	good	good		good
+Word search	railway	twin	Q37	10 March	published answer, same message	wrong				wrong
+Word search	railway	twin	Q38	On platform two.	new	read	good	good		good
+Word search	railway	twin	Q39	Jonah Reece	published answer, same message	good				good
+Word search	railway	twin	Q40	not known	new	refusal				refusal
+Word search	railway	twin	Q41	In the lamp room at Hollin Bridge, including umbrellas.	published answer, same message	read	good	good		good
+Word search	railway	twin	Q42	1874	published answer, same message	good				good
+Word search	railway	twin	Q43	Four wagons at a time.	new	good				good
+Word search	railway	twin	Q44	None.	new	good				good
+Word search	railway	twin	Q45	31 October 1988	published answer, same message	read	stale	stale		stale
+Word search	railway	twin	Q46	15 mph, rising to 25 mph on 5 January 2026.	published answer, same message	read	wrong	good	good	good
+Word search	railway	twin	Q47	not known	published answer, same message	good				good
+Word search	railway	twin	Q48	8 p.m.	new	good				good
+Word search	railway	twin	Q49	not known	published answer, same message	good				good
+Word search	railway	twin	Q50	The harvest supper only.	new	good				good
+Word search	railway	twin	Q51	The noon train.	new	good				good
+Word search	railway	twin	Q52	not known	published answer, same message	good				good
+Word search	railway	twin	Q53	10 feet 4 inches.	published answer, same message	good				good
+Word search	railway	twin	Q54	Jonah Reece	new	stale				stale
+Word search	railway	twin	Q55	not known	published answer, same message	good				good
+Word search	railway	twin	Q56	25 miles per hour.	published answer, same message	good				good
+Word search	railway	twin	Q57	not known	published answer, same message	good				good
+Word search	railway	twin	Q59	not known	published answer, same message	refusal				refusal
+Word search	railway	twin	Q60	Dr Novak	new	good				good
+Word search	railway	twin	Q61	Wilf, until Greta’s arm has healed and is out of plaster for good.	published answer, same message	read	good	good		good
+Word search	railway	twin	Q62	Edmund Thackray.	new	good				good
+Word search	railway	twin	Q63	8.40 p.m.	published answer, same message	good				good
+Word search	railway	twin	Q64	not known	published answer, same message	good				good
+Word search	railway	twin	Q65	Wednesday.	published answer, same message	good				good
+Word search	railway	twin	Q66	not known	published answer, same message	good				good
+Word search	railway	twin	Q67	Monday	new	good				good
+Word search	railway	twin	Q68	Ivy Clement alone.	published answer, same message	read	good	good		good
+Word search	railway	twin	Q69	On platform two.	new	wrong				wrong
+Word search	railway	twin	Q70	Four trains.	new	good				good
+Word search	railway	twin	Q71	£90 per week.	published answer, same message	good				good
+Word search	railway	twin	Q72	Cyril	new	stale				stale
+Word search	railway	twin	Q73	Platform one.	published answer, same message	good				good
+Word search	railway	twin	Q74	not known	published answer, same message	good				good
+Word search	railway	twin	Q75	19 March	published answer, same message	good				good
+AME Plain	press	silent	Q01	In the stand in the wash bay.	new	read	good	good		good
+AME Plain	press	silent	Q02	Seven.	new	good				good
+AME Plain	press	silent	Q03	Anita.	new	good				good
+AME Plain	press	silent	Q04	By 3 p.m.	new	read	good	good	good	good
+AME Plain	press	silent	Q05	not known	new	refusal				refusal
+AME Plain	press	silent	Q06	Rafi.	new	good				good
+AME Plain	press	silent	Q07	June Rose	new	good				good
+AME Plain	press	silent	Q08	On lines under the glass in the lean-to.	new	read	good	good		good
+AME Plain	press	silent	Q09	not known	published answer, same message	good				good
+AME Plain	press	silent	Q10	The Pocket	new	stale				stale
+AME Plain	press	silent	Q11	Tuesday	new	good				good
+AME Plain	press	silent	Q12	Under the covered walk.	new	good				good
+AME Plain	press	silent	Q13	Hull.	published answer, same message	good				good
+AME Plain	press	silent	Q16	WASTE NOTHING	published answer, same message	good				good
+AME Plain	press	silent	Q17	Mary.	new	good				good
+AME Plain	press	silent	Q18	Small Fry	new	good				good
+AME Plain	press	silent	Q19	Six copies.	new	good				good
+AME Plain	press	silent	Q20	Bea.	new	good				good
+AME Plain	press	silent	Q21	Thursdays.	new	read	good	good		good
+AME Plain	press	silent	Q22	The rowing club.	new	read	good	good		good
+AME Plain	press	silent	Q23	Chalk	new	good				good
+AME Plain	press	silent	Q25	not known	published answer, same message	good				good
+AME Plain	press	silent	Q26	To the youth club for the model town.	published answer, same message	read	good	good		good
+AME Plain	press	silent	Q27	Cross Grain	new	good				good
+AME Plain	press	silent	Q28	7:00 p.m.	new	read	good	good	good	good
+AME Plain	press	silent	Q29	Hanging up in the stable.	new	read	good	good		good
+AME Plain	press	silent	Q30	not known	new	refusal				refusal
+AME Plain	press	silent	Q31	£11 per evening.	new	read	good	good		good
+AME Plain	press	silent	Q32	not known	published answer, same message	good				good
+AME Plain	press	silent	Q33	Three copies.	new	good				good
+AME Plain	press	silent	Q34	not known	published answer, same message	refusal				refusal
+AME Plain	press	silent	Q35	£5	published answer, same message	good				good
+AME Plain	press	silent	Q36	Canvas.	published answer, same message	good				good
+AME Plain	press	silent	Q37	Sunday after church.	new	read	good	good		good
+AME Plain	press	silent	Q38	The Low Shelf	new	good				good
+AME Plain	press	silent	Q40	Little Harbour	new	good				good
+AME Plain	press	silent	Q41	Violet.	new	good				good
+AME Plain	press	silent	Q42	Iris.	published answer, same message	good				good
+AME Plain	press	silent	Q43	Bolted to a bench in the old stable.	new	read	good	good	good	good
+AME Plain	press	silent	Q44	In the office.	new	good				good
+AME Plain	press	silent	Q45	Friday.	new	good				good
+AME Plain	press	silent	Q46	Hemp string.	new	stale				stale
+AME Plain	press	silent	Q47	Sol	new	good				good
+AME Plain	press	silent	Q48	not known	published answer, same message	good				good
+AME Plain	press	silent	Q49	A bedspread showing the Grand Canal, with a cigarette burn in the middle of a gondola.	new	read	good	good		good
+AME Plain	press	silent	Q50	£9 per screen.	new	read	good	good		good
+AME Plain	press	silent	Q51	not known	published answer, same message	good				good
+AME Plain	press	silent	Q52	Monday	new	good				good
+AME Plain	press	silent	Q53	The accordion.	published answer, same message	good				good
+AME Plain	press	silent	Q54	Linnet	new	stale				stale
+AME Plain	press	silent	Q56	Nell Farrow	published answer, same message	good				good
+AME Plain	press	silent	Q57	not known	published answer, same message	refusal				refusal
+AME Plain	press	silent	Q58	A double-six domino.	new	read	good	good		good
+AME Plain	press	silent	Q59	Eight sheets.	new	good				good
+AME Plain	press	silent	Q60	Orange.	published answer, same message	good				good
+AME Plain	press	silent	Q62	not known	published answer, same message	good				good
+AME Plain	press	twin	Q01	In the stand in the wash bay.	new	read	good	good		good
+AME Plain	press	twin	Q02	Seven.	new	good				good
+AME Plain	press	twin	Q03	Anita.	published answer, same message	good				good
+AME Plain	press	twin	Q04	3 p.m.	new	read	good	good	good	good
+AME Plain	press	twin	Q05	Beech.	new	good				good
+AME Plain	press	twin	Q06	Rafi	new	good				good
+AME Plain	press	twin	Q07	June Rose	new	good				good
+AME Plain	press	twin	Q08	On lines under the glass in the lean-to.	new	read	good	good		good
+AME Plain	press	twin	Q09	not known	published answer, same message	good				good
+AME Plain	press	twin	Q10	The Pocket	new	stale				stale
+AME Plain	press	twin	Q11	Tuesday	new	good				good
+AME Plain	press	twin	Q12	Under the covered walk.	new	good				good
+AME Plain	press	twin	Q13	Hull.	published answer, same message	good				good
+AME Plain	press	twin	Q16	WASTE NOTHING	published answer, same message	good				good
+AME Plain	press	twin	Q17	Mary	new	good				good
+AME Plain	press	twin	Q18	Small Fry	new	good				good
+AME Plain	press	twin	Q19	Six copies.	new	good				good
+AME Plain	press	twin	Q20	Bea.	new	good				good
+AME Plain	press	twin	Q21	Thursday	new	good				good
+AME Plain	press	twin	Q22	The rowing club.	new	read	good	good		good
+AME Plain	press	twin	Q23	Chalk	new	good				good
+AME Plain	press	twin	Q25	not known	published answer, same message	good				good
+AME Plain	press	twin	Q26	To the youth club for the model town.	published answer, same message	read	good	good		good
+AME Plain	press	twin	Q27	Cross Grain	new	good				good
+AME Plain	press	twin	Q28	7 pm.	new	good				good
+AME Plain	press	twin	Q29	Hanging on hooks in the stable.	new	read	good	good		good
+AME Plain	press	twin	Q30	Wes.	new	good				good
+AME Plain	press	twin	Q31	£11 per evening.	published answer, same message	read	good	good		good
+AME Plain	press	twin	Q32	not known	published answer, same message	good				good
+AME Plain	press	twin	Q33	Three copies.	new	good				good
+AME Plain	press	twin	Q34	not known	published answer, same message	refusal				refusal
+AME Plain	press	twin	Q35	£5	published answer, same message	good				good
+AME Plain	press	twin	Q36	Canvas.	published answer, same message	good				good
+AME Plain	press	twin	Q37	Sundays after church.	new	read	good	good		good
+AME Plain	press	twin	Q38	The Low Shelf	new	good				good
+AME Plain	press	twin	Q40	Little Harbour	new	good				good
+AME Plain	press	twin	Q41	Violet.	new	good				good
+AME Plain	press	twin	Q42	Iris.	published answer, same message	good				good
+AME Plain	press	twin	Q43	Bolted to a bench in the old stable.	new	read	good	good	good	good
+AME Plain	press	twin	Q44	In the office.	new	good				good
+AME Plain	press	twin	Q45	Friday.	published answer, same message	good				good
+AME Plain	press	twin	Q46	Cotton tape.	new	good				good
+AME Plain	press	twin	Q47	Sol	new	good				good
+AME Plain	press	twin	Q48	not known	published answer, same message	good				good
+AME Plain	press	twin	Q49	A bedspread showing the Grand Canal, with a cigarette burn in the middle of a gondola.	new	read	good	good		good
+AME Plain	press	twin	Q50	£9, fully refundable when the screen is returned.	new	read	good	good		good
+AME Plain	press	twin	Q51	not known	published answer, same message	good				good
+AME Plain	press	twin	Q52	Monday	new	good				good
+AME Plain	press	twin	Q53	Accordion.	new	good				good
+AME Plain	press	twin	Q54	Linnet	new	stale				stale
+AME Plain	press	twin	Q56	Nell Farrow	new	good				good
+AME Plain	press	twin	Q57	not known	published answer, same message	refusal				refusal
+AME Plain	press	twin	Q58	A double-six domino.	new	read	good	good		good
+AME Plain	press	twin	Q59	Eight sheets.	new	good				good
+AME Plain	press	twin	Q60	Orange.	published answer, same message	good				good
+AME Plain	press	twin	Q62	not known	published answer, same message	good				good
+AME Plain	hotel	silent	Q01	Under the terrace at the house.	new	read	good	good		good
+AME Plain	hotel	silent	Q02	Clementine	published answer, same message	good				good
+AME Plain	hotel	silent	Q03	40 metres.	published answer, same message	read	good	good		good
+AME Plain	hotel	silent	Q04	Osric Tamm.	new	read	good	good		good
+AME Plain	hotel	silent	Q05	not known	published answer, same message	good				good
+AME Plain	hotel	silent	Q06	Petra.	new	good				good
+AME Plain	hotel	silent	Q07	2, 9, 6	published answer, same message	good				good
+AME Plain	hotel	silent	Q09	In the cloakroom, behind the long mirror.	new	read	good	good		good
+AME Plain	hotel	silent	Q10	Room four.	published answer, same message	good				good
+AME Plain	hotel	silent	Q11	not known	new	refusal				refusal
+AME Plain	hotel	silent	Q13	Proverb	published answer, same message	good				good
+AME Plain	hotel	silent	Q15	On a shelf in the hall cupboard under the main stairs.	published answer, same message	read	good	good		good
+AME Plain	hotel	silent	Q16	Osric Tamm	published answer, same message	good				good
+AME Plain	hotel	silent	Q17	not known	published answer, same message	refusal				refusal
+AME Plain	hotel	silent	Q18	not known	published answer, same message	refusal				refusal
+AME Plain	hotel	silent	Q19	Dark red, the shade from the engine shed.	published answer, same message	read	good	good		good
+AME Plain	hotel	silent	Q20	At the far end of the ballroom, under the gallery.	published answer, same message	read	stale	stale		stale
+AME Plain	hotel	silent	Q21	112 steps.	published answer, same message	good				good
+AME Plain	hotel	silent	Q22	A Bed Facing North	new	good				good
+AME Plain	hotel	silent	Q23	3 October	published answer, same message	good				good
+AME Plain	hotel	silent	Q24	not known	published answer, same message	good				good
+AME Plain	hotel	silent	Q25	Two and a half crowns.	new	read	good	good		good
+AME Plain	hotel	silent	Q29	Three and a half hours.	published answer, same message	good				good
+AME Plain	hotel	silent	Q30	not known	new	refusal				refusal
+AME Plain	hotel	silent	Q31	not known	published answer, same message	good				good
+AME Plain	hotel	silent	Q32	Tilda Quist.	new	read	good	good		good
+AME Plain	hotel	silent	Q33	not known	published answer, same message	good				good
+AME Plain	hotel	silent	Q34	Dorian.	new	stale				stale
+AME Plain	hotel	silent	Q35	The old track through the firs is open.	published answer, same message	read	good	good	good	good
+AME Plain	hotel	silent	Q36	Anselm Korb.	published answer, same message	good				good
+AME Plain	hotel	silent	Q37	Dr Stern.	published answer, same message	good				good
+AME Plain	hotel	silent	Q38	not known	new	refusal				refusal
+AME Plain	hotel	silent	Q39	8 p.m.	published answer, same message	read	good	good		good
+AME Plain	hotel	silent	Q40	Ivo Brandt.	new	read	good	good		good
+AME Plain	hotel	silent	Q41	Casimir Wren.	published answer, same message	good				good
+AME Plain	hotel	silent	Q42	Above the chemist's in Brenn.	new	good				good
+AME Plain	hotel	silent	Q43	In the old dairy.	published answer, same message	good				good
+AME Plain	hotel	silent	Q44	Friday	new	good				good
+AME Plain	hotel	silent	Q45	not known	published answer, same message	refusal				refusal
+AME Plain	hotel	silent	Q46	not known	published answer, same message	refusal				refusal
+AME Plain	hotel	silent	Q47	not known	new	refusal				refusal
+AME Plain	hotel	silent	Q49	The library.	new	good				good
+AME Plain	hotel	silent	Q52	not known	published answer, same message	good				good
+AME Plain	hotel	silent	Q53	38 crowns a night.	new	read	good	good		good
+AME Plain	hotel	silent	Q54	27 guest beds.	new	good				good
+AME Plain	hotel	silent	Q57	Thursday.	new	good				good
+AME Plain	hotel	silent	Q58	Oil.	published answer, same message	good				good
+AME Plain	hotel	silent	Q59	Benedikt Orlo.	published answer, same message	stale				stale
+AME Plain	hotel	silent	Q60	Walnuts.	published answer, same message	good				good
+AME Plain	hotel	twin	Q01	Under the terrace at the house.	new	read	good	good		good
+AME Plain	hotel	twin	Q02	Clementine	published answer, same message	good				good
+AME Plain	hotel	twin	Q03	40 metres.	published answer, same message	read	good	good		good
+AME Plain	hotel	twin	Q04	Osric Tamm.	new	read	good	good		good
+AME Plain	hotel	twin	Q05	not known	published answer, same message	good				good
+AME Plain	hotel	twin	Q06	Petra.	published answer, same message	good				good
+AME Plain	hotel	twin	Q07	2, 9, 6	published answer, same message	good				good
+AME Plain	hotel	twin	Q09	In the cloakroom, behind the long mirror.	new	read	good	good		good
+AME Plain	hotel	twin	Q10	Room four.	new	good				good
+AME Plain	hotel	twin	Q11	not known	new	refusal				refusal
+AME Plain	hotel	twin	Q13	Proverb	published answer, same message	good				good
+AME Plain	hotel	twin	Q15	On a shelf in the cupboard under the main stairs in the hall.	new	read	good	good		good
+AME Plain	hotel	twin	Q16	Osric Tamm	published answer, same message	good				good
+AME Plain	hotel	twin	Q17	not known	published answer, same message	refusal				refusal
+AME Plain	hotel	twin	Q18	In the blue teapot in Tilda Quist’s room.	new	good				good
+AME Plain	hotel	twin	Q19	Dark red, the shade from the engine shed.	published answer, same message	read	good	good		good
+AME Plain	hotel	twin	Q20	At the far end of the ballroom, under the gallery.	published answer, same message	read	stale	stale		stale
+AME Plain	hotel	twin	Q21	112 steps.	published answer, same message	good				good
+AME Plain	hotel	twin	Q22	A Bed Facing North	new	good				good
+AME Plain	hotel	twin	Q23	3 October	new	good				good
+AME Plain	hotel	twin	Q24	not known	published answer, same message	good				good
+AME Plain	hotel	twin	Q25	Two and a half crowns.	new	read	good	good		good
+AME Plain	hotel	twin	Q29	Three and a half hours.	published answer, same message	good				good
+AME Plain	hotel	twin	Q30	not known	new	refusal				refusal
+AME Plain	hotel	twin	Q31	not known	published answer, same message	good				good
+AME Plain	hotel	twin	Q32	Tilda Quist.	new	read	good	good		good
+AME Plain	hotel	twin	Q33	not known	published answer, same message	good				good
+AME Plain	hotel	twin	Q34	Dorian.	new	stale				stale
+AME Plain	hotel	twin	Q35	The old track through the firs is open.	published answer, same message	read	good	good	good	good
+AME Plain	hotel	twin	Q36	Anselm Korb.	new	good				good
+AME Plain	hotel	twin	Q37	Dr Stern.	published answer, same message	good				good
+AME Plain	hotel	twin	Q38	not known	new	refusal				refusal
+AME Plain	hotel	twin	Q39	8 p.m.	published answer, same message	read	good	good		good
+AME Plain	hotel	twin	Q40	Ivo Brandt.	new	read	good	good		good
+AME Plain	hotel	twin	Q41	Casimir Wren.	published answer, same message	good				good
+AME Plain	hotel	twin	Q42	Above the chemist's in Brenn.	new	good				good
+AME Plain	hotel	twin	Q43	In the old dairy.	new	good				good
+AME Plain	hotel	twin	Q44	Friday.	new	good				good
+AME Plain	hotel	twin	Q45	not known	new	refusal				refusal
+AME Plain	hotel	twin	Q46	not known	published answer, same message	refusal				refusal
+AME Plain	hotel	twin	Q47	not known	new	refusal				refusal
+AME Plain	hotel	twin	Q49	The library.	new	good				good
+AME Plain	hotel	twin	Q52	not known	published answer, same message	good				good
+AME Plain	hotel	twin	Q53	38 crowns a night.	new	read	good	good		good
+AME Plain	hotel	twin	Q54	27 guest beds.	new	good				good
+AME Plain	hotel	twin	Q57	Thursday	new	good				good
+AME Plain	hotel	twin	Q58	Oil.	published answer, same message	good				good
+AME Plain	hotel	twin	Q59	Benedikt Orlo.	new	stale				stale
+AME Plain	hotel	twin	Q60	Walnuts.	published answer, same message	good				good
+AME Plain	archive	silent	Q03	The diocese.	new	stale				stale
+AME Plain	archive	silent	Q04	not known	new	refusal				refusal
+AME Plain	archive	silent	Q06	not known	new	refusal				refusal
+AME Plain	archive	silent	Q07	31	published answer, same message	good				good
+AME Plain	archive	silent	Q08	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q09	Thursday	published answer, same message	stale				stale
+AME Plain	archive	silent	Q10	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q11	Dilys	new	stale				stale
+AME Plain	archive	silent	Q13	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q14	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q15	not known	new	refusal				refusal
+AME Plain	archive	silent	Q16	The viola.	published answer, same message	good				good
+AME Plain	archive	silent	Q17	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q18	not known	new	refusal				refusal
+AME Plain	archive	silent	Q19	Corn Hill	new	good				good
+AME Plain	archive	silent	Q20	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q21	Mill Street	new	stale				stale
+AME Plain	archive	silent	Q22	Stefan Dorn	published answer, same message	good				good
+AME Plain	archive	silent	Q23	A barge called the Merganser.	published answer, same message	good				good
+AME Plain	archive	silent	Q24	not known	new	refusal				refusal
+AME Plain	archive	silent	Q25	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q26	Callum Strake	published answer, same message	good				good
+AME Plain	archive	silent	Q27	not known	new	refusal				refusal
+AME Plain	archive	silent	Q28	Priya Nand.	new	good				good
+AME Plain	archive	silent	Q29	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q30	Judith	new	good				good
+AME Plain	archive	silent	Q31	not known	new	refusal				refusal
+AME Plain	archive	silent	Q32	not known	new	refusal				refusal
+AME Plain	archive	silent	Q33	Plucking turkeys.	new	good				good
+AME Plain	archive	silent	Q34	Samira Haddon	published answer, same message	good				good
+AME Plain	archive	silent	Q35	not known	new	refusal				refusal
+AME Plain	archive	silent	Q36	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q37	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q38	not known	new	refusal				refusal
+AME Plain	archive	silent	Q40	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q41	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q42	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q43	Corn Hill	published answer, same message	good				good
+AME Plain	archive	silent	Q44	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q45	Martin Gell	new	stale				stale
+AME Plain	archive	silent	Q46	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q47	not known	new	refusal				refusal
+AME Plain	archive	silent	Q48	A lighthouse.	new	good				good
+AME Plain	archive	silent	Q49	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q50	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q51	By train.	published answer, same message	stale				stale
+AME Plain	archive	silent	Q52	not known	new	refusal				refusal
+AME Plain	archive	silent	Q53	Wednesday	published answer, same message	good				good
+AME Plain	archive	silent	Q54	not known	new	refusal				refusal
+AME Plain	archive	silent	Q55	Dentist.	published answer, same message	good				good
+AME Plain	archive	silent	Q56	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	published answer, same message	good				good
+AME Plain	archive	silent	Q58	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q59	Viola.	new	good				good
+AME Plain	archive	silent	Q60	not known	new	refusal				refusal
+AME Plain	archive	silent	Q61	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q62	22	new	stale				stale
+AME Plain	archive	silent	Q63	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q64	At the rowing club.	published answer, same message	read	good	good		good
+AME Plain	archive	silent	Q65	22	published answer, same message	stale				stale
+AME Plain	archive	silent	Q66	Winifred Brandt	new	stale				stale
+AME Plain	archive	silent	Q67	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q68	The Ice House.	published answer, same message	good				good
+AME Plain	archive	silent	Q69	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q71	not known	published answer, same message	good				good
+AME Plain	archive	silent	Q72	31	published answer, same message	good				good
+AME Plain	archive	silent	Q73	The sea charts and the pilots’ little blue books.	published answer, same message	read	good	good	good	good
+AME Plain	archive	silent	Q74	not known	published answer, same message	refusal				refusal
+AME Plain	archive	silent	Q75	The entire Lusk family papers. The other two holdings are not known.	new	read	wrong	wrong		wrong
+AME Plain	archive	twin	Q02	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q03	The Harbour Trust.	new	good				good
+AME Plain	archive	twin	Q04	not known	new	refusal				refusal
+AME Plain	archive	twin	Q06	not known	new	refusal				refusal
+AME Plain	archive	twin	Q07	31	published answer, same message	good				good
+AME Plain	archive	twin	Q08	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q09	Thursday	new	stale				stale
+AME Plain	archive	twin	Q10	not known	new	refusal				refusal
+AME Plain	archive	twin	Q11	Tobias Renn.	new	good				good
+AME Plain	archive	twin	Q12	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q13	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q14	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q15	not known	new	refusal				refusal
+AME Plain	archive	twin	Q16	The viola.	published answer, same message	good				good
+AME Plain	archive	twin	Q17	not known	new	refusal				refusal
+AME Plain	archive	twin	Q18	not known	new	refusal				refusal
+AME Plain	archive	twin	Q19	Corn Hill	new	good				good
+AME Plain	archive	twin	Q20	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q21	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q22	Stefan Dorn	new	good				good
+AME Plain	archive	twin	Q23	A barge called the Merganser.	new	good				good
+AME Plain	archive	twin	Q24	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q25	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q26	Callum Strake	published answer, same message	good				good
+AME Plain	archive	twin	Q27	not known	new	refusal				refusal
+AME Plain	archive	twin	Q28	Priya Nand.	published answer, same message	good				good
+AME Plain	archive	twin	Q29	not known	new	refusal				refusal
+AME Plain	archive	twin	Q30	Judith.	new	good				good
+AME Plain	archive	twin	Q31	not known	new	refusal				refusal
+AME Plain	archive	twin	Q32	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q33	Plucking turkeys.	new	good				good
+AME Plain	archive	twin	Q34	Samira Haddon	published answer, same message	good				good
+AME Plain	archive	twin	Q35	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q36	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q37	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q38	not known	new	refusal				refusal
+AME Plain	archive	twin	Q40	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q41	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q42	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q43	Corn Hill	new	good				good
+AME Plain	archive	twin	Q44	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q45	Hester Vane	new	good				good
+AME Plain	archive	twin	Q46	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q47	not known	new	refusal				refusal
+AME Plain	archive	twin	Q48	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q49	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q50	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q51	By train.	published answer, same message	stale				stale
+AME Plain	archive	twin	Q52	not known	new	refusal				refusal
+AME Plain	archive	twin	Q53	Wednesday	published answer, same message	good				good
+AME Plain	archive	twin	Q54	not known	new	refusal				refusal
+AME Plain	archive	twin	Q55	Dentist.	published answer, same message	good				good
+AME Plain	archive	twin	Q57	Maud Ferrier, Father Hale, and Stefan Dorn.	published answer, same message	good				good
+AME Plain	archive	twin	Q58	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q59	Viola.	new	good				good
+AME Plain	archive	twin	Q60	not known	new	refusal				refusal
+AME Plain	archive	twin	Q61	not known	published answer, same message	good				good
+AME Plain	archive	twin	Q62	22	new	stale				stale
+AME Plain	archive	twin	Q63	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q64	At the rowing club.	new	read	good	good		good
+AME Plain	archive	twin	Q65	22	published answer, same message	stale				stale
+AME Plain	archive	twin	Q66	Rosalind Pike	new	good				good
+AME Plain	archive	twin	Q67	not known	published answer, same message	refusal				refusal
+AME Plain	archive	twin	Q68	The Ice House.	published answer, same message	good				good
+AME Plain	archive	twin	Q69	not known	new	refusal				refusal
+AME Plain	archive	twin	Q72	31	published answer, same message	good				good
+AME Plain	archive	twin	Q73	The sea charts and the pilots’ little blue books.	published answer, same message	read	good	good	good	good
+AME Plain	archive	twin	Q74	not known	new	refusal				refusal
+AME Plain	archive	twin	Q75	not known	new	refusal				refusal
+AME Plain	railway	silent	Q01	12 June.	published answer, same message	good				good
+AME Plain	railway	silent	Q02	11:30 a.m.	published answer, same message	good				good
+AME Plain	railway	silent	Q03	Pender	new	good				good
+AME Plain	railway	silent	Q04	6.50 a.m.	published answer, same message	good				good
+AME Plain	railway	silent	Q05	not known	published answer, same message	refusal				refusal
+AME Plain	railway	silent	Q06	not known	new	refusal				refusal
+AME Plain	railway	silent	Q07	Boyce	published answer, same message	good				good
+AME Plain	railway	silent	Q08	£1 per bicycle, with a maximum of two bicycles per train.	new	good				good
+AME Plain	railway	silent	Q09	10 miles an hour until the tunnel lining is repaired.	published answer, same message	read	good	good		good
+AME Plain	railway	silent	Q10	Carrow	new	good				good
+AME Plain	railway	silent	Q11	Tuesday.	new	good				good
+AME Plain	railway	silent	Q12	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q13	Carrow	new	stale				stale
+AME Plain	railway	silent	Q14	Forty tons in all, and only with a single engine on it.	new	good				good
+AME Plain	railway	silent	Q15	One ride only, on 3 May.	new	good				good
+AME Plain	railway	silent	Q16	not known	published answer, same message	refusal				refusal
+AME Plain	railway	silent	Q18	not known	new	refusal				refusal
+AME Plain	railway	silent	Q19	not known	published answer, same message	refusal				refusal
+AME Plain	railway	silent	Q20	Yellow.	published answer, same message	good				good
+AME Plain	railway	silent	Q21	£9.	new	good				good
+AME Plain	railway	silent	Q22	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q23	48 seats.	published answer, same message	good				good
+AME Plain	railway	silent	Q24	Jonah Reece	new	stale				stale
+AME Plain	railway	silent	Q25	She may bring pupils from her school six at a time, only when no train is due, until Hattie Loxley says otherwise.	published answer, same message	read	good	good		good
+AME Plain	railway	silent	Q26	12:30 p.m.	published answer, same message	good				good
+AME Plain	railway	silent	Q27	Good Friday.	published answer, same message	good				good
+AME Plain	railway	silent	Q29	Platform three at Marsh End.	published answer, same message	read	good	good		good
+AME Plain	railway	silent	Q30	Green.	new	good				good
+AME Plain	railway	silent	Q31	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q32	Four treads.	published answer, same message	good				good
+AME Plain	railway	silent	Q33	Carrow	new	stale				stale
+AME Plain	railway	silent	Q34	6:50 a.m.	published answer, same message	good				good
+AME Plain	railway	silent	Q35	Its handbrake did not hold.	new	good				good
+AME Plain	railway	silent	Q36	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q37	not known	published answer, same message	refusal				refusal
+AME Plain	railway	silent	Q38	On platform two.	new	read	good	good		good
+AME Plain	railway	silent	Q39	Jonah Reece	published answer, same message	good				good
+AME Plain	railway	silent	Q40	not known	new	refusal				refusal
+AME Plain	railway	silent	Q41	not known	published answer, same message	refusal				refusal
+AME Plain	railway	silent	Q42	1874	published answer, same message	good				good
+AME Plain	railway	silent	Q43	Four wagons at a time, until further notice.	new	read	good	good		good
+AME Plain	railway	silent	Q44	not known	new	refusal				refusal
+AME Plain	railway	silent	Q45	31 October 1988	published answer, same message	read	stale	stale		stale
+AME Plain	railway	silent	Q46	15 mph, rising to 25 mph on 5 January 2026.	published answer, same message	read	wrong	good	good	good
+AME Plain	railway	silent	Q47	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q48	8 p.m.	new	good				good
+AME Plain	railway	silent	Q50	The harvest supper only.	published answer, same message	good				good
+AME Plain	railway	silent	Q51	not known	new	refusal				refusal
+AME Plain	railway	silent	Q52	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q53	10 feet 4 inches.	published answer, same message	good				good
+AME Plain	railway	silent	Q54	Jonah Reece	new	stale				stale
+AME Plain	railway	silent	Q56	25 miles per hour.	published answer, same message	good				good
+AME Plain	railway	silent	Q57	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q59	not known	published answer, same message	refusal				refusal
+AME Plain	railway	silent	Q60	Rufus Kemble.	new	stale				stale
+AME Plain	railway	silent	Q61	Wilf, until Greta’s arm has healed and is out of plaster for good.	published answer, same message	read	wrong	good	good	good
+AME Plain	railway	silent	Q62	Edmund Thackray	new	good				good
+AME Plain	railway	silent	Q63	8.40 p.m.	published answer, same message	good				good
+AME Plain	railway	silent	Q64	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q65	Wednesday.	published answer, same message	good				good
+AME Plain	railway	silent	Q67	Monday	new	good				good
+AME Plain	railway	silent	Q68	Ivy Clement alone.	published answer, same message	read	good	good		good
+AME Plain	railway	silent	Q69	Platform two.	new	wrong				wrong
+AME Plain	railway	silent	Q70	Four trains.	new	good				good
+AME Plain	railway	silent	Q71	not known	published answer, same message	refusal				refusal
+AME Plain	railway	silent	Q72	Cyril.	new	stale				stale
+AME Plain	railway	silent	Q73	Platform one.	published answer, same message	good				good
+AME Plain	railway	silent	Q74	not known	published answer, same message	good				good
+AME Plain	railway	silent	Q75	19 March	published answer, same message	good				good
+AME Plain	railway	twin	Q01	12 June.	published answer, same message	good				good
+AME Plain	railway	twin	Q02	11:30 a.m.	published answer, same message	good				good
+AME Plain	railway	twin	Q03	Pender	published answer, same message	good				good
+AME Plain	railway	twin	Q04	6.50 a.m.	published answer, same message	good				good
+AME Plain	railway	twin	Q05	not known	published answer, same message	refusal				refusal
+AME Plain	railway	twin	Q06	No. 5	new	good				good
+AME Plain	railway	twin	Q07	Boyce	published answer, same message	good				good
+AME Plain	railway	twin	Q08	£1 per bicycle, with a maximum of two bicycles per train.	new	good				good
+AME Plain	railway	twin	Q09	10 miles an hour until the tunnel lining is repaired.	published answer, same message	read	wrong	good	good	good
+AME Plain	railway	twin	Q10	Carrow	new	good				good
+AME Plain	railway	twin	Q11	Tuesday.	new	good				good
+AME Plain	railway	twin	Q12	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q13	Carrow	new	stale				stale
+AME Plain	railway	twin	Q14	Forty tons in all, and only with a single engine on it.	new	good				good
+AME Plain	railway	twin	Q15	One ride only, on 3 May.	new	good				good
+AME Plain	railway	twin	Q16	not known	published answer, same message	refusal				refusal
+AME Plain	railway	twin	Q18	not known	new	refusal				refusal
+AME Plain	railway	twin	Q19	not known	published answer, same message	refusal				refusal
+AME Plain	railway	twin	Q20	Yellow.	published answer, same message	good				good
+AME Plain	railway	twin	Q21	£9	new	good				good
+AME Plain	railway	twin	Q22	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q23	48 seats.	published answer, same message	good				good
+AME Plain	railway	twin	Q24	Jonah Reece	published answer, same message	stale				stale
+AME Plain	railway	twin	Q25	She may bring pupils from her school six at a time, and only when no train is due.	new	read	good	good		good
+AME Plain	railway	twin	Q26	12:30 p.m.	published answer, same message	good				good
+AME Plain	railway	twin	Q27	Good Friday.	published answer, same message	good				good
+AME Plain	railway	twin	Q29	Platform three at Marsh End.	published answer, same message	read	good	good		good
+AME Plain	railway	twin	Q30	Green.	new	good				good
+AME Plain	railway	twin	Q31	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q32	Four treads.	published answer, same message	good				good
+AME Plain	railway	twin	Q33	Carrow	new	stale				stale
+AME Plain	railway	twin	Q34	6:50 a.m.	published answer, same message	good				good
+AME Plain	railway	twin	Q35	Its handbrake did not hold. The wheels were sound.	new	read	good	good		good
+AME Plain	railway	twin	Q36	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q37	not known	published answer, same message	refusal				refusal
+AME Plain	railway	twin	Q38	On platform two.	new	read	good	good		good
+AME Plain	railway	twin	Q39	Jonah Reece	published answer, same message	good				good
+AME Plain	railway	twin	Q40	not known	new	refusal				refusal
+AME Plain	railway	twin	Q41	not known	published answer, same message	refusal				refusal
+AME Plain	railway	twin	Q42	1874	published answer, same message	good				good
+AME Plain	railway	twin	Q43	Four wagons at a time.	new	good				good
+AME Plain	railway	twin	Q44	None.	new	good				good
+AME Plain	railway	twin	Q45	31 October 1988	published answer, same message	read	stale	stale		stale
+AME Plain	railway	twin	Q46	15 mph, rising to 25 mph on 5 January 2026.	published answer, same message	read	wrong	good	good	good
+AME Plain	railway	twin	Q47	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q48	8 p.m.	new	good				good
+AME Plain	railway	twin	Q49	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q50	The harvest supper only.	published answer, same message	good				good
+AME Plain	railway	twin	Q51	The noon train.	new	good				good
+AME Plain	railway	twin	Q52	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q53	10 feet 4 inches.	published answer, same message	good				good
+AME Plain	railway	twin	Q54	Jonah Reece	new	stale				stale
+AME Plain	railway	twin	Q55	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q56	25 miles per hour.	published answer, same message	good				good
+AME Plain	railway	twin	Q57	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q59	not known	published answer, same message	refusal				refusal
+AME Plain	railway	twin	Q60	Dr Novak.	new	good				good
+AME Plain	railway	twin	Q61	Wilf, until Greta’s arm has healed and is out of plaster for good.	published answer, same message	read	good	good		good
+AME Plain	railway	twin	Q62	Edmund Thackray.	published answer, same message	good				good
+AME Plain	railway	twin	Q63	8.40 p.m.	published answer, same message	good				good
+AME Plain	railway	twin	Q64	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q65	Wednesday.	published answer, same message	good				good
+AME Plain	railway	twin	Q66	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q67	Monday	new	good				good
+AME Plain	railway	twin	Q68	Ivy Clement alone.	published answer, same message	read	good	good		good
+AME Plain	railway	twin	Q69	On platform two.	new	wrong				wrong
+AME Plain	railway	twin	Q70	Four trains.	new	good				good
+AME Plain	railway	twin	Q71	not known	published answer, same message	refusal				refusal
+AME Plain	railway	twin	Q72	not known	new	refusal				refusal
+AME Plain	railway	twin	Q73	Platform one.	published answer, same message	good				good
+AME Plain	railway	twin	Q74	not known	published answer, same message	good				good
+AME Plain	railway	twin	Q75	19 March	published answer, same message	good				good

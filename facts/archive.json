@@ -1,0 +1,4160 @@
+{
+ "format": "novel-facts-v1",
+ "book": "archive",
+ "last_day": "2024-11-12",
+ "questions": {
+  "Q03": {
+   "facts": [
+    "F16"
+   ],
+   "answer": "the Harbour Trust",
+   "day": null
+  },
+  "Q04": {
+   "facts": [
+    "F24",
+    "F25"
+   ],
+   "answer": "a parrot",
+   "day": null
+  },
+  "Q06": {
+   "facts": [
+    "F22",
+    "F23"
+   ],
+   "answer": "selling ice cream",
+   "day": null
+  },
+  "Q07": {
+   "facts": [
+    "F05",
+    "F06"
+   ],
+   "answer": "31",
+   "day": null
+  },
+  "Q09": {
+   "facts": [
+    "F34",
+    "F35"
+   ],
+   "answer": "Friday",
+   "day": null
+  },
+  "Q10": {
+   "facts": [
+    "F17",
+    "F18"
+   ],
+   "answer": "a dentist",
+   "day": null
+  },
+  "Q11": {
+   "facts": [
+    "F01"
+   ],
+   "answer": "Tobias",
+   "day": null
+  },
+  "Q14": {
+   "facts": [
+    "F28",
+    "F29"
+   ],
+   "answer": "Thursday",
+   "day": null
+  },
+  "Q15": {
+   "facts": [
+    "F19",
+    "F20"
+   ],
+   "answer": "the accordion",
+   "day": null
+  },
+  "Q16": {
+   "facts": [
+    "F08"
+   ],
+   "answer": "the viola",
+   "day": null
+  },
+  "Q17": {
+   "facts": [
+    "F42",
+    "F43"
+   ],
+   "answer": "Mortimer",
+   "day": null
+  },
+  "Q18": {
+   "facts": [
+    "F01",
+    "F02"
+   ],
+   "answer": "Wednesday",
+   "day": null
+  },
+  "Q19": {
+   "facts": [
+    "F09",
+    "F10"
+   ],
+   "answer": "Corn Hill",
+   "day": null
+  },
+  "Q20": {
+   "facts": [
+    "F15"
+   ],
+   "answer": "the cornet",
+   "day": null
+  },
+  "Q21": {
+   "facts": [
+    "F62",
+    "F09",
+    "F10"
+   ],
+   "answer": "Corn Hill",
+   "day": null
+  },
+  "Q22": {
+   "facts": [
+    "F17"
+   ],
+   "answer": "Stefan",
+   "day": null
+  },
+  "Q23": {
+   "facts": [
+    "F12"
+   ],
+   "answer": "a barge",
+   "day": null
+  },
+  "Q24": {
+   "facts": [
+    "F48",
+    "F49",
+    "F37"
+   ],
+   "answer": "on a motor scooter",
+   "day": null
+  },
+  "Q26": {
+   "facts": [
+    "F14"
+   ],
+   "answer": "Callum",
+   "day": null
+  },
+  "Q27": {
+   "facts": [
+    "F26",
+    "F24",
+    "F25"
+   ],
+   "answer": "a parrot",
+   "day": null
+  },
+  "Q28": {
+   "facts": [
+    "F03"
+   ],
+   "answer": "Priya",
+   "day": null
+  },
+  "Q29": {
+   "facts": [
+    "F59",
+    "F05",
+    "F60"
+   ],
+   "answer": "Monday",
+   "day": null
+  },
+  "Q30": {
+   "facts": [
+    "F07"
+   ],
+   "answer": "Judith",
+   "day": null
+  },
+  "Q31": {
+   "facts": [
+    "F46",
+    "F47"
+   ],
+   "answer": "Howard",
+   "day": null
+  },
+  "Q32": {
+   "facts": [
+    "F40",
+    "F03",
+    "F04"
+   ],
+   "answer": "27",
+   "day": null
+  },
+  "Q33": {
+   "facts": [
+    "F26",
+    "F42",
+    "F61"
+   ],
+   "answer": "plucking turkeys",
+   "day": null
+  },
+  "Q34": {
+   "facts": [
+    "F05"
+   ],
+   "answer": "Samira",
+   "day": null
+  },
+  "Q35": {
+   "facts": [
+    "F04"
+   ],
+   "answer": "27",
+   "day": null
+  },
+  "Q36": {
+   "facts": [
+    "F50",
+    "F51"
+   ],
+   "answer": "thimbles",
+   "day": null
+  },
+  "Q37": {
+   "facts": [
+    "F38",
+    "F11",
+    "F12"
+   ],
+   "answer": "a barge",
+   "day": null
+  },
+  "Q38": {
+   "facts": [
+    "F58",
+    "F07",
+    "F43"
+   ],
+   "answer": "Mortimer",
+   "day": null
+  },
+  "Q42": {
+   "facts": [
+    "F03",
+    "F04"
+   ],
+   "answer": "27",
+   "day": null
+  },
+  "Q43": {
+   "facts": [
+    "F10"
+   ],
+   "answer": "Corn Hill",
+   "day": null
+  },
+  "Q44": {
+   "facts": [
+    "F13",
+    "F14",
+    "F15"
+   ],
+   "answer": "the cornet",
+   "day": null
+  },
+  "Q45": {
+   "facts": [
+    "F09"
+   ],
+   "answer": "Hester Vane",
+   "day": null
+  },
+  "Q47": {
+   "facts": [
+    "F16",
+    "F17",
+    "F18"
+   ],
+   "answer": "a dentist",
+   "day": null
+  },
+  "Q48": {
+   "facts": [
+    "F26",
+    "F27"
+   ],
+   "answer": "a lighthouse",
+   "day": null
+  },
+  "Q49": {
+   "facts": [
+    "F54",
+    "F55"
+   ],
+   "answer": "swans",
+   "day": null
+  },
+  "Q50": {
+   "facts": [
+    "F40",
+    "F41"
+   ],
+   "answer": "the Loft",
+   "day": null
+  },
+  "Q51": {
+   "facts": [
+    "F36",
+    "F37"
+   ],
+   "answer": "on a motor scooter",
+   "day": null
+  },
+  "Q52": {
+   "facts": [
+    "F11",
+    "F12"
+   ],
+   "answer": "a barge",
+   "day": null
+  },
+  "Q53": {
+   "facts": [
+    "F02"
+   ],
+   "answer": "Wednesday",
+   "day": null
+  },
+  "Q54": {
+   "facts": [
+    "F16",
+    "F21"
+   ],
+   "answer": "the pump house",
+   "day": null
+  },
+  "Q55": {
+   "facts": [
+    "F18"
+   ],
+   "answer": "a dentist",
+   "day": null
+  },
+  "Q57": {
+   "facts": [
+    "F66"
+   ],
+   "answer": "Maud, Father Hale and Stefan",
+   "day": null,
+   "also": [],
+   "list": false
+  },
+  "Q58": {
+   "facts": [
+    "F44",
+    "F45"
+   ],
+   "answer": "lamplighter",
+   "day": null
+  },
+  "Q59": {
+   "facts": [
+    "F07",
+    "F08"
+   ],
+   "answer": "the viola",
+   "day": null
+  },
+  "Q60": {
+   "facts": [
+    "F52",
+    "F53"
+   ],
+   "answer": "an egg timer",
+   "day": null
+  },
+  "Q62": {
+   "facts": [
+    "F57",
+    "F32",
+    "F33"
+   ],
+   "answer": "45",
+   "day": null
+  },
+  "Q63": {
+   "facts": [
+    "F30",
+    "F31"
+   ],
+   "answer": "Wexcombe",
+   "day": null
+  },
+  "Q64": {
+   "facts": [
+    "F38",
+    "F39"
+   ],
+   "answer": "the rowing club",
+   "day": null
+  },
+  "Q65": {
+   "facts": [
+    "F32",
+    "F33"
+   ],
+   "answer": "45",
+   "day": null
+  },
+  "Q66": {
+   "facts": [
+    "F11"
+   ],
+   "answer": "Rosalind",
+   "day": null
+  },
+  "Q67": {
+   "facts": [
+    "F48",
+    "F49"
+   ],
+   "answer": "Samira",
+   "day": null
+  },
+  "Q68": {
+   "facts": [
+    "F13"
+   ],
+   "answer": "the Ice House",
+   "day": null
+  },
+  "Q69": {
+   "facts": [
+    "F12",
+    "F56"
+   ],
+   "answer": "mustard",
+   "day": null
+  },
+  "Q72": {
+   "facts": [
+    "F06"
+   ],
+   "answer": "31",
+   "day": null
+  },
+  "Q73": {
+   "facts": [
+    "F01",
+    "F67"
+   ],
+   "answer": "the pilots' logbooks, the chart collection",
+   "day": null,
+   "also": [
+    "F03",
+    "F68"
+   ],
+   "list": true
+  },
+  "Q74": {
+   "facts": [
+    "F63",
+    "F64",
+    "F65"
+   ],
+   "answer": "chemistry",
+   "day": null
+  },
+  "Q75": {
+   "facts": [
+    "F58",
+    "F69",
+    "F70"
+   ],
+   "answer": "the Lusk papers, the pilots' logbooks, the parish chest",
+   "day": null,
+   "also": [
+    "F13",
+    "F71"
+   ],
+   "list": true
+  }
+ },
+ "facts": [
+  {
+   "id": "F01",
+   "ask": "Which member of staff looks after the pilots' logbooks?",
+   "questions": [
+    "Q11",
+    "Q18",
+    "Q73"
+   ],
+   "event": false,
+   "now": "Tobias",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 30,
+     "said": "2024-01-15",
+     "speaker": "Dilys",
+     "basis": "says what is in her own care",
+     "value": "Dilys",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "those were in Dilys's care"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 66,
+     "said": "2024-09-26",
+     "speaker": "Howard",
+     "basis": "head archivist; his own decision, forgot to announce it",
+     "value": "Tobias",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-09-05",
+     "as_of_known": "told",
+     "as_of_words": "For three weeks already",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it was Tobias Renn and no longer Dilys who answered for the little blue books"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 29,
+     "paragraph": 98,
+     "said": "2024-11-09",
+     "speaker": "card written by Dilys (shown by Leo)",
+     "basis": "relies on a card Dilys gave him last winter",
+     "value": "Dilys",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-01",
+     "as_of_known": "estimated",
+     "as_of_words": "a card that Dilys had given him last winter",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The pilots' logbooks are in the care of Dilys Morrow"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 98,
+     "said": "2024-11-09",
+     "speaker": "Leo",
+     "basis": "writes it himself; handed Tobias a logbook the day before",
+     "value": "Tobias",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-11-08",
+     "as_of_known": "told",
+     "as_of_words": "I handed him one back only yesterday",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The pilots' logbooks are in the care of Tobias Renn"
+    }
+   ],
+   "note": "\"Three weeks already\" on 26 September counts back to 5 September; the day may be off by a day or two. In the wrong edition \"last winter\" is taken as the winter 2023/24."
+  },
+  {
+   "id": "F02",
+   "ask": "On which day of the week does Tobias Renn stay away from work?",
+   "questions": [
+    "Q18",
+    "Q53"
+   ],
+   "event": false,
+   "now": "Wednesday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 51,
+     "said": "2024-05-14",
+     "speaker": "Tobias",
+     "basis": "his own day off",
+     "value": "Wednesday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Wednesday was his day off work"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F03",
+   "ask": "Who is in charge of the Harbour Board papers?",
+   "questions": [
+    "Q28",
+    "Q32",
+    "Q42",
+    "Q73"
+   ],
+   "event": false,
+   "now": "Priya",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 45,
+     "said": "2024-06-04",
+     "speaker": "card by Tobias, stapled to a request slip (read by Ines)",
+     "basis": "writes it about himself",
+     "value": "Tobias",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I am in charge of the Harbour Board papers."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 97,
+     "said": "2024-09-05",
+     "speaker": "narrator",
+     "basis": "Tobias handed them over that day; Ines and Kit see it",
+     "value": "Priya",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-09-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "had handed the Harbour Board papers over to Priya, and they were in her charge now for good"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 13,
+     "said": "2024-10-15",
+     "speaker": "Ines",
+     "basis": "registrar; knows who is in charge and asks Priya herself",
+     "value": "Priya",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You're in charge of the Harbour Board papers, so it's you I have to ask"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F04",
+   "ask": "On which telephone extension can Priya Nand be reached?",
+   "questions": [
+    "Q32",
+    "Q35",
+    "Q42"
+   ],
+   "event": false,
+   "now": "27",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 70,
+     "said": "2024-01-09",
+     "speaker": "Priya",
+     "basis": "her own number",
+     "value": "27",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Anybody who dialled 27 would get her"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F05",
+   "ask": "Who is responsible for the Harbour Company papers?",
+   "questions": [
+    "Q07",
+    "Q29",
+    "Q34"
+   ],
+   "event": false,
+   "now": "Samira",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 93,
+     "said": "2024-06-04",
+     "speaker": "notice on the black door by Priya (read by Ines)",
+     "basis": "writes it about herself",
+     "value": "Priya",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "P. Nand is responsible for them"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 22,
+     "said": "2024-07-03",
+     "speaker": "Priya",
+     "basis": "hands them to Samira that morning",
+     "value": "Samira",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-07-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's Samira's job now, and it's going to stay Samira's"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 94,
+     "said": "2024-10-08",
+     "speaker": "Enid",
+     "basis": "wrote to Samira about a bill and got an answer",
+     "value": "Samira",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it's Samira who has those papers now"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F06",
+   "ask": "What is Samira Haddon's telephone extension?",
+   "questions": [
+    "Q07",
+    "Q72"
+   ],
+   "event": false,
+   "now": "31",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 90,
+     "said": "2024-08-28",
+     "speaker": "narrator",
+     "basis": "Ines dials the number; Samira answers from the hall",
+     "value": "31",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She dialled 31, which was Samira's extension"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F07",
+   "ask": "Who holds the key to the Cage?",
+   "questions": [
+    "Q30",
+    "Q38",
+    "Q59"
+   ],
+   "event": false,
+   "now": "Judith",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 48,
+     "said": "2024-03-28",
+     "speaker": "Tobias",
+     "basis": "holds the key himself",
+     "value": "Tobias",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I hold the key to the Cage"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 43,
+     "said": "2024-09-05",
+     "speaker": "Howard",
+     "basis": "decided it himself that morning",
+     "value": "Judith",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-09-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I have had the Cage key taken off Tobias's ring and put on the ribbon round Judith's neck"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 24,
+     "paragraph": 48,
+     "said": "2024-10-08",
+     "speaker": "Owen",
+     "basis": "Tobias had it when Owen measured the doorway; not asked since",
+     "value": "Tobias",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-02",
+     "as_of_known": "estimated",
+     "as_of_words": "when Owen measured the doorway for the old cupboards in the winter",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He would have to ask Tobias for the Cage"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 48,
+     "said": "2024-10-08",
+     "speaker": "Owen",
+     "basis": "Judith let him in herself the last time he came",
+     "value": "Judith",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He would have to ask Judith for the Cage, Owen said, because Judith had the key"
+    }
+   ],
+   "note": "Wrong edition: only \"in the winter\"; February 2024 is a best fit, because Owen's firm got the clearing of the furniture by 20 February. It could be December or January. Twin edition: the day of \"the last time he came\" is not given."
+  },
+  {
+   "id": "F08",
+   "ask": "Which instrument does Judith Amory play?",
+   "questions": [
+    "Q16",
+    "Q59"
+   ],
+   "event": false,
+   "now": "the viola",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 131,
+     "said": "2024-02-20",
+     "speaker": "narrator",
+     "basis": "Judith explains the broken C string to Ines",
+     "value": "the viola",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She played the viola."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F09",
+   "ask": "Who is Edith Lusk's solicitor?",
+   "questions": [
+    "Q19",
+    "Q21",
+    "Q45"
+   ],
+   "event": false,
+   "now": "Hester Vane",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 46,
+     "said": "2024-01-09",
+     "speaker": "Edith",
+     "basis": "her own solicitor",
+     "value": "Martin Gell",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Martin Gell is my solicitor."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 68,
+     "said": "2024-06-04",
+     "speaker": "Edith",
+     "basis": "changed solicitor herself",
+     "value": "Hester Vane",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-05",
+     "as_of_known": "told",
+     "as_of_words": "I took my affairs away from Martin Gell a month ago",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "since then Hester Vane has acted for me in everything"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 28,
+     "paragraph": 86,
+     "said": "2024-11-05",
+     "speaker": "address book, page L (read by Dilys)",
+     "basis": "a page nobody has touched since Christmas",
+     "value": "Martin Gell",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2023-12",
+     "as_of_known": "told",
+     "as_of_words": "Nobody has touched this page since Christmas",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "care of Mr Martin Gell, her solicitor"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 86,
+     "said": "2024-11-05",
+     "speaker": "letter about Edith that came that morning (read by Dilys)",
+     "basis": "copied from that day's post",
+     "value": "Hester Vane",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-11-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "care of Miss Hester Vane, her solicitor"
+    }
+   ],
+   "note": "\"A month ago\" on 4 June gives about 4 May. Chapter 12, paragraph 67 also relies on the old value without stating it: Ines had sent the notice \"to the usual address, care of Mr Gell\"."
+  },
+  {
+   "id": "F10",
+   "ask": "In which street is Hester Vane's office?",
+   "questions": [
+    "Q19",
+    "Q21",
+    "Q43"
+   ],
+   "event": false,
+   "now": "Corn Hill",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 50,
+     "said": "2024-08-28",
+     "speaker": "narrator",
+     "basis": "Ines infers it from the wool on Hester's sleeve and her list's heading",
+     "value": "Corn Hill",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Hester's office was in Corn Hill, the steepest street in the town"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F11",
+   "ask": "Who chairs the Friends of the Archive?",
+   "questions": [
+    "Q37",
+    "Q52",
+    "Q66"
+   ],
+   "event": false,
+   "now": "Rosalind",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 79,
+     "said": "2024-05-14",
+     "speaker": "narrator",
+     "basis": "Winifred is there on the business of the Friends",
+     "value": "Winifred",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "since Winifred chaired the Friends of the Archive"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 71,
+     "said": "2024-06-18",
+     "speaker": "Winifred",
+     "basis": "laid the office down herself after the vote",
+     "value": "Rosalind",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-06-18",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Rosalind Pike has it in my place from today, with the bell"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 24,
+     "paragraph": 86,
+     "said": "2024-10-08",
+     "speaker": "letterhead of an appeal of the Friends (read by Father Hale)",
+     "basis": "appeal has hung on his board for three winters",
+     "value": "Stefan",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2021",
+     "as_of_known": "estimated",
+     "as_of_words": "it has hung on my board for three winters",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He's the man who chairs the Friends of the Archive."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 86,
+     "said": "2024-10-08",
+     "speaker": "Father Hale",
+     "basis": "had her at the meeting the night before",
+     "value": "Rosalind",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-10-07",
+     "as_of_known": "told",
+     "as_of_words": "I had her at last night's meeting, with the bell.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She's the lady who chairs the Friends of the Archive."
+    }
+   ],
+   "note": "Wrong edition: three winters before October 2024 begin with 2021/22, so the letterhead is from 2021 or earlier. The book does not say elsewhere that Stefan ever chaired the Friends; \"outdated\" rests on the letterhead."
+  },
+  {
+   "id": "F12",
+   "ask": "In what kind of dwelling does Rosalind Pike live?",
+   "questions": [
+    "Q23",
+    "Q37",
+    "Q52",
+    "Q69"
+   ],
+   "event": false,
+   "now": "a barge",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 35,
+     "said": "2024-11-05",
+     "speaker": "Rosalind",
+     "basis": "her own home",
+     "value": "a barge",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "living on a barge, the *Merganser*, in November"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F13",
+   "ask": "In which store are the glass negatives?",
+   "questions": [
+    "Q44",
+    "Q68",
+    "Q75"
+   ],
+   "event": false,
+   "now": "the Ice House",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 11,
+     "said": "2024-01-15",
+     "speaker": "Judith",
+     "basis": "conservator, looks after the store",
+     "value": "the Cage",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The glass negatives were in the Cage, Judith told Ines"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 45,
+     "said": "2024-08-28",
+     "speaker": "narrator",
+     "basis": "Ines watches the last tray being carried down",
+     "value": "the Ice House",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-08-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The glass negatives had been moved into the Ice House"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 71,
+     "said": "2024-11-05",
+     "speaker": "Anton",
+     "basis": "measured a rack of them there that day",
+     "value": "the Ice House",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-11-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "In the Ice House, which is where they live."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F14",
+   "ask": "Who holds the key to the Ice House?",
+   "questions": [
+    "Q26",
+    "Q44"
+   ],
+   "event": false,
+   "now": "Callum",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 86,
+     "said": "2024-03-07",
+     "speaker": "Bernadette",
+     "basis": "found the red door locked while counting rooms",
+     "value": "Howard",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it was Howard who held the key to the Ice House"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 24,
+     "said": "2024-05-22",
+     "speaker": "key book entry (written and read aloud by Ines)",
+     "basis": "entered that day and signed by Howard",
+     "value": "Callum",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-05-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Callum Strake holds the key to the Ice House"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 37,
+     "said": "2024-08-16",
+     "speaker": "Owen",
+     "basis": "Callum let him in that day",
+     "value": "Callum",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-08-16",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it's Callum who's got the key to it"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F15",
+   "ask": "Which instrument does Callum Strake play?",
+   "questions": [
+    "Q20",
+    "Q44"
+   ],
+   "event": false,
+   "now": "the cornet",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 82,
+     "said": "2024-07-16",
+     "speaker": "Callum",
+     "basis": "plays it himself every evening",
+     "value": "the cornet",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "he had blown a cornet from the age of nine and still did, every evening"
+    }
+   ],
+   "note": "\"From the age of nine\" gives no date; his age is not told."
+  },
+  {
+   "id": "F16",
+   "ask": "Which body runs the Seamen's Mission?",
+   "questions": [
+    "Q03",
+    "Q47",
+    "Q54"
+   ],
+   "event": false,
+   "now": "the Harbour Trust",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 45,
+     "said": "2024-05-22",
+     "speaker": "Father Hale",
+     "basis": "runs the daily work there and needs its permission",
+     "value": "the diocese",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The diocese ran the Seamen's Mission"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 35,
+     "said": "2024-09-26",
+     "speaker": "Bernadette",
+     "basis": "the signed papers reached her desk that day",
+     "value": "the Harbour Trust",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-09-12",
+     "as_of_known": "told",
+     "as_of_words": "The papers were signed two weeks ago, and they only reached my desk today",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The beds, the soup and that leaking roof are the Harbour Trust's now."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 30,
+     "paragraph": 35,
+     "said": "2024-11-12",
+     "speaker": "brass plate by the Mission door (copied and read by Kit)",
+     "basis": "a plate older than Kit",
+     "value": "the diocese",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2001",
+     "as_of_known": "estimated",
+     "as_of_words": "that plate's older than I am",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's the diocese that runs it, it says so on the brass plate by the door"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 35,
+     "said": "2024-11-12",
+     "speaker": "notice by the Mission door (copied and read by Kit)",
+     "basis": "a notice screwed up over the old plate that week",
+     "value": "the Harbour Trust",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-11",
+     "as_of_known": "told",
+     "as_of_words": "that was only screwed up this week, over the old brass plate",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's the Harbour Trust that runs it, it says so on the notice by the door"
+    }
+   ],
+   "note": "Wrong edition: the plate is older than Kit, who is twenty-two in June 2024 (chapter 12), so 2001 is the latest likely year, it may be much older."
+  },
+  {
+   "id": "F17",
+   "ask": "Who chairs the Harbour Trust?",
+   "questions": [
+    "Q10",
+    "Q22",
+    "Q47"
+   ],
+   "event": false,
+   "now": "Stefan",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 99,
+     "said": "2024-01-09",
+     "speaker": "Maud",
+     "basis": "her own office",
+     "value": "Maud",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I chair the Harbour Trust."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 17,
+     "said": "2024-05-14",
+     "speaker": "Maud",
+     "basis": "stood down herself that day",
+     "value": "Stefan",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-05-14",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I have stood down, and Stefan Dorn chairs the Harbour Trust from today"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 17,
+     "said": "2024-08-16",
+     "speaker": "Father Hale",
+     "basis": "needs Stefan's signature as chair",
+     "value": "Stefan",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He chairs the Harbour Trust, you see"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F18",
+   "ask": "What is the profession of Stefan Dorn?",
+   "questions": [
+    "Q10",
+    "Q47",
+    "Q55"
+   ],
+   "event": false,
+   "now": "a dentist",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 46,
+     "said": "2024-03-07",
+     "speaker": "Stefan",
+     "basis": "his own work",
+     "value": "a dentist",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2016",
+     "as_of_known": "told",
+     "as_of_words": "He had been the dentist in Tarrow for eight years",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He had been the dentist in Tarrow for eight years"
+    }
+   ],
+   "note": "Eight years before March 2024: 2016, possibly 2015. It is the time as dentist in Tarrow; the profession may be older."
+  },
+  {
+   "id": "F19",
+   "ask": "Who on the staff has charge of the Lusk papers?",
+   "questions": [
+    "Q15"
+   ],
+   "event": false,
+   "now": "Dilys",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 65,
+     "said": "2024-03-28",
+     "speaker": "Howard",
+     "basis": "has charge of them himself",
+     "value": "Howard",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "he had charge of the Lusk papers himself"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 21,
+     "said": "2024-06-18",
+     "speaker": "Howard",
+     "basis": "gives them over himself, with Ines as witness",
+     "value": "Dilys",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-06-18",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He gave Dilys charge of the Lusk papers, from that morning and for good."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 28,
+     "paragraph": 21,
+     "said": "2024-11-05",
+     "speaker": "Howard's letter to Enid (read by Enid)",
+     "basis": "a letter Howard wrote her in March",
+     "value": "Howard",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-03",
+     "as_of_known": "told",
+     "as_of_words": "It was the letter that Howard had written to her in March.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the Lusk papers were in Howard's charge"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 21,
+     "said": "2024-11-05",
+     "speaker": "Dilys's note to Enid (read by Enid)",
+     "basis": "a note Dilys sent her on Monday",
+     "value": "Dilys",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-11-04",
+     "as_of_known": "told",
+     "as_of_words": "It was the note that Dilys had sent to her on Monday.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the Lusk papers were in Dilys's charge"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F20",
+   "ask": "Which instrument does Dilys Morrow play?",
+   "questions": [
+    "Q15"
+   ],
+   "event": false,
+   "now": "the accordion",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 97,
+     "said": "2024-10-15",
+     "speaker": "narrator",
+     "basis": "not told",
+     "value": "the accordion",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Dilys played the accordion"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F21",
+   "ask": "Where does the Harbour Trust meet?",
+   "questions": [
+    "Q54"
+   ],
+   "event": false,
+   "now": "the pump house",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 77,
+     "said": "2024-06-18",
+     "speaker": "narrator",
+     "basis": "Maud is on her way to the meeting",
+     "value": "the pump house",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It met in the pump house, among the dials"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F22",
+   "ask": "Who is Howard Teale's deputy?",
+   "questions": [
+    "Q06"
+   ],
+   "event": false,
+   "now": "Tobias",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 74,
+     "said": "2024-04-02",
+     "speaker": "Howard's letter to Winifred (read aloud by Winifred)",
+     "basis": "Howard names his own deputy",
+     "value": "Judith",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "'Judith Amory is my deputy,'"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 110,
+     "said": "2024-09-05",
+     "speaker": "Howard",
+     "basis": "decided it himself that morning",
+     "value": "Tobias",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-09-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I have let Judith off, as she asked, and I've appointed Tobias, for good."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 30,
+     "paragraph": 70,
+     "said": "2024-11-12",
+     "speaker": "council's staff sheet for the year before last (used by Bernadette)",
+     "basis": "relies on the staff sheet for the year before last",
+     "value": "Priya",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2022",
+     "as_of_known": "told",
+     "as_of_words": "the council's staff sheet for the year before last",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "she had addressed the letter to Priya, as Howard's deputy"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 70,
+     "said": "2024-11-12",
+     "speaker": "letter signed by Howard (used by Bernadette)",
+     "basis": "relies on a letter Howard signed that week",
+     "value": "Tobias",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-11",
+     "as_of_known": "told",
+     "as_of_words": "the letter which Howard had signed this week",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "she had addressed the letter to Tobias, as Howard's deputy"
+    }
+   ],
+   "note": "Wrong edition: that Priya was deputy in 2022 is said only by the staff sheet; taken as \"outdated\". Twin edition: \"this week\" on a Tuesday means 11 or 12 November."
+  },
+  {
+   "id": "F23",
+   "ask": "What was Tobias Renn's first paid job?",
+   "questions": [
+    "Q06"
+   ],
+   "event": false,
+   "now": "selling ice cream",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 82,
+     "said": "2024-06-18",
+     "speaker": "Tobias",
+     "basis": "his own first wages",
+     "value": "selling ice cream",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the first wages he had ever had were for selling ice cream from a tricycle"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F24",
+   "ask": "Who is Fergus Oyle's landlady?",
+   "questions": [
+    "Q04",
+    "Q27"
+   ],
+   "event": false,
+   "now": "Winifred",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 90,
+     "said": "2024-05-22",
+     "speaker": "Fergus",
+     "basis": "lodges there himself",
+     "value": "Enid",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "he lodged with Enid Lusk"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 31,
+     "said": "2024-10-08",
+     "speaker": "narrator",
+     "basis": "Ines knows it; how is not told",
+     "value": "Winifred",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-09-24",
+     "as_of_known": "told",
+     "as_of_words": "A fortnight ago he had carried his things across town",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It was Winifred he paid his rent to now"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 30,
+     "paragraph": 75,
+     "said": "2024-11-12",
+     "speaker": "Callum",
+     "basis": "knew it in the week Fergus came; has not asked again",
+     "value": "Maud",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It goes with what's for Maud Ferrier. She's his landlady."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 75,
+     "said": "2024-11-12",
+     "speaker": "Callum",
+     "basis": "Winifred telephoned about the parcel an hour ago",
+     "value": "Winifred",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-11-12",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It goes with what's for Winifred. She's his landlady."
+    }
+   ],
+   "note": "Wrong edition: Callum relies on \"the week he came to Tarrow\"; the book gives no date for it (before 22 May 2024, when Fergus lodges with Enid), so no day is given. Maud as an earlier landlady is known only from this remark."
+  },
+  {
+   "id": "F25",
+   "ask": "What kind of animal does Winifred Brandt keep?",
+   "questions": [
+    "Q04",
+    "Q27"
+   ],
+   "event": false,
+   "now": "a parrot",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 18,
+     "said": "2024-05-01",
+     "speaker": "Winifred",
+     "basis": "the bird is beside her while she telephones",
+     "value": "a parrot",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I have the parrot with me"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 81,
+     "said": "2024-08-16",
+     "speaker": "narrator",
+     "basis": "Ines sees it on the table that day",
+     "value": "a parrot",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-08-16",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It was a grey parrot, which lived in this kitchen"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F26",
+   "ask": "Who owns the Constance?",
+   "questions": [
+    "Q27",
+    "Q33",
+    "Q48"
+   ],
+   "event": false,
+   "now": "Fergus",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 56,
+     "said": "2024-06-04",
+     "speaker": "Leo",
+     "basis": "his own boat",
+     "value": "Leo",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He owned the Constance, he said, and she was a clinker dinghy"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 36,
+     "said": "2024-07-03",
+     "speaker": "Leo",
+     "basis": "sold it himself",
+     "value": "Fergus",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-06-19",
+     "as_of_known": "told",
+     "as_of_words": "I sold the *Constance* to Fergus a fortnight ago",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I sold the *Constance* to Fergus a fortnight ago, for a pound and a cake"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 20,
+     "paragraph": 105,
+     "said": "2024-09-05",
+     "speaker": "club's printed list from last season (read by Kit)",
+     "basis": "relies on a list printed last season",
+     "value": "Leo",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2023",
+     "as_of_known": "estimated",
+     "as_of_words": "It says so in the club's printed list from last season.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The *Constance* is Leo Quist's own boat"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 105,
+     "said": "2024-09-05",
+     "speaker": "Kit",
+     "basis": "Fergus told them the day before",
+     "value": "Fergus",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-09-04",
+     "as_of_known": "told",
+     "as_of_words": "He told us so himself yesterday, with a paintbrush in his hand.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The *Constance* is Fergus Oyle's own boat"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F27",
+   "ask": "In what sort of place was Fergus Oyle born?",
+   "questions": [
+    "Q48"
+   ],
+   "event": false,
+   "now": "a lighthouse",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 90,
+     "said": "2024-10-08",
+     "speaker": "Fergus",
+     "basis": "his own birth, as his mother tells it",
+     "value": "a lighthouse",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I was born in a lighthouse"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F28",
+   "ask": "Who on the staff looks after the glass negatives?",
+   "questions": [
+    "Q14"
+   ],
+   "event": false,
+   "now": "Fergus",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 101,
+     "said": "2024-02-01",
+     "speaker": "Judith",
+     "basis": "looks after them herself",
+     "value": "Judith",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She was the one who looked after the glass negatives from the Dorn studio."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 10,
+     "said": "2024-05-14",
+     "speaker": "Stefan",
+     "basis": "was told by Judith and Fergus together last month",
+     "value": "Fergus",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-04",
+     "as_of_known": "estimated",
+     "as_of_words": "He had it from Judith and Fergus together, as long ago as last month",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "all the plates of his family's studio, the Dorn studio, had passed from her to Fergus for good"
+    }
+   ],
+   "note": "\"Last month\" is when Stefan was told; the change itself may be somewhat earlier (after 1 February). April 2024 is the month from which the statement shows it in force."
+  },
+  {
+   "id": "F29",
+   "ask": "On which day of the week is Fergus Oyle away from work?",
+   "questions": [
+    "Q14"
+   ],
+   "event": false,
+   "now": "Thursday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 93,
+     "said": "2024-10-15",
+     "speaker": "narrator",
+     "basis": "Fergus says so when the strap is planned",
+     "value": "Thursday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Thursday was the one weekday that belonged to Fergus, every week"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F30",
+   "ask": "Which firm is going to move the collections to the Granary?",
+   "questions": [
+    "Q63"
+   ],
+   "event": false,
+   "now": "Boyd and Daughter",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 51,
+     "said": "2024-02-20",
+     "speaker": "Howard",
+     "basis": "shook hands on it with Owen Tranter",
+     "value": "Tranter's",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tranter's, Owen Tranter's firm, was going to move the collections to the Granary"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 80,
+     "said": "2024-08-28",
+     "speaker": "Bernadette",
+     "basis": "property officer; has the signed letter from the council",
+     "value": "Boyd and Daughter",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-07",
+     "as_of_known": "told",
+     "as_of_words": "she ought to have told them all of this last month, when it was done",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "every box, book and chart would be carried across the river by Boyd and Daughter"
+    }
+   ],
+   "note": "The letter had lain five weeks in Bernadette's bag on 28 August, so it is from about 24 July; she says \"last month\" and \"He's known since July\"."
+  },
+  {
+   "id": "F31",
+   "ask": "In which town is Boyd and Daughter based?",
+   "questions": [
+    "Q63"
+   ],
+   "event": false,
+   "now": "Wexcombe",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 22,
+     "said": "2024-03-28",
+     "speaker": "Bernadette",
+     "basis": "council officer who has used the firm before",
+     "value": "Wexcombe",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Boyd and Daughter, I hope, and they're based in Wexcombe"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F32",
+   "ask": "Who holds the key to the Low Store?",
+   "questions": [
+    "Q62",
+    "Q65"
+   ],
+   "event": false,
+   "now": "Dilys",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 88,
+     "said": "2024-06-18",
+     "speaker": "narrator",
+     "basis": "Howard has to fetch Dilys to get in",
+     "value": "Dilys",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Nobody got into the Low Store without asking her, for the only key was in her cardigan."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F33",
+   "ask": "What is Dilys Morrow's telephone extension?",
+   "questions": [
+    "Q62",
+    "Q65"
+   ],
+   "event": false,
+   "now": "45",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 95,
+     "said": "2024-02-01",
+     "speaker": "Dilys",
+     "basis": "her own number",
+     "value": "22",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "There. My extension is 22."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 31,
+     "said": "2024-04-18",
+     "speaker": "Dilys",
+     "basis": "the telephone man had just changed the wires",
+     "value": "45",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-04-18",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "from now on, today and always, Dilys was to be rung on 45"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 25,
+     "paragraph": 43,
+     "said": "2024-10-11",
+     "speaker": "list of extensions typed by Lionel Alder (read by Judith)",
+     "basis": "a list typed twenty years ago",
+     "value": "38",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2004",
+     "as_of_known": "told",
+     "as_of_words": "had typed twenty years ago",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Try Dilys on 38 on Monday,\" she told Fergus."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 43,
+     "said": "2024-10-11",
+     "speaker": "figures Dilys wrote on Judith's hand (read by Judith)",
+     "basis": "Dilys wrote it on her hand the day before",
+     "value": "45",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-10-10",
+     "as_of_known": "told",
+     "as_of_words": "two figures that Dilys had written there yesterday",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Try Dilys on 45 on Monday,\" she told Fergus."
+    }
+   ],
+   "note": "Wrong edition: 38 stands only on the old list; that it was once true is assumed (\"outdated\")."
+  },
+  {
+   "id": "F34",
+   "ask": "Who on the staff translated the Danish letters?",
+   "questions": [
+    "Q09"
+   ],
+   "event": false,
+   "now": "Priya",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 66,
+     "said": "2024-07-31",
+     "speaker": "label on the biscuit tin by Priya (read by Ines)",
+     "basis": "did the work herself",
+     "value": "Priya",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "WHOLE TIN, ALL TRANSLATED. EVERY ONE BY ME, EVEN THE ONE ABOUT THE PIG. PRIYA N."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F35",
+   "ask": "On which day of the week is Priya Nand off work?",
+   "questions": [
+    "Q09"
+   ],
+   "event": false,
+   "now": "Friday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 46,
+     "said": "2024-04-02",
+     "speaker": "Priya",
+     "basis": "her own day off",
+     "value": "Thursday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Thursday was Priya's day off work, every week of the year"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 20,
+     "said": "2024-06-04",
+     "speaker": "Priya",
+     "basis": "her own day, moved because of her mother's clinic",
+     "value": "Friday",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2024-06-07",
+     "as_of_known": "told",
+     "as_of_words": "from this coming Friday on",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Priya would be missing on Fridays instead of Thursdays"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 26,
+     "paragraph": 86,
+     "said": "2024-10-15",
+     "speaker": "rota inside the cupboard door (read by Dilys)",
+     "basis": "a rota not renewed since the new year",
+     "value": "Thursday",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-01",
+     "as_of_known": "told",
+     "as_of_words": "which nobody had renewed since the new year",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Priya did not work on Thursdays"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 86,
+     "said": "2024-10-15",
+     "speaker": "rota inside the cupboard door (read by Dilys)",
+     "basis": "wrote out and pinned up the rota herself that morning",
+     "value": "Friday",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-10-15",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Priya did not work on Fridays"
+    }
+   ],
+   "note": "Chapter 12 (Tuesday 4 June) announces the change for Friday 7 June. That it came into force is stated only in the twin edition and by the key."
+  },
+  {
+   "id": "F36",
+   "ask": "Who on the staff looks after the Mission registers?",
+   "questions": [
+    "Q51"
+   ],
+   "event": false,
+   "now": "Samira",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 22,
+     "said": "2024-08-16",
+     "speaker": "Samira",
+     "basis": "her own work",
+     "value": "Samira",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I look after the Mission registers, you remember"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F37",
+   "ask": "How does Samira Haddon travel to work?",
+   "questions": [
+    "Q24",
+    "Q51"
+   ],
+   "event": false,
+   "now": "on a motor scooter",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 39,
+     "said": "2024-02-20",
+     "speaker": "narrator",
+     "basis": "Samira explains why she is late",
+     "value": "by train",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "travelled to work by train"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 53,
+     "said": "2024-10-11",
+     "speaker": "Owen",
+     "basis": "told of it last of all; sees the scooter in the yard",
+     "value": "on a motor scooter",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-09",
+     "as_of_known": "told",
+     "as_of_words": "Samira Haddon had given up the train for good the week before last",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "she had come in on a motor scooter the colour of custard"
+    }
+   ],
+   "note": "On Friday 11 October \"the week before last\" is 23 to 29 September."
+  },
+  {
+   "id": "F38",
+   "ask": "Which body gave the archive the big globe?",
+   "questions": [
+    "Q37",
+    "Q64"
+   ],
+   "event": true,
+   "now": "the Friends of the Archive",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 95,
+     "said": "2024-10-11",
+     "speaker": "Winifred",
+     "basis": "was present when it was given",
+     "value": "the Friends of the Archive",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The Friends of the Archive gave it to the archive."
+    }
+   ],
+   "note": "One-time event; its date is not told."
+  },
+  {
+   "id": "F39",
+   "ask": "Where do the Friends of the Archive meet?",
+   "questions": [
+    "Q64"
+   ],
+   "event": false,
+   "now": "the rowing club",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 79,
+     "said": "2024-03-07",
+     "speaker": "notice in the Custom House hall (as told in a letter from Winifred Brandt, read by Ines)",
+     "basis": "a notice composed in the archive; its source is not told",
+     "value": "the church hall",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "which sent the public to the church hall"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 79,
+     "said": "2024-03-07",
+     "speaker": "letter from Winifred Brandt (read by Ines)",
+     "basis": "chairs the Friends",
+     "value": "the chapel hall",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The Friends of the Archive, wrote Winifred Brandt, met in the chapel hall."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 48,
+     "said": "2024-05-01",
+     "speaker": "Rosalind",
+     "basis": "brings a message from the Friends",
+     "value": "the rowing club",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-05-01",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From now on the Friends would hold all their meetings at the rowing club"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 67,
+     "said": "2024-07-03",
+     "speaker": "Winifred",
+     "basis": "was there on Monday and climbed the stairs",
+     "value": "the rowing club",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-07-01",
+     "as_of_known": "told",
+     "as_of_words": "I told them so on Monday from the bottom",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the stairs at the rowing club, where the Friends meet now"
+    }
+   ],
+   "note": "In chapter 9 \"from now on\" is taken as the day of the message; the first meeting concerned was on the last Tuesday of May. That Winifred chairs the Friends is told only in chapter 10."
+  },
+  {
+   "id": "F40",
+   "ask": "Which collection contains the sluice letters?",
+   "questions": [
+    "Q32",
+    "Q50"
+   ],
+   "event": false,
+   "now": "the Harbour Board papers",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 105,
+     "said": "2024-10-08",
+     "speaker": "note by Tobias (read by Ines)",
+     "basis": "was asked twice; has counted the letters",
+     "value": "the Harbour Board papers",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The angry letters about the sluice were written to the Harbour Board,\" Tobias had put, \"and they lie among the Harbour Board's papers"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F41",
+   "ask": "In which store are the Harbour Board papers?",
+   "questions": [
+    "Q50"
+   ],
+   "event": false,
+   "now": "the Loft",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 103,
+     "said": "2024-03-07",
+     "speaker": "Tobias",
+     "basis": "knows where they stand",
+     "value": "the Long Store",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the Harbour Board papers were in the Long Store"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 57,
+     "said": "2024-05-22",
+     "speaker": "Priya",
+     "basis": "carried them up herself",
+     "value": "the Loft",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-05",
+     "as_of_known": "told",
+     "as_of_words": "it's last week coming out",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "everything of the Board's, packed in eighty-one boxes and not a sheet left behind, had gone up to the Loft for good"
+    }
+   ],
+   "note": "\"Some days ago now\" (paragraph 57) and \"last week\" (paragraph 56) on Wednesday 22 May: 13 to 19 May."
+  },
+  {
+   "id": "F42",
+   "ask": "Who is teaching Fergus Oyle bookbinding?",
+   "questions": [
+    "Q17",
+    "Q33"
+   ],
+   "event": false,
+   "now": "Judith",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 67,
+     "said": "2024-05-14",
+     "speaker": "Judith",
+     "basis": "teaches him herself",
+     "value": "Judith",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I'm teaching Fergus bookbinding, and he's teaching me patience."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F43",
+   "ask": "What is the name of Judith Amory's dog?",
+   "questions": [
+    "Q17",
+    "Q38"
+   ],
+   "event": false,
+   "now": "Mortimer",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 38,
+     "said": "2024-10-11",
+     "speaker": "narrator",
+     "basis": "the dog lies under the table",
+     "value": "Mortimer",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "he answered, when he answered, to Mortimer"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F44",
+   "ask": "Who is the woman in the yellow oilskin in the tinted quay photograph?",
+   "questions": [
+    "Q58"
+   ],
+   "event": false,
+   "now": "Clara Dorn",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 41,
+     "said": "2024-01-09",
+     "speaker": "Edith",
+     "basis": "names her own aunt on seeing the picture",
+     "value": "Agnes Lusk",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The woman in the yellow oilskin, in the tinted photograph of the quay, was Agnes Lusk"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 10,
+     "said": "2024-08-16",
+     "speaker": "card clipped to the print (read by Ines)",
+     "basis": "Winifred says later: written on somebody's word, years ago",
+     "value": "Agnes Lusk",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It says 'Bell Quay, with Agnes'."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 11,
+     "said": "2024-08-16",
+     "speaker": "Winifred",
+     "basis": "was there that day, knows the coat and the plate's inscription",
+     "value": "Clara Dorn",
+     "kind": "correction",
+     "holds": true,
+     "as_of": "2024-08-16",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The person who stands on the quay in it, in your old picture, is Clara Dorn."
+    }
+   ],
+   "note": "The fact is timeless: the picture is of September 1946 and always showed Clara Dorn. The day of the correction is the day on which the record was put right (\"she is Clara Dorn from this morning\"). Chapter 1 is the first mention as well as a mistake."
+  },
+  {
+   "id": "F45",
+   "ask": "What was Clara Dorn's job?",
+   "questions": [
+    "Q58"
+   ],
+   "event": false,
+   "now": "lamplighter",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 28,
+     "said": "2024-09-09",
+     "speaker": "Stefan",
+     "basis": "his own great-aunt",
+     "value": "lamplighter",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "My great-aunt Clara Dorn was the lamplighter"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F46",
+   "ask": "Who is making the index to the interview tapes?",
+   "questions": [
+    "Q31"
+   ],
+   "event": false,
+   "now": "Kit",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 27,
+     "said": "2024-10-15",
+     "speaker": "narrator",
+     "basis": "Ines finds Kit at work on it",
+     "value": "Kit",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "they were putting together the list by which readers would be able to look up who spoke of what"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F47",
+   "ask": "Who is Kit Sorrel's uncle?",
+   "questions": [
+    "Q31"
+   ],
+   "event": false,
+   "now": "Howard",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 83,
+     "said": "2024-01-15",
+     "speaker": "Kit",
+     "basis": "their own family",
+     "value": "Howard",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Howard was Kit's uncle"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F48",
+   "ask": "Who is making the shelves for the Granary?",
+   "questions": [
+    "Q24",
+    "Q67"
+   ],
+   "event": false,
+   "now": "Grace",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 67,
+     "said": "2024-06-13",
+     "speaker": "Grace",
+     "basis": "does the work herself",
+     "value": "Grace",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I'm making the shelves for the Granary myself, every one of them."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F49",
+   "ask": "Who is Grace Okafor's sister?",
+   "questions": [
+    "Q24",
+    "Q67"
+   ],
+   "event": false,
+   "now": "Samira",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 73,
+     "said": "2024-07-16",
+     "speaker": "Grace",
+     "basis": "her own family",
+     "value": "Samira",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "she and Samira had had one mother, one bedroom and one pair of roller skates between them"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F50",
+   "ask": "Who drew up the plans for the Granary?",
+   "questions": [
+    "Q36"
+   ],
+   "event": false,
+   "now": "Anton",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 5,
+     "said": "2024-02-01",
+     "speaker": "narrator",
+     "basis": "not told",
+     "value": "Anton",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "he was the architect of the new building across the river"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 40,
+     "said": "2024-08-28",
+     "speaker": "narrator",
+     "basis": "Ines recalls how he took a wrong figure in February",
+     "value": "Anton",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He had drawn up the plans for the Granary himself, every sheet of them."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F51",
+   "ask": "What does Anton Verrall collect?",
+   "questions": [
+    "Q36"
+   ],
+   "event": false,
+   "now": "thimbles",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 77,
+     "said": "2024-09-19",
+     "speaker": "Anton",
+     "basis": "his own collection",
+     "value": "thimbles",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I have four hundred thimbles at home"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F52",
+   "ask": "What do the staff call Leo Quist?",
+   "questions": [
+    "Q60"
+   ],
+   "event": false,
+   "now": "the Commodore",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 12,
+     "said": "2024-07-03",
+     "speaker": "Callum's notice on a cardboard box (read by Ines)",
+     "basis": "porter; one of the staff",
+     "value": "the Commodore",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "COMMODORE IS LEO QUIST. THE STAFF CALL HIM THAT."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F53",
+   "ask": "What does the man the staff call the Commodore always have on him?",
+   "questions": [
+    "Q60"
+   ],
+   "event": false,
+   "now": "an egg timer",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 24,
+     "said": "2024-02-01",
+     "speaker": "narrator",
+     "basis": "Ines has seen him use it; the staff talk of it",
+     "value": "an egg timer",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The Commodore measured everything by an egg timer"
+    }
+   ],
+   "note": "The scene does not say who the Commodore is."
+  },
+  {
+   "id": "F54",
+   "ask": "What do the staff call Callum Strake?",
+   "questions": [
+    "Q49"
+   ],
+   "event": false,
+   "now": "the Beadle",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 44,
+     "said": "2024-09-26",
+     "speaker": "Dilys",
+     "basis": "one of the staff; laughed at it herself",
+     "value": "the Beadle",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the staff all called Callum the Beadle"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F55",
+   "ask": "Which creature is the man known as the Beadle afraid of?",
+   "questions": [
+    "Q49"
+   ],
+   "event": false,
+   "now": "swans",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 27,
+     "said": "2024-10-29",
+     "speaker": "Fergus",
+     "basis": "walked twenty yards behind him that morning",
+     "value": "swans",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It was only ever swans that did it, Fergus said."
+    }
+   ],
+   "note": "The scene does not say who the Beadle is."
+  },
+  {
+   "id": "F56",
+   "ask": "What did the Merganser carry in her working days?",
+   "questions": [
+    "Q69"
+   ],
+   "event": false,
+   "now": "mustard",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 64,
+     "said": "2024-02-20",
+     "speaker": "Leo",
+     "basis": "river pilot; came past her in 1976",
+     "value": "mustard",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "still smelled of mustard when it was hot, for she had been built to bring it down from the mills and had never taken anything else"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F57",
+   "ask": "In which store are the Harbour Company papers?",
+   "questions": [
+    "Q62"
+   ],
+   "event": false,
+   "now": "the Low Store",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 62,
+     "said": "2024-05-22",
+     "speaker": "Priya",
+     "basis": "had been counting them there since eight that morning",
+     "value": "the Low Store",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the Harbour Company papers were in the Low Store, under the pipes"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F58",
+   "ask": "In which store are the Lusk papers kept?",
+   "questions": [
+    "Q38",
+    "Q75"
+   ],
+   "event": false,
+   "now": "the Cage",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 109,
+     "said": "2024-02-20",
+     "speaker": "notice on the registry door by Callum (read by Enid and Ines)",
+     "basis": "porter; people keep asking him",
+     "value": "the Long Store",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The Lusk papers are kept in the Long Store."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 44,
+     "said": "2024-07-16",
+     "speaker": "slip written by Callum (read by Ines)",
+     "basis": "carried them there himself",
+     "value": "the Cage",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-07-15",
+     "as_of_known": "told",
+     "as_of_words": "carried by me to the Cage, Monday 15 July",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "All of it stays in the Cage until the move."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 18,
+     "paragraph": 73,
+     "said": "2024-08-16",
+     "speaker": "Howard",
+     "basis": "where they stood before his illness; told nothing since",
+     "value": "the Long Store",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024-06",
+     "as_of_known": "told",
+     "as_of_words": "I'd be going in on Wednesday. This coming, the nineteenth.",
+     "as_of_chapter": 13,
+     "until": null,
+     "quote": "he had been the length of the Long Store looking for the Lusk papers"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 73,
+     "said": "2024-08-16",
+     "speaker": "Howard",
+     "basis": "had just been there and seen them",
+     "value": "the Cage",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2024-08-16",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "he had just been along to the Cage to see the Lusk papers"
+    }
+   ],
+   "note": "Chapter 16 tells the change one day after it took effect. It adds \"until the move\", for which the slip gives no date. Wrong edition: \"when he fell ill\" is his stay in hospital from 19 June; his last day in the building was 18 June (chapter 14)."
+  },
+  {
+   "id": "F59",
+   "ask": "To which collection does box 40 belong?",
+   "questions": [
+    "Q29"
+   ],
+   "event": false,
+   "now": "the Harbour Company papers",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 87,
+     "said": "2024-02-20",
+     "speaker": "label on the lid of box 40 (shown by Tobias)",
+     "basis": "printed on the label",
+     "value": "the Harbour Board papers",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Box 40 belonged to the Harbour Board papers."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 71,
+     "said": "2024-09-19",
+     "speaker": "old copy of the carrying list (read by Tobias)",
+     "basis": "has been given the old copy of the list",
+     "value": "the Harbour Board papers",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the Harbour Board's, all the way down to number forty"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 73,
+     "said": "2024-09-19",
+     "speaker": "Ines",
+     "basis": "registrar; the seal inside the lid settles it",
+     "value": "the Harbour Company papers",
+     "kind": "correction",
+     "holds": true,
+     "as_of": "2024-09-09",
+     "as_of_known": "told",
+     "as_of_words": "Ten days ago I struck it out of the Harbour Board's list and entered it in the Company's",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's the Harbour Company's. It was the Company's all along"
+    }
+   ],
+   "note": "The box always belonged to the Company. The day of the correction is the day on which Ines put the list right, not the day from which the box was the Company's. Chapter 4 is the first mention as well as a mistake."
+  },
+  {
+   "id": "F60",
+   "ask": "On which day of the week is Samira Haddon off work?",
+   "questions": [
+    "Q29"
+   ],
+   "event": false,
+   "now": "Monday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 41,
+     "said": "2024-11-05",
+     "speaker": "Samira",
+     "basis": "her own day off",
+     "value": "Monday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Mondays are mine, Callum, every one that God sends"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F61",
+   "ask": "What was Judith Amory's first paid job?",
+   "questions": [
+    "Q33"
+   ],
+   "event": false,
+   "now": "plucking turkeys",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 20,
+     "said": "2024-10-29",
+     "speaker": "card filled in by Judith (read by Ines)",
+     "basis": "her own first job",
+     "value": "plucking turkeys",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "My first paid job was plucking turkeys"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F62",
+   "ask": "Who owns the Constant?",
+   "questions": [
+    "Q21"
+   ],
+   "event": false,
+   "now": "Edith Lusk",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 112,
+     "said": "2024-04-02",
+     "speaker": "Enid",
+     "basis": "her own boat",
+     "value": "Enid Lusk",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "she belonged to nobody but Enid, every plank and every leak"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 75,
+     "said": "2024-07-03",
+     "speaker": "Enid",
+     "basis": "made it over herself",
+     "value": "Edith Lusk",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-06",
+     "as_of_known": "estimated",
+     "as_of_words": "I had a whole day of not being thanked, it was heaven, and then she wrote me a note.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I've made over the *Constant* to my sister Edith"
+    }
+   ],
+   "note": "No date is given; at least two days must lie between the deed and 3 July. June 2024 is the best fit, 1 July is possible."
+  },
+  {
+   "id": "F63",
+   "ask": "Where does the Pilots' Association meet?",
+   "questions": [
+    "Q74"
+   ],
+   "event": false,
+   "now": "the Mermaid",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 62,
+     "said": "2024-09-26",
+     "speaker": "Leo",
+     "basis": "one of the pilots who meet there",
+     "value": "the Mermaid",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "we sit down together as an Association in the back room of the Mermaid and nowhere else"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F64",
+   "ask": "Who chairs the Pilots' Association?",
+   "questions": [
+    "Q74"
+   ],
+   "event": false,
+   "now": "Edith",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 40,
+     "said": "2024-03-28",
+     "speaker": "narrator",
+     "basis": "not told",
+     "value": "Leo",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Leo chaired the Pilots' Association"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 33,
+     "said": "2024-06-04",
+     "speaker": "Leo",
+     "basis": "gave up the chair himself",
+     "value": "Edith",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-05",
+     "as_of_known": "told",
+     "as_of_words": "I gave up the chair of the Pilots' Association at the last spring tide but one",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Edith Lusk was voted into it the same evening and sits in it now"
+    }
+   ],
+   "note": "Spring tides come about every fifteen days, so the last but one before 4 June falls between about 6 and 20 May 2024 (by the real moon about 9 or 10 May). Only the month is given."
+  },
+  {
+   "id": "F65",
+   "ask": "Which subject did Edith Lusk teach?",
+   "questions": [
+    "Q74"
+   ],
+   "event": false,
+   "now": "chemistry",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 62,
+     "said": "2024-01-09",
+     "speaker": "Edith",
+     "basis": "her own work",
+     "value": "chemistry",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I taught chemistry for thirty-one years"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F66",
+   "ask": "Who sits on the panel that will decide the claim to the Lusk papers?",
+   "questions": [
+    "Q57"
+   ],
+   "event": false,
+   "now": "Maud, Father Hale and Stefan",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 66,
+     "said": "2024-03-07",
+     "speaker": "council's letter signed by Bernadette (read by Ines)",
+     "basis": "Bernadette wrote the letter and names herself as a member",
+     "value": "Maud, Father Hale and Bernadette",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "made up of Maud Ferrier, Father Hale, and the undersigned, Bernadette Coyle"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 49,
+     "said": "2024-09-05",
+     "speaker": "council's notice on the noticeboard (read aloud by Maud)",
+     "basis": "the council's own notice, which came in that morning's post",
+     "value": "Maud, Father Hale and Stefan",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2024-09-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Bernadette Coyle might not therefore hear it, and Stefan Dorn would take her seat among the three who were to decide in October"
+    }
+   ],
+   "note": "The notice names only Bernadette and Stefan and says that \"the other two would remain as they were\"; Maud and Father Hale follow from chapter 5. Since is the day the notice arrived; the council may have decided a little earlier. The hearing (chapter 26) and the decision (chapter 27) name no member of the panel."
+  },
+  {
+   "id": "F67",
+   "ask": "Who on the staff looks after the sea charts?",
+   "questions": [
+    "Q73"
+   ],
+   "event": false,
+   "now": "Tobias",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 87,
+     "said": "2024-03-28",
+     "speaker": "narrator",
+     "basis": "Ines watches him keep Leo away from the charts",
+     "value": "Tobias",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The chart collection was Tobias's affair, every sea chart in the building"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F68",
+   "ask": "How many collections does Tobias Renn look after?",
+   "questions": [
+    "Q73"
+   ],
+   "event": false,
+   "now": "two",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 11,
+     "said": "2024-11-12",
+     "speaker": "Tobias",
+     "basis": "his own work; he has counted them",
+     "value": "two",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I look after two collections now. It's two, I've counted, there isn't half of one over"
+    }
+   ],
+   "note": "He does not name them and does not say since when it is two. From the other facts it would be 2024-09-05: the logbooks are his from that day (chapter 23) and he gives up the Harbour Board papers on it (chapter 20)."
+  },
+  {
+   "id": "F69",
+   "ask": "In which store are the pilots' logbooks?",
+   "questions": [
+    "Q75"
+   ],
+   "event": false,
+   "now": "the Cage",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 31,
+     "said": "2024-01-09",
+     "speaker": "Leo",
+     "basis": "volunteer who reads them; how he knows is not told",
+     "value": "the Loft",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it's in the pilots' logbooks, and they're up in the Loft over our heads"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 26,
+     "said": "2024-05-14",
+     "speaker": "Tobias",
+     "basis": "knew it already and believed that he had told the others",
+     "value": "the Cage",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2024-05",
+     "as_of_known": "estimated",
+     "as_of_words": "since before the last bank holiday",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The pilots' logbooks were in the Cage, and since before the last bank holiday that had been their permanent place."
+    }
+   ],
+   "note": "The last bank holiday before 14 May 2024 was Monday 6 May, so the move was before that day: early May fits best, late April is possible. Chapter 10 reports what Tobias knows without direct speech."
+  },
+  {
+   "id": "F70",
+   "ask": "In which store is the parish chest?",
+   "questions": [
+    "Q75"
+   ],
+   "event": false,
+   "now": "the Cage",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 78,
+     "said": "2024-10-29",
+     "speaker": "note by Callum on his list of doors (read by the staff)",
+     "basis": "porter; tried the other store doors himself",
+     "value": "the Cage",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "STANDS IN THE CAGE BECAUSE IT WOULD GO THROUGH NO OTHER STORE DOOR."
+    }
+   ],
+   "note": "The note has no date. Who reads it out is not said."
+  },
+  {
+   "id": "F71",
+   "ask": "How many holdings are kept in the Cage?",
+   "questions": [
+    "Q75"
+   ],
+   "event": false,
+   "now": "three",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 18,
+     "said": "2024-11-12",
+     "speaker": "Judith",
+     "basis": "counted them that day, with her hand on each one",
+     "value": "three",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2024-11-12",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "That's what is kept in the Cage. Three holdings."
+    }
+   ],
+   "note": "Since is the day of her count, not the day from which it was three. From the other facts it would be 2024-08-28 at the latest, when the glass negatives had gone to the Ice House (chapter 19). She does not name the holdings."
+  }
+ ]
+}

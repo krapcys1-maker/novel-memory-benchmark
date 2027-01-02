@@ -1,0 +1,4092 @@
+{
+ "format": "novel-facts-v1",
+ "book": "railway",
+ "last_day": "2025-12-04",
+ "questions": {
+  "Q01": {
+   "facts": [
+    "F01"
+   ],
+   "answer": "12 June",
+   "day": null
+  },
+  "Q02": {
+   "facts": [
+    "F02"
+   ],
+   "answer": "half past eleven",
+   "day": "2025-09-03"
+  },
+  "Q03": {
+   "facts": [
+    "F03"
+   ],
+   "answer": "Pender",
+   "day": null
+  },
+  "Q04": {
+   "facts": [
+    "F04"
+   ],
+   "answer": "6.50",
+   "day": "2025-12-08"
+  },
+  "Q05": {
+   "facts": [
+    "F05"
+   ],
+   "answer": "the north gate",
+   "day": null
+  },
+  "Q06": {
+   "facts": [
+    "F06"
+   ],
+   "answer": "No. 5",
+   "day": null
+  },
+  "Q07": {
+   "facts": [
+    "F07"
+   ],
+   "answer": "Boyce",
+   "day": null
+  },
+  "Q08": {
+   "facts": [
+    "F08"
+   ],
+   "answer": "a pound, two on a train",
+   "day": null
+  },
+  "Q09": {
+   "facts": [
+    "F09"
+   ],
+   "answer": "ten miles an hour",
+   "day": null
+  },
+  "Q10": {
+   "facts": [
+    "F10"
+   ],
+   "answer": "Carrow",
+   "day": null
+  },
+  "Q11": {
+   "facts": [
+    "F11"
+   ],
+   "answer": "Tuesday",
+   "day": null
+  },
+  "Q13": {
+   "facts": [
+    "F12"
+   ],
+   "answer": "Marsh End",
+   "day": null
+  },
+  "Q14": {
+   "facts": [
+    "F13"
+   ],
+   "answer": "forty tons, with only one engine",
+   "day": null
+  },
+  "Q15": {
+   "facts": [
+    "F14"
+   ],
+   "answer": "one ride, on 3 May",
+   "day": null
+  },
+  "Q16": {
+   "facts": [
+    "F15"
+   ],
+   "answer": "the parish",
+   "day": null
+  },
+  "Q18": {
+   "facts": [
+    "F16"
+   ],
+   "answer": "the four o'clock train",
+   "day": "2025-07-01"
+  },
+  "Q19": {
+   "facts": [
+    "F17"
+   ],
+   "answer": "slate",
+   "day": null
+  },
+  "Q20": {
+   "facts": [
+    "F18"
+   ],
+   "answer": "yellow",
+   "day": null
+  },
+  "Q21": {
+   "facts": [
+    "F19"
+   ],
+   "answer": "nine pounds",
+   "day": null
+  },
+  "Q23": {
+   "facts": [
+    "F20"
+   ],
+   "answer": "forty-eight",
+   "day": null
+  },
+  "Q24": {
+   "facts": [
+    "F21"
+   ],
+   "answer": "Mabel",
+   "day": "2025-07-10"
+  },
+  "Q25": {
+   "facts": [
+    "F22"
+   ],
+   "answer": "six at a time, when no train is due",
+   "day": null
+  },
+  "Q26": {
+   "facts": [
+    "F02"
+   ],
+   "answer": "half past twelve",
+   "day": null
+  },
+  "Q27": {
+   "facts": [
+    "F23"
+   ],
+   "answer": "Good Friday",
+   "day": null
+  },
+  "Q29": {
+   "facts": [
+    "F24"
+   ],
+   "answer": "platform three",
+   "day": null
+  },
+  "Q30": {
+   "facts": [
+    "F25"
+   ],
+   "answer": "green",
+   "day": null
+  },
+  "Q32": {
+   "facts": [
+    "F26"
+   ],
+   "answer": "four",
+   "day": null
+  },
+  "Q33": {
+   "facts": [
+    "F12"
+   ],
+   "answer": "Hollin Bridge",
+   "day": "2025-08-01"
+  },
+  "Q34": {
+   "facts": [
+    "F04"
+   ],
+   "answer": "6.50",
+   "day": null
+  },
+  "Q35": {
+   "facts": [
+    "F27"
+   ],
+   "answer": "the handbrake did not hold",
+   "day": null
+  },
+  "Q37": {
+   "facts": [
+    "F28"
+   ],
+   "answer": "3 March",
+   "day": null
+  },
+  "Q38": {
+   "facts": [
+    "F29"
+   ],
+   "answer": "platform two",
+   "day": null
+  },
+  "Q39": {
+   "facts": [
+    "F30"
+   ],
+   "answer": "Jonah",
+   "day": null
+  },
+  "Q40": {
+   "facts": [
+    "F06"
+   ],
+   "answer": "No. 2",
+   "day": "2025-09-10"
+  },
+  "Q41": {
+   "facts": [
+    "F31"
+   ],
+   "answer": "the lamp room",
+   "day": null
+  },
+  "Q42": {
+   "facts": [
+    "F32"
+   ],
+   "answer": "1874",
+   "day": null
+  },
+  "Q43": {
+   "facts": [
+    "F33"
+   ],
+   "answer": "four wagons",
+   "day": null
+  },
+  "Q44": {
+   "facts": [
+    "F34"
+   ],
+   "answer": "none",
+   "day": null
+  },
+  "Q45": {
+   "facts": [
+    "F35"
+   ],
+   "answer": "5 November 1988",
+   "day": null
+  },
+  "Q46": {
+   "facts": [
+    "F36"
+   ],
+   "answer": "fifteen miles an hour",
+   "day": null
+  },
+  "Q48": {
+   "facts": [
+    "F37"
+   ],
+   "answer": "eight o'clock",
+   "day": null
+  },
+  "Q50": {
+   "facts": [
+    "F38"
+   ],
+   "answer": "the harvest supper",
+   "day": null
+  },
+  "Q51": {
+   "facts": [
+    "F16"
+   ],
+   "answer": "the noon train",
+   "day": null
+  },
+  "Q53": {
+   "facts": [
+    "F39"
+   ],
+   "answer": "ten feet four",
+   "day": null
+  },
+  "Q54": {
+   "facts": [
+    "F21"
+   ],
+   "answer": "Cyril",
+   "day": null
+  },
+  "Q56": {
+   "facts": [
+    "F36"
+   ],
+   "answer": "twenty-five miles an hour",
+   "day": "2026-02-01"
+  },
+  "Q59": {
+   "facts": [
+    "F40"
+   ],
+   "answer": "a hundred and ten pounds a week",
+   "day": "2026-02-10"
+  },
+  "Q60": {
+   "facts": [
+    "F41"
+   ],
+   "answer": "Dr Novak",
+   "day": null
+  },
+  "Q61": {
+   "facts": [
+    "F42"
+   ],
+   "answer": "Wilf",
+   "day": null
+  },
+  "Q62": {
+   "facts": [
+    "F43"
+   ],
+   "answer": "Thackray",
+   "day": null
+  },
+  "Q63": {
+   "facts": [
+    "F44"
+   ],
+   "answer": "twenty to nine",
+   "day": null
+  },
+  "Q65": {
+   "facts": [
+    "F45"
+   ],
+   "answer": "Wednesday",
+   "day": null
+  },
+  "Q67": {
+   "facts": [
+    "F11"
+   ],
+   "answer": "Monday",
+   "day": "2026-03-10"
+  },
+  "Q68": {
+   "facts": [
+    "F46"
+   ],
+   "answer": "Ivy",
+   "day": null
+  },
+  "Q69": {
+   "facts": [
+    "F29"
+   ],
+   "answer": "the goods yard",
+   "day": "2025-07-08"
+  },
+  "Q70": {
+   "facts": [
+    "F34"
+   ],
+   "answer": "four",
+   "day": "2025-08-24"
+  },
+  "Q71": {
+   "facts": [
+    "F40"
+   ],
+   "answer": "ninety pounds a week",
+   "day": null
+  },
+  "Q72": {
+   "facts": [
+    "F47"
+   ],
+   "answer": "Tamsin",
+   "day": null
+  },
+  "Q73": {
+   "facts": [
+    "F48"
+   ],
+   "answer": "platform one",
+   "day": null
+  },
+  "Q75": {
+   "facts": [
+    "F49"
+   ],
+   "answer": "19 March",
+   "day": null
+  }
+ },
+ "facts": [
+  {
+   "id": "F01",
+   "ask": "When was the quarry engine sold?",
+   "questions": [
+    "Q01"
+   ],
+   "event": true,
+   "now": "12 June",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 65,
+     "said": "2025-07-29",
+     "speaker": "Joan",
+     "basis": "chair of the board, which sold it; reads it from a paper",
+     "value": "12 June",
+     "kind": "told late",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The little quarry engine had been sold on 12 June."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 74,
+     "said": "2025-09-25",
+     "speaker": "Basil Lomax",
+     "basis": "read it in the newspaper",
+     "value": "29 July",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The quarry engine had been sold on 29 July, by Basil Lomax's account"
+    }
+   ],
+   "note": "Basil relies on the paper, and the board kept the sale quiet until 29 July (chapter 19): his information is from 29 July 2025 or later and gives the day of the announcement as the day of the sale."
+  },
+  {
+   "id": "F02",
+   "ask": "At what time was the ticket office to shut for lunch on 3 September 2025?",
+   "questions": [
+    "Q02",
+    "Q26"
+   ],
+   "event": false,
+   "now": "half past twelve",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 47,
+     "said": "2025-04-02",
+     "speaker": "Cyril's note (read by Lorna)",
+     "basis": "runs the ticket office and decides its hours",
+     "value": "one o'clock",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The ticket office shuts for lunch at one"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 40,
+     "said": "2025-08-20",
+     "speaker": "Cyril",
+     "basis": "settled and signed it himself just before he rang",
+     "value": "half past eleven",
+     "kind": "exception",
+     "holds": true,
+     "as_of": "2025-08-20",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": "2025-09-05",
+     "quote": "Up to and including 5 September the ticket office shuts for lunch at half past eleven."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 89,
+     "said": "2025-09-01",
+     "speaker": "Cyril",
+     "basis": "new standing order that he signed and dated himself",
+     "value": "half past twelve",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-09-01",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The ticket office shuts for lunch at half past twelve."
+    }
+   ],
+   "note": "First day on which half past twelve is kept: 6 September."
+  },
+  {
+   "id": "F03",
+   "ask": "What is the halt between Carrow and Hollin Bridge called?",
+   "questions": [
+    "Q03"
+   ],
+   "event": false,
+   "now": "Pender",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 69,
+     "said": "2025-01-24",
+     "speaker": "Wilf",
+     "basis": "drives the train; it is the name on the board",
+     "value": "Pender",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "called out \"Pender!\", which was the name on the board of the halt"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 45,
+     "said": "2025-04-14",
+     "speaker": "the board's notice, signed by Joan (read by Mabel)",
+     "basis": "decided by the board",
+     "value": "Churchfield",
+     "kind": "plan",
+     "holds": false,
+     "as_of": "2025-08-01",
+     "as_of_known": "told",
+     "as_of_words": "from 1 August the halt will be called Churchfield",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The board has agreed that from 1 August the halt will be called Churchfield"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 70,
+     "said": "2025-07-29",
+     "speaker": "Joan",
+     "basis": "the board settled it by telephone that afternoon",
+     "value": "Pender",
+     "kind": "plan taken back",
+     "holds": true,
+     "as_of": "2025-07-29",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the board had cancelled the new name for the halt, three days before it was to begin, and that the halt stayed Pender"
+    }
+   ],
+   "note": "Chapter 19: the name Pender never stopped holding; 2025-07-29 is the day on which the plan was cancelled."
+  },
+  {
+   "id": "F04",
+   "ask": "At what time is the first train up the valley to leave on 8 December 2025?",
+   "questions": [
+    "Q04",
+    "Q34"
+   ],
+   "event": false,
+   "now": "6.50",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 62,
+     "said": "2025-04-25",
+     "speaker": "the board's notice (put up by Lorna)",
+     "basis": "decision of the board, printed early at Joan's wish",
+     "value": "7.15",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2025-12-15",
+     "as_of_known": "told",
+     "as_of_words": "from 15 December the first train up the valley would leave at 7.15",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "from 15 December the first train up the valley would leave at 7.15"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 25,
+     "said": "2025-10-07",
+     "speaker": "Hattie's page (read by Lorna)",
+     "basis": "starts work with that train; cites the timetable in force",
+     "value": "6.50",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the earliest train up the valley, which starts from Marsh End at 6.50 on every day that it runs"
+    }
+   ],
+   "note": "At the end of the book 6.50 still holds, as the key says."
+  },
+  {
+   "id": "F05",
+   "ask": "Which way are people to go to the sidings?",
+   "questions": [
+    "Q05"
+   ],
+   "event": false,
+   "now": "the north gate",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 70,
+     "said": "2025-06-23",
+     "speaker": "Sadiq's page (read by Lorna)",
+     "basis": "in charge of the track, his own order",
+     "value": "the allotment path",
+     "kind": "exception",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": "2025-07-11",
+     "quote": "Up to and including 11 July everybody was to go to the sidings at Marsh End by the allotment path."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 27,
+     "said": "2025-10-18",
+     "speaker": "Sadiq",
+     "basis": "cites the standing orders; in charge of the track",
+     "value": "the north gate",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "you go in by the north gate. That is what it says in the standing orders."
+    }
+   ],
+   "note": "Chapter 26 names the standing order for the first time; it was in force before and after the exception."
+  },
+  {
+   "id": "F06",
+   "ask": "Which engine takes the school train?",
+   "questions": [
+    "Q06",
+    "Q40"
+   ],
+   "event": false,
+   "now": "No. 5",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 20,
+     "said": "2025-02-17",
+     "speaker": "Greta",
+     "basis": "in charge of the engines",
+     "value": "No. 5",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It was engine No. 5, Greta said, that brought the pupils down from Fellside at 7.55 on days with lessons"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 53,
+     "said": "2025-07-29",
+     "speaker": "Greta's card (read by Lorna)",
+     "basis": "in charge of the engines, her own signed order",
+     "value": "No. 2",
+     "kind": "exception",
+     "holds": true,
+     "as_of": "2025-09-02",
+     "as_of_known": "told",
+     "as_of_words": "From the first day of the autumn term, 2 September",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "No. 2 would bring the children down from Fellside at 7.55"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 90,
+     "said": "2025-09-25",
+     "speaker": "Jonah",
+     "basis": "saw Agnes Vesper sign it the day before",
+     "value": null,
+     "kind": "exception ends",
+     "holds": true,
+     "as_of": "2025-09-24",
+     "as_of_known": "told",
+     "as_of_words": "sign the certificate for the boiler of No. 5 yesterday",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I saw Agnes Vesper sign the certificate for the boiler of No. 5 yesterday."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 29,
+     "paragraph": 10,
+     "said": "2025-11-21",
+     "speaker": "Tamsin",
+     "basis": "not told",
+     "value": "No. 2",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The engine in front of the school train was No. 2"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 10,
+     "said": "2025-11-21",
+     "speaker": "Tamsin",
+     "basis": "not told",
+     "value": "No. 5",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The engine in front of the school train was No. 5"
+    }
+   ],
+   "note": "Its end is an event (the certificate), not a date, so no last day is given; the event is told in chapter 24 without a word about the school train. So in the wrong and silent editions the last statement with a value is the ended exception, and the key (No. 5) follows from chapter 5 and the end of the exception. Chapter 29, wrong edition: No. 2 was true from 2 to 24 September; Tamsin does not say where she has it from."
+  },
+  {
+   "id": "F07",
+   "ask": "Which firm has the contract for the lamp oil?",
+   "questions": [
+    "Q07"
+   ],
+   "event": false,
+   "now": "Boyce",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 55,
+     "said": "2025-02-17",
+     "speaker": "Hattie's note (read by Lorna)",
+     "basis": "in charge of the signal boxes",
+     "value": "Tully",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The contract for the lamp oil is with Tully."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 45,
+     "said": "2025-07-17",
+     "speaker": "Hattie",
+     "basis": "not told",
+     "value": "Boyce",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2025-06",
+     "as_of_known": "told",
+     "as_of_words": "At the start of June, she said, Boyce had been signed up",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "At the start of June, she said, Boyce had been signed up to provide the lamp oil"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 22,
+     "said": "2025-08-09",
+     "speaker": "Joan's written answer (read by Lorna)",
+     "basis": "chair of the board; explains the April bill",
+     "value": "Harker",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025-04",
+     "as_of_known": "told",
+     "as_of_words": "in April of this year the contract for the oil had passed from Tully to Harker",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "in April of this year the contract for the oil had passed from Tully to Harker"
+    }
+   ],
+   "note": "Told in the wrong order: Harker (from April) is told in August, after Boyce (from June) was told in July."
+  },
+  {
+   "id": "F08",
+   "ask": "On what terms do bicycles travel?",
+   "questions": [
+    "Q08"
+   ],
+   "event": false,
+   "now": "a pound, two on a train",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 40,
+     "said": "2025-02-05",
+     "speaker": "Cyril",
+     "basis": "his own ruling, known by heart",
+     "value": "free, two on a train",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Cyril's ruling was that bicycles went free, and that one train took two of them at most."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 108,
+     "said": "2025-08-20",
+     "speaker": "the board's letter (read by Cyril)",
+     "basis": "decided and signed by the board",
+     "value": "a pound",
+     "kind": "in part",
+     "holds": true,
+     "as_of": "2025-08-20",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "a two-wheeled pedal machine that travelled by train cost a pound"
+    }
+   ],
+   "note": "Chapter 21 changes the price from that day and says nothing of the number. The key's \"a pound, two on a train\" needs both statements: the price from chapter 21 and the limit of two from chapter 4, which was not withdrawn.",
+   "parts": [
+    "free, two on a train",
+    "a pound"
+   ]
+  },
+  {
+   "id": "F09",
+   "ask": "What is the speed limit in the tunnel?",
+   "questions": [
+    "Q09"
+   ],
+   "event": false,
+   "now": "ten miles an hour",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 57,
+     "said": "2025-02-27",
+     "speaker": "sheet of 1962 (found by Lorna)",
+     "basis": "reads the old order, never withdrawn",
+     "value": "ten miles an hour",
+     "kind": "first",
+     "holds": true,
+     "as_of": "1962",
+     "as_of_known": "told",
+     "as_of_words": "she found a sheet of 1962 which nobody had ever withdrawn",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "In the tunnel trains were to go at ten miles an hour, temporarily, until the lining was repaired."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 69,
+     "said": "2025-05-20",
+     "speaker": "Wilf",
+     "basis": "only supposes that the order of 1962 has run out",
+     "value": "thirty miles an hour",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "so I'm allowed thirty miles an hour in there"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 52,
+     "said": "2025-12-04",
+     "speaker": "Sadiq",
+     "basis": "in charge of the track; has just come out of the tunnel",
+     "value": null,
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "In sixty-three years nobody's touched that lining, and the repair begins in spring!"
+    }
+   ],
+   "note": "The sheet carries an end by event (until the lining is repaired), so no last day is given."
+  },
+  {
+   "id": "F10",
+   "ask": "At which station is engine No. 3 based?",
+   "questions": [
+    "Q10"
+   ],
+   "event": false,
+   "now": "Carrow",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 67,
+     "said": "2025-04-14",
+     "speaker": "Greta's card (read by Mabel and Lorna)",
+     "basis": "in charge of the engines, decided it",
+     "value": "Carrow",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2025-04-08",
+     "as_of_known": "told",
+     "as_of_words": "since 8 April",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "No. 3 has had its home at Carrow since 8 April"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 14,
+     "said": "2025-05-20",
+     "speaker": "Wilf's note (read by Lorna)",
+     "basis": "drove the engine down there himself",
+     "value": "Marsh End",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025-03",
+     "as_of_known": "told",
+     "as_of_words": "in the middle of March",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "No. 3 was allotted to Marsh End in the middle of March"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 22,
+     "paragraph": 82,
+     "said": "2025-09-01",
+     "speaker": "Tamsin",
+     "basis": "not told",
+     "value": "Marsh End",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tamsin Beck said that No. 3 was based at Marsh End"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 82,
+     "said": "2025-09-01",
+     "speaker": "Tamsin",
+     "basis": "not told",
+     "value": "Carrow",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tamsin Beck said that No. 3 was based at Carrow"
+    }
+   ],
+   "note": "Told in the wrong order: Marsh End (from mid-March) is told in May, after Carrow (from 8 April) was told in April."
+  },
+  {
+   "id": "F11",
+   "ask": "On which day of the week does Dr Novak hold a surgery at Fellside?",
+   "questions": [
+    "Q11",
+    "Q67"
+   ],
+   "event": false,
+   "now": "Tuesday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 19,
+     "said": "2025-05-08",
+     "speaker": "Dr Novak's card (read by Ned)",
+     "basis": "her own surgery hours",
+     "value": "Tuesday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Dr Ilse Novak holds a surgery in the waiting room at Fellside every Tuesday."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 53,
+     "said": "2025-09-12",
+     "speaker": "Dr Novak's printed slip (read by Hattie)",
+     "basis": "her own surgery hours",
+     "value": "Monday",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2026-02-02",
+     "as_of_known": "told",
+     "as_of_words": "From 2 February",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From 2 February, it said, Dr Novak's surgery at Fellside would be on Mondays."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 25,
+     "said": "2025-10-29",
+     "speaker": "Dr Novak",
+     "basis": "decides her own surgery hours; says it is settled",
+     "value": "Thursday",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2026-06",
+     "as_of_known": "told",
+     "as_of_words": "That is June of next year, and it is settled.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From June on it will be Thursdays at Fellside for me, when the other doctor has gone."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F12",
+   "ask": "At which station is the breakdown crane based?",
+   "questions": [
+    "Q13",
+    "Q33"
+   ],
+   "event": false,
+   "now": "Marsh End",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 12,
+     "said": "2025-01-14",
+     "speaker": "narrator",
+     "basis": "seen from the railcar in the yard",
+     "value": "Marsh End",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "its home was at Marsh End"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 58,
+     "said": "2025-03-11",
+     "speaker": "Greta",
+     "basis": "in charge of the workshop; hands over her signed order",
+     "value": "Carrow",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-03-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She said that from today the base of the crane was Carrow."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 30,
+     "said": "2025-06-11",
+     "speaker": "Greta's sheet (read by Lorna)",
+     "basis": "in charge of the workshop, her own signed order",
+     "value": "Hollin Bridge",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-06-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Its home is Hollin Bridge now, until I write again."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 40,
+     "said": "2025-10-18",
+     "speaker": "Greta",
+     "basis": "in charge of the workshop, decides it",
+     "value": "Marsh End",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "its home was Marsh End again, for good"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 30,
+     "paragraph": 27,
+     "said": "2025-12-04",
+     "speaker": "Ned Swann",
+     "basis": "not told",
+     "value": "Hollin Bridge",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the crane was kept at Hollin Bridge, so it would have to come from there"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 27,
+     "said": "2025-12-04",
+     "speaker": "Ned Swann",
+     "basis": "not told",
+     "value": "Marsh End",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the crane was kept at Marsh End, so it would not have far to come"
+    }
+   ],
+   "note": "Chapter 15: the sheet bears no date; 2025-06-11 rests on its \"now\" and on its arrival that morning."
+  },
+  {
+   "id": "F13",
+   "ask": "What may the railway bridge at Hollin carry, and on what condition?",
+   "questions": [
+    "Q14"
+   ],
+   "event": false,
+   "now": "forty tons, with only one engine",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 95,
+     "said": "2025-06-23",
+     "speaker": "Agnes Vesper",
+     "basis": "inspector; reads her own ruling from a card",
+     "value": "forty tons, with only one engine",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The railway bridge at Hollin may carry forty tons in all, and only with a single engine on it."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 25,
+     "said": "2025-11-10",
+     "speaker": "Jonah",
+     "basis": "not told",
+     "value": "forty tons",
+     "kind": "in part",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The bridge at Hollin may carry forty tons"
+    }
+   ],
+   "note": "Chapter 28 leaves out the condition of a single engine, so the last true statement gives only half of the key."
+  },
+  {
+   "id": "F14",
+   "ask": "How many rides on the footplate was Rufus allowed, and when?",
+   "questions": [
+    "Q15"
+   ],
+   "event": false,
+   "now": "one ride, on 3 May",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 20,
+     "said": "2025-04-14",
+     "speaker": "Thackray",
+     "basis": "superintendent; writes and signs the permission there and then",
+     "value": "one ride, on 3 May",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-04-14",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Thackray allowed Rufus Kemble one ride on the footplate, on 3 May"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 50,
+     "said": "2025-07-17",
+     "speaker": "Rufus",
+     "basis": "his own hope; the permission said there would be no second",
+     "value": null,
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "he talked of his ride in May and of the next one"
+    }
+   ],
+   "note": "Chapter 18 gives no value; Rufus only speaks as if there would be a second ride, against the written \"no second\"."
+  },
+  {
+   "id": "F15",
+   "ask": "Who owns the turntable?",
+   "questions": [
+    "Q16"
+   ],
+   "event": false,
+   "now": "the parish",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 34,
+     "said": "2025-05-20",
+     "speaker": "the deed (read by Joan)",
+     "basis": "reads it in the old deed, fetched from the bank",
+     "value": "the parish",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "belongs itself, together with its pit, to the parish"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 19,
+     "said": "2025-09-01",
+     "speaker": "Basil Lomax",
+     "basis": "claims it from family tradition, against what is read out",
+     "value": "the bus company",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the turntable had belonged to his bus company since his father's day"
+    }
+   ],
+   "note": "Chapter 22: Basil does name a span (\"since his father's day\"), but for a claim that was never true and with no date to be had from it; no day is given."
+  },
+  {
+   "id": "F16",
+   "ask": "Which train was to stop at the sawmill on 1 July 2025?",
+   "questions": [
+    "Q18",
+    "Q51"
+   ],
+   "event": false,
+   "now": "the noon train",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 86,
+     "said": "2025-01-14",
+     "speaker": "Wilf",
+     "basis": "drives trains on the line",
+     "value": "the noon train",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the timber works above Carrow, where they cut tree trunks into planks, was one of the places where the noon train called"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 29,
+     "said": "2025-04-25",
+     "speaker": "Lorna",
+     "basis": "printed the notice for that morning",
+     "value": "the four o'clock train",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-04-25",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From today the four o'clock train calls for you and your planks at the timber yard"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 9,
+     "said": "2025-09-01",
+     "speaker": "narrator",
+     "basis": "Thackray's standing order, which Lorna is entering in the register",
+     "value": "the noon train",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "had given the timber men at their planks above Carrow the noon train back"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 25,
+     "paragraph": 67,
+     "said": "2025-10-07",
+     "speaker": "Ned Swann",
+     "basis": "not told",
+     "value": "the four o'clock train",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The four o'clock train stops at the sawmill."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 67,
+     "said": "2025-10-07",
+     "speaker": "Ned Swann",
+     "basis": "not told",
+     "value": "the noon train",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The noon train stops at the sawmill."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F17",
+   "ask": "Which stone was ordered for the yard?",
+   "questions": [
+    "Q19"
+   ],
+   "event": false,
+   "now": "slate",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 84,
+     "said": "2025-07-04",
+     "speaker": "Sadiq",
+     "basis": "signs the order, which is his to sign",
+     "value": "slate",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-07-04",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it's mine to sign, so I'm signing it. Slate."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 87,
+     "said": "2025-10-07",
+     "speaker": "Thackray's letter (read by Joan)",
+     "basis": "from memory, in hospital, without his papers",
+     "value": "granite",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": "2025-07",
+     "as_of_known": "told",
+     "as_of_words": "ordered for the yard in July",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the stone which Sadiq ordered for the yard in July is granite"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F18",
+   "ask": "What colour is the flag with which a passenger stops a train at the halt?",
+   "questions": [
+    "Q20"
+   ],
+   "event": false,
+   "now": "yellow",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 33,
+     "said": "2025-02-05",
+     "speaker": "Mabel",
+     "basis": "in charge of the next station; shows it on a photograph",
+     "value": "yellow",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "you'll find a square of yellow cloth on a stick"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 87,
+     "said": "2025-10-18",
+     "speaker": "narrator",
+     "basis": "tells what Basil Lomax did himself in the rain",
+     "value": "yellow",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "had stood in the rain at the halt holding out the yellow flag"
+    }
+   ],
+   "note": "Chapter 26: the breakdown happened at some earlier time that is not told."
+  },
+  {
+   "id": "F19",
+   "ask": "How much is a return ticket from Marsh End to Fellside?",
+   "questions": [
+    "Q21"
+   ],
+   "event": false,
+   "now": "nine pounds",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 75,
+     "said": "2025-01-24",
+     "speaker": "tariff in the ticket office window, in Cyril's hand (read by Lorna)",
+     "basis": "the official tariff",
+     "value": "seven pounds",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Marsh End to Fellside, return,\" Cyril had written, \"seven pounds.\""
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 40,
+     "said": "2025-05-31",
+     "speaker": "the board's new tariff (put up by Cyril)",
+     "basis": "decided by the board",
+     "value": "nine pounds",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-05-31",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the return to Fellside was nine pounds"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 28,
+     "paragraph": 66,
+     "said": "2025-11-10",
+     "speaker": "Ivy",
+     "basis": "not told",
+     "value": "seven pounds",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "An ordinary return to Fellside is seven pounds"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 66,
+     "said": "2025-11-10",
+     "speaker": "Ivy",
+     "basis": "not told",
+     "value": "nine pounds",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "An ordinary return to Fellside is nine pounds"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F20",
+   "ask": "How many seats does the blue coach have?",
+   "questions": [
+    "Q23"
+   ],
+   "event": false,
+   "now": "forty-eight",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 52,
+     "said": "2025-04-02",
+     "speaker": "Rufus",
+     "basis": "walked along the rows and counted them himself",
+     "value": "fifty-two",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the blue coach had fifty-two seats"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 99,
+     "said": "2025-10-07",
+     "speaker": "Greta's report (read by Lorna)",
+     "basis": "counted every place with a piece of chalk",
+     "value": "forty-eight",
+     "kind": "correction",
+     "holds": true,
+     "as_of": "2025-10-07",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "One mark for each place where a passenger can sit. Forty-eight places."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 127,
+     "said": "2025-11-10",
+     "speaker": "narrator",
+     "basis": "tells what Tamsin has sold; her source is not told",
+     "value": "fifty-two",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tamsin Beck had sold fifty-two places for the blue coach"
+    }
+   ],
+   "note": "The number of seats never changed: Rufus and Greta counted the same coach. 2025-10-07 is the day of Greta's count (her report for the day), not the day from which the coach had forty-eight seats. Rufus's count has no date; it was made on or before 2 April."
+  },
+  {
+   "id": "F21",
+   "ask": "Who was down as guard for the last train of the day on 10 July 2025?",
+   "questions": [
+    "Q24",
+    "Q54"
+   ],
+   "event": false,
+   "now": "Cyril",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 81,
+     "said": "2025-01-24",
+     "speaker": "Hattie",
+     "basis": "not told",
+     "value": "Cyril",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Cyril, Hattie said, was the man who looked after the doors and the passengers on the 20.40"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 75,
+     "said": "2025-04-02",
+     "speaker": "Thackray's order (read by Lorna)",
+     "basis": "superintendent, signed and dated that day",
+     "value": "Jonah",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-04-02",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Jonah Reece is guard on the last train from now on"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 13,
+     "said": "2025-06-23",
+     "speaker": "Thackray",
+     "basis": "superintendent, his own signed order",
+     "value": "Mabel",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-06-23",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it was Mabel Quill who travelled with the 20.40, the final departure of the day"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 42,
+     "said": "2025-10-29",
+     "speaker": "Thackray",
+     "basis": "superintendent, decides it",
+     "value": "Cyril",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-10-29",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Cyril goes out with the 20.40 from Marsh End again"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 29,
+     "paragraph": 33,
+     "said": "2025-11-21",
+     "speaker": "Delia",
+     "basis": "not told",
+     "value": "Mabel",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Mabel's the guard on the last train, so it's Mabel who's to have this"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 33,
+     "said": "2025-11-21",
+     "speaker": "Delia",
+     "basis": "not told",
+     "value": "Cyril",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Cyril's the guard on the last train, so it's Cyril who's to have this"
+    }
+   ],
+   "note": "Chapter 27: 2025-10-29 rests on \"That is his now\", given for the Notice; no first day is named, and Cyril has already spoken to Thackray about a whistle."
+  },
+  {
+   "id": "F22",
+   "ask": "On what terms may Tamsin bring pupils into the signal box at Carrow?",
+   "questions": [
+    "Q25"
+   ],
+   "event": false,
+   "now": "six at a time, when no train is due",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 69,
+     "said": "2025-04-25",
+     "speaker": "Hattie",
+     "basis": "in charge of the signal boxes, gives the order herself",
+     "value": "six at a time, when no train is due",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-04-25",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "six at a time, and only when there's no train due"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 59,
+     "said": "2025-09-12",
+     "speaker": "Tamsin",
+     "basis": "her own promise to the parents; she has no right to decide",
+     "value": "the whole class",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I've promised the parents that the whole class may go into the signal box"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F23",
+   "ask": "On what day did the wall at Upper Thorn come down?",
+   "questions": [
+    "Q27"
+   ],
+   "event": true,
+   "now": "Good Friday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 43,
+     "said": "2025-04-25",
+     "speaker": "Thackray's letter (read by Lorna)",
+     "basis": "was rung up that Monday about the stones in the ditch",
+     "value": "Easter Monday",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The wall at Upper Thorn came down on Easter Monday"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 103,
+     "said": "2025-06-23",
+     "speaker": "Ivy",
+     "basis": "saw it fall; wrote it in the parish diary",
+     "value": "Good Friday",
+     "kind": "correction",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I was walking past here on Good Friday when all that stonework above the ditch at Upper Thorn fell into it before my very eyes"
+    }
+   ],
+   "note": "The fall: Good Friday, 18 April 2025. Thackray's information is from Easter Monday, 21 April 2025, the day he was rung up (by Ivy, as chapter 16 lets one see); he takes the day of the call for the day of the fall. Ivy's statement is also told late (23 June)."
+  },
+  {
+   "id": "F24",
+   "ask": "From which platform was the excursion of 1 November ordered to leave?",
+   "questions": [
+    "Q29"
+   ],
+   "event": false,
+   "now": "platform three",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 93,
+     "said": "2025-10-07",
+     "speaker": "narrator",
+     "basis": "Jonah's signed order, on Thackray's written authority, entered by Lorna",
+     "value": "platform three",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-10-07",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the excursion of 1 November should leave Marsh End from platform three"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 18,
+     "said": "2025-10-18",
+     "speaker": "Joan",
+     "basis": "what she remembers of Jonah's order",
+     "value": "platform one",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": "2025-10-07",
+     "as_of_known": "estimated",
+     "as_of_words": "he had used it to order that the excursion of 1 November should leave Marsh End from platform three",
+     "as_of_chapter": 25,
+     "until": null,
+     "quote": "the excursion of 1 November, which would be leaving from platform one"
+    }
+   ],
+   "note": "Chapter 26: 2025-10-07 is the day of the order that Joan recalls wrongly (chapter 25), not a day from which platform one held; she names no date herself."
+  },
+  {
+   "id": "F25",
+   "ask": "Which colour is laid down for the engines?",
+   "questions": [
+    "Q30"
+   ],
+   "event": false,
+   "now": "green",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 24,
+     "said": "2025-01-06",
+     "speaker": "Greta",
+     "basis": "cites the order of the board",
+     "value": "green",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The engines are painted green, by order of the board."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 118,
+     "said": "2025-03-22",
+     "speaker": "Joan",
+     "basis": "chair of the board; decided and signed",
+     "value": "maroon",
+     "kind": "plan",
+     "holds": false,
+     "as_of": "2025-09",
+     "as_of_known": "told",
+     "as_of_words": "From September the engines are to be maroon.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From September the engines are to be maroon."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 42,
+     "said": "2025-07-04",
+     "speaker": "Joan",
+     "basis": "chair of the board; brings the signed paper",
+     "value": "green",
+     "kind": "plan taken back",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "had taken it back before a brush was wet, and the order for green stood"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 39,
+     "said": "2025-09-12",
+     "speaker": "Basil Lomax",
+     "basis": "relies on the plan that the board has since cancelled",
+     "value": "maroon",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "since the railway's engines were to be maroon"
+    }
+   ],
+   "note": "Chapter 17: green never stopped holding, and the day on which the board took the maroon back is not told, only that Joan brings the paper on 4 July."
+  },
+  {
+   "id": "F26",
+   "ask": "How many treads of the Fellside footbridge had been replaced by 20 August 2025?",
+   "questions": [
+    "Q32"
+   ],
+   "event": false,
+   "now": "four",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 62,
+     "said": "2025-05-31",
+     "speaker": "Thackray",
+     "basis": "was told so, by whom is not said",
+     "value": "all twelve",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "all twelve rotten treads of the Fellside footbridge have been replaced"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 7,
+     "said": "2025-08-20",
+     "speaker": "Agnes Vesper's letter (read by Lorna)",
+     "basis": "knelt on every step and counted them twice",
+     "value": "four",
+     "kind": "correction",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Of the twelve steps on the Fellside footbridge that were to be renewed, four have been done."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F27",
+   "ask": "Why did brake van No. 7 fail its test in May?",
+   "questions": [
+    "Q35"
+   ],
+   "event": true,
+   "now": "the handbrake did not hold",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 43,
+     "said": "2025-05-08",
+     "speaker": "Greta",
+     "basis": "saw the chalk cross after the test; that gives no reason",
+     "value": "a cracked wheel",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "she had seen the chalk cross on brake van No. 7, and that was for the cracked wheel"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 75,
+     "said": "2025-05-31",
+     "speaker": "Agnes Vesper's certificate (handed over by her)",
+     "basis": "made the test herself on 6 May",
+     "value": "the handbrake did not hold",
+     "kind": "correction",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "brake van No. 7 had not passed, because its handbrake did not hold, and that the wheels were sound"
+    }
+   ],
+   "note": "One-time event (the test of 6 May 2025), so no day is given for both. Greta's information is from after the test, 6 to 8 May; the inspector's is the test itself."
+  },
+  {
+   "id": "F28",
+   "ask": "On what date did the water tank at Fellside split?",
+   "questions": [
+    "Q37"
+   ],
+   "event": true,
+   "now": "3 March",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 102,
+     "said": "2025-03-22",
+     "speaker": "the driver's log (shown by Sadiq)",
+     "basis": "written by the driver; reached the track office that day",
+     "value": "3 March",
+     "kind": "told late",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "in the frost of 3 March a seam of the big iron cistern at Fellside"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 75,
+     "said": "2025-07-04",
+     "speaker": "Thackray's letter (read by Lorna)",
+     "basis": "the day on which Ned Swann first told him",
+     "value": "10 March",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The tank went on 10 March, the day on which I first heard of it from Mr Swann"
+    }
+   ],
+   "note": "Thackray's information is from 10 March 2025 (he heard of it then), the log's from 3 March 2025."
+  },
+  {
+   "id": "F29",
+   "ask": "Where are the milk churns at Hollin Bridge to be put out?",
+   "questions": [
+    "Q38",
+    "Q69"
+   ],
+   "event": false,
+   "now": "platform two",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 32,
+     "said": "2025-03-11",
+     "speaker": "Mabel",
+     "basis": "in charge of the station at Hollin Bridge",
+     "value": "platform one",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The milk churns at Hollin Bridge are put out on platform one"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 25,
+     "said": "2025-05-31",
+     "speaker": "Mabel",
+     "basis": "order signed by Thackray after he had looked at the nest",
+     "value": "the goods yard",
+     "kind": "exception",
+     "holds": true,
+     "as_of": "2025-05",
+     "as_of_known": "estimated",
+     "as_of_words": "There's five of them up there with their behinds over the edge",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "go to the goods yard until the last young swallow has left the nest under the platform roof"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 63,
+     "said": "2025-06-23",
+     "speaker": "Thackray",
+     "basis": "superintendent; altered and signed the standing order just then",
+     "value": "platform two",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-06-23",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "had their place on platform two and no longer on platform one"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 10,
+     "said": "2025-07-17",
+     "speaker": "Ivy",
+     "basis": "watched it leave the nest herself on Tuesday",
+     "value": null,
+     "kind": "exception ends",
+     "holds": true,
+     "as_of": "2025-07-15",
+     "as_of_known": "told",
+     "as_of_words": "leave the nest under the platform roof at Hollin Bridge on Tuesday",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "She had watched the last young swallow leave the nest under the platform roof at Hollin Bridge on Tuesday"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 23,
+     "paragraph": 46,
+     "said": "2025-09-12",
+     "speaker": "Rufus",
+     "basis": "not told",
+     "value": "the goods yard",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the milk churns at Hollin Bridge stood in the goods yard there"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 46,
+     "said": "2025-09-12",
+     "speaker": "Rufus",
+     "basis": "not told",
+     "value": "platform two",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the milk churns at Hollin Bridge stood on platform two there"
+    }
+   ],
+   "note": "The end is an event, so no last day is given."
+  },
+  {
+   "id": "F30",
+   "ask": "Who is the signaller at Hollin Bridge?",
+   "questions": [
+    "Q39"
+   ],
+   "event": false,
+   "now": "Jonah",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 57,
+     "said": "2025-10-07",
+     "speaker": "Mabel",
+     "basis": "remembers her own appointment; cannot find the paper",
+     "value": "Mabel",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025-07-01",
+     "as_of_known": "told",
+     "as_of_words": "she had been appointed signaller at Hollin Bridge on 1 July",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "she had been appointed signaller at Hollin Bridge on 1 July"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 20,
+     "said": "2025-10-29",
+     "speaker": "the paper of appointment (read by Hattie)",
+     "basis": "checked against her own book",
+     "value": "Jonah",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2025-09-15",
+     "as_of_known": "told",
+     "as_of_words": "On 15 September Jonah Reece took over from Mabel Quill",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "On 15 September Jonah Reece took over from Mabel Quill as signaller at Hollin Bridge"
+    }
+   ],
+   "note": "Chapter 25: Mabel's date is right and she does not say that she still has the post, nor that she has given it up; on 7 October it was no longer hers."
+  },
+  {
+   "id": "F31",
+   "ask": "Where is property found on a train kept?",
+   "questions": [
+    "Q41"
+   ],
+   "event": false,
+   "now": "the lamp room",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 43,
+     "said": "2025-05-20",
+     "speaker": "Mabel",
+     "basis": "in charge of the lamp room; says it stands until changed",
+     "value": "the lamp room",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "everything found on a train went into the lamp room at Hollin Bridge now"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 45,
+     "said": "2025-11-21",
+     "speaker": "Joan",
+     "basis": "got her own glove back from there",
+     "value": "the lamp room",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "she had got her glove back from the lamp room"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F32",
+   "ask": "In what year was the viaduct opened?",
+   "questions": [
+    "Q42"
+   ],
+   "event": true,
+   "now": "1874",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 9,
+     "said": "2025-05-08",
+     "speaker": "Thackray",
+     "basis": "reads it in the company's own booklet",
+     "value": "1871",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The viaduct was opened in 1871."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 15,
+     "said": "2025-11-10",
+     "speaker": "Rufus",
+     "basis": "bought the programme of the opening, with a passenger's notes",
+     "value": "1874",
+     "kind": "correction",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "on the first train that ever crossed, and the year as well, 1874"
+    }
+   ],
+   "note": "The date of the booklet is not told; the programme is from the opening itself. Rufus does not say that it corrects the booklet."
+  },
+  {
+   "id": "F33",
+   "ask": "How many wagons may Swann load at a time at his siding?",
+   "questions": [
+    "Q43"
+   ],
+   "event": false,
+   "now": "four wagons",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 49,
+     "said": "2025-03-22",
+     "speaker": "Thackray",
+     "basis": "superintendent; brings his signed letter",
+     "value": "two wagons",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-03-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Swann might load two wagons at a time at his siding"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 64,
+     "said": "2025-09-25",
+     "speaker": "Thackray's order (signed in the train)",
+     "basis": "superintendent, signed and dated there and then",
+     "value": "four wagons",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-09-25",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Swann might fill four wagons there at a time"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 28,
+     "paragraph": 121,
+     "said": "2025-11-10",
+     "speaker": "Bram",
+     "basis": "not told",
+     "value": "two wagons",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it was two wagons at a time that might be loaded at Swann's siding"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 121,
+     "said": "2025-11-10",
+     "speaker": "Bram",
+     "basis": "not told",
+     "value": "four wagons",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it was four wagons at a time that might be loaded at Swann's siding"
+    }
+   ],
+   "note": "Chapter 8: the letter was already signed when Thackray handed it over; 2025-03-22 is the day on which Swann was given the leave, the date on the letter is not told."
+  },
+  {
+   "id": "F34",
+   "ask": "How many trains run on a Sunday?",
+   "questions": [
+    "Q44",
+    "Q70"
+   ],
+   "event": false,
+   "now": "none",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 48,
+     "said": "2025-02-05",
+     "speaker": "Thackray",
+     "basis": "superintendent; has the words put into the timetable",
+     "value": "none",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "On the day between Saturday and Monday there are no trains on this railway."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 50,
+     "said": "2025-05-20",
+     "speaker": "Joan",
+     "basis": "chair of the board; decided, voted and signed",
+     "value": "four",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2025-08-03",
+     "as_of_known": "told",
+     "as_of_words": "From 3 August there will be four trains on it",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From 3 August there will be four trains on it, every week."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 73,
+     "said": "2025-09-12",
+     "speaker": "the board's letter (read by Thackray)",
+     "basis": "decided by the board",
+     "value": "none",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2025-09-08",
+     "as_of_known": "told",
+     "as_of_words": "on 7 September, had been the last that would ever go on that day of the week",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "had been the last that would ever go on that day of the week"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 30,
+     "paragraph": 22,
+     "said": "2025-12-04",
+     "speaker": "Dr Novak",
+     "basis": "not told",
+     "value": "four",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "On a Sunday there are four trains on this line"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 22,
+     "said": "2025-12-04",
+     "speaker": "Dr Novak",
+     "basis": "not told",
+     "value": "none",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "On a Sunday there are no trains on this line, none"
+    }
+   ],
+   "note": "Chapter 4: none had held for a long time (\"It has been blank for so long that I had stopped seeing it.\"), no date."
+  },
+  {
+   "id": "F35",
+   "ask": "On what date did Bram work his last shift?",
+   "questions": [
+    "Q45"
+   ],
+   "event": true,
+   "now": "5 November 1988",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 101,
+     "said": "2025-04-02",
+     "speaker": "Bram's form (read by Lorna)",
+     "basis": "wrote it himself, from memory",
+     "value": "31 October 1988",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I worked my last shift on 31 October 1988"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 63,
+     "said": "2025-09-12",
+     "speaker": "Bram (reported by Hattie)",
+     "basis": "from memory; he remembers the paper chains",
+     "value": "the new year",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "And he says that he was there till the new year."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 66,
+     "said": "2025-09-12",
+     "speaker": "register of the box at Carrow (shown by Hattie)",
+     "basis": "every man signed when his turn began",
+     "value": "5 November 1988",
+     "kind": "correction",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "in the same upright hand as far as Saturday 5 November 1988"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F36",
+   "ask": "What is the speed limit over the viaduct?",
+   "questions": [
+    "Q46",
+    "Q56"
+   ],
+   "event": false,
+   "now": "fifteen miles an hour",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 98,
+     "said": "2025-02-05",
+     "speaker": "Wilf",
+     "basis": "read it on the board beside the line; drives there",
+     "value": "fifteen miles an hour",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The board beside the line said fifteen miles an hour over the viaduct"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 8,
+     "said": "2025-11-10",
+     "speaker": "Thackray's order (read by Lorna)",
+     "basis": "superintendent, signed it that day",
+     "value": "twenty-five miles an hour",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2026-01-05",
+     "as_of_known": "told",
+     "as_of_words": "from 5 January 2026",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "from 5 January 2026 trains would run over the viaduct at twenty-five miles an hour and no more"
+    }
+   ],
+   "note": "At the end of the book fifteen still holds."
+  },
+  {
+   "id": "F37",
+   "ask": "At what time is Swann's gate to be shut at night?",
+   "questions": [
+    "Q48"
+   ],
+   "event": false,
+   "now": "eight o'clock",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 84,
+     "said": "2025-02-27",
+     "speaker": "Ned Swann's letter (read by Lorna)",
+     "basis": "shuts the gate himself",
+     "value": "nine o'clock",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Swann shut the gate across his lane, beside the line, at nine at night."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 27,
+     "said": "2025-08-09",
+     "speaker": "Thackray",
+     "basis": "superintendent, his own signed order",
+     "value": "eight o'clock",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-08-09",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "is to be closed at eight at night"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 38,
+     "said": "2025-11-21",
+     "speaker": "Ned Swann",
+     "basis": "quotes the superintendent's letter, and quotes it wrongly",
+     "value": "nine o'clock",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": "2025-08-09",
+     "as_of_known": "estimated",
+     "as_of_words": "There is a copy for him in the envelope, if you should happen to see him.",
+     "as_of_chapter": 20,
+     "until": null,
+     "quote": "the superintendent's letter said nine for the shutting of Swann's gate"
+    }
+   ],
+   "note": "Chapter 29: 2025-08-09 is the day of the letter that Ned refers to (written and handed to him in chapter 20); the letter says eight, and nine was his own earlier habit."
+  },
+  {
+   "id": "F38",
+   "ask": "For what was the parish given the use of the goods shed?",
+   "questions": [
+    "Q50"
+   ],
+   "event": false,
+   "now": "the harvest supper",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 64,
+     "said": "2025-07-17",
+     "speaker": "Joan",
+     "basis": "chair of the board; signs it as the train leaves",
+     "value": "the harvest supper",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-07-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The parish may have the goods shed at Carrow for the harvest supper, and for nothing else."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 19,
+     "said": "2025-11-21",
+     "speaker": "Ivy's card on the board (read by Lorna)",
+     "basis": "her own invitation; the parish has no such leave",
+     "value": "its meetings",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "invited all parishioners to a meeting of the parish in the goods shed"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F39",
+   "ask": "How high is the arch at Carrow?",
+   "questions": [
+    "Q53"
+   ],
+   "event": false,
+   "now": "ten feet four",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 50,
+     "said": "2025-02-17",
+     "speaker": "Cyril",
+     "basis": "read it where it is painted on the arch",
+     "value": "eleven feet",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The arch at Carrow is eleven feet high, Mr Lomax."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 24,
+     "said": "2025-06-11",
+     "speaker": "Sadiq",
+     "basis": "measured it three times with the tape",
+     "value": "ten feet four",
+     "kind": "correction",
+     "holds": true,
+     "as_of": "2025-06-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "every time it had been ten feet four"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 36,
+     "said": "2025-09-25",
+     "speaker": "Basil Lomax",
+     "basis": "was told so by Cyril in February",
+     "value": "eleven feet",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": "2025-02-17",
+     "as_of_known": "estimated",
+     "as_of_words": "The arch at Carrow is eleven feet high, Mr Lomax.",
+     "as_of_chapter": 5,
+     "until": null,
+     "quote": "I had this load built for an arch of eleven feet"
+    }
+   ],
+   "note": "The height never changed. 2025-06-11 is the day of Sadiq's third measurement (the others: the Monday before and the week before). Chapter 24: Basil does not say where he has the figure from; that it is Cyril's answer of 17 February is drawn from chapter 5."
+  },
+  {
+   "id": "F40",
+   "ask": "How much is the weekly rent of the tearoom to be in February 2026?",
+   "questions": [
+    "Q59",
+    "Q71"
+   ],
+   "event": false,
+   "now": "ninety pounds a week",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 78,
+     "said": "2025-04-02",
+     "speaker": "Joan",
+     "basis": "chair of the board, which decides about money",
+     "value": "a hundred and ten pounds a week",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2026-01-01",
+     "as_of_known": "told",
+     "as_of_words": "from New Year's Day the tearoom would cost her a hundred and ten pounds",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "from New Year's Day the tearoom would cost her a hundred and ten pounds for every seven days"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 114,
+     "said": "2025-08-09",
+     "speaker": "narrator",
+     "basis": "Delia counts out her own rent",
+     "value": "ninety pounds a week",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "was counting out ninety pounds, which was what she paid for every seven days that she had the tearoom"
+    }
+   ],
+   "note": "At the end of the book ninety pounds still hold."
+  },
+  {
+   "id": "F41",
+   "ask": "Who has the lease of the station house at Carrow?",
+   "questions": [
+    "Q60"
+   ],
+   "event": false,
+   "now": "Dr Novak",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 108,
+     "said": "2025-03-11",
+     "speaker": "Delia",
+     "basis": "sees him from her kitchen sink",
+     "value": "Rufus",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2024-09",
+     "as_of_known": "told",
+     "as_of_words": "since last September",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Rufus Kemble's had the lease of the station house here at Carrow since last September"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 57,
+     "said": "2025-06-11",
+     "speaker": "Joan's letter (read by Lorna)",
+     "basis": "chair of the board, answers the parish in writing",
+     "value": "Dr Novak",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2025-05-01",
+     "as_of_known": "told",
+     "as_of_words": "since 1 May",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Dr Ilse Novak has been the tenant there since 1 May"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 20,
+     "paragraph": 47,
+     "said": "2025-08-09",
+     "speaker": "Basil Lomax",
+     "basis": "not told",
+     "value": "Rufus",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "this parcel for Rufus, who was the tenant of the station house at Carrow now"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 47,
+     "said": "2025-08-09",
+     "speaker": "Basil Lomax",
+     "basis": "not told",
+     "value": "Dr Novak",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "this parcel for Dr Novak, who was the tenant of the station house at Carrow now"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F42",
+   "ask": "Who keeps the key to the coal store?",
+   "questions": [
+    "Q61"
+   ],
+   "event": false,
+   "now": "Wilf",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 45,
+     "said": "2025-01-14",
+     "speaker": "Greta",
+     "basis": "keeps the key herself",
+     "value": "Greta",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The key to the coal store, I keep that myself."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 105,
+     "said": "2025-10-18",
+     "speaker": "Greta",
+     "basis": "gave the key to Wilf herself",
+     "value": "Wilf",
+     "kind": "exception",
+     "holds": true,
+     "as_of": "2025-10",
+     "as_of_known": "estimated",
+     "as_of_words": "I said to her on Monday",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "What opens it is in Wilf's pocket, and there it stays until my arm has mended and is out of plaster for good."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 30,
+     "paragraph": 45,
+     "said": "2025-12-04",
+     "speaker": "Greta",
+     "basis": "her own arm is still in plaster",
+     "value": null,
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I cannot get the plaster through the sleeve."
+    }
+   ],
+   "note": "October is an estimate: on 7 October there is no plaster yet, and Basil spoke to her about the accident \"on Monday\", probably 13 October. The end is an event, so no last day is given."
+  },
+  {
+   "id": "F43",
+   "ask": "Who stood at the points at Carrow at ten past nine on the night of 3 February 1987?",
+   "questions": [
+    "Q62"
+   ],
+   "event": true,
+   "now": "Thackray",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 25,
+     "said": "2025-02-05",
+     "speaker": "Delia",
+     "basis": "village talk; she was only ever told it",
+     "value": "Bram",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Bram had the points that night. Bram Garrow."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 33,
+     "said": "2025-02-27",
+     "speaker": "county paper of February 1987 (read by Cyril)",
+     "basis": "read in the old newspaper; its source is not told",
+     "value": "Bram",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "At ten past nine that night Bram Garrow stood at the points at Carrow"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 28,
+     "said": "2025-11-10",
+     "speaker": "Joan's report (read by Lorna)",
+     "basis": "what everybody in the village says; no paper behind it",
+     "value": "Bram",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It says that the points were in the charge of B. Garrow."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 69,
+     "said": "2025-11-21",
+     "speaker": "Bram",
+     "basis": "was in the signal box that night; Thackray confirms it",
+     "value": "Thackray",
+     "kind": "correction",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it was Thackray who stood at the points"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 104,
+     "said": "2025-11-21",
+     "speaker": "sketch of 1987 (seen by Lorna)",
+     "basis": "missing paper five of the inquiry; who drew it is not told",
+     "value": "Thackray",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Beside the points stood two letters, E.T."
+    }
+   ],
+   "note": "The newspaper is from February 1987, printed after the night. Chapter 4, paragraph 25 and chapter 28, paragraph 28 say that Bram had the points, or had charge of them, without the hour and without saying that he stood there; they carry the same wrong story, but leave them out if only the exact fact is wanted. Chapter 29, paragraph 104: the initials on the sketch."
+  },
+  {
+   "id": "F44",
+   "ask": "At what time was the line through Carrow closed on the night of 3 February 1987?",
+   "questions": [
+    "Q63"
+   ],
+   "event": true,
+   "now": "twenty to nine",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 36,
+     "said": "2025-04-14",
+     "speaker": "register of the box at Carrow (read by Hattie)",
+     "basis": "entered in the same minute in which it was done",
+     "value": "twenty to nine",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Line through Carrow closed, 8.40 p.m."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 48,
+     "said": "2025-07-29",
+     "speaker": "Thackray's note (read by Lorna)",
+     "basis": "from memory, without a paper",
+     "value": "nine o'clock",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "when the line was closed at nine at night"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 7,
+     "said": "2025-10-29",
+     "speaker": "Joan's draft (read by Lorna)",
+     "basis": "from Thackray's account; has not seen the register",
+     "value": "nine o'clock",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "on the night of 3 February 1987 the line was closed at nine"
+    }
+   ],
+   "note": "The register was written on 3 February 1987 at 8.40 p.m. (\"entered the same minute it was done\")."
+  },
+  {
+   "id": "F45",
+   "ask": "On which day of the week does the Weekly Notice come out?",
+   "questions": [
+    "Q65"
+   ],
+   "event": false,
+   "now": "Wednesday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 43,
+     "said": "2025-01-06",
+     "speaker": "Thackray's page \"The Clerk\" (read by Lorna)",
+     "basis": "superintendent, his own signed instruction",
+     "value": "Friday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The Weekly Notice comes out on Fridays."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 84,
+     "said": "2025-05-08",
+     "speaker": "Lorna's slip (read by Daniel)",
+     "basis": "clerk of the Notice; signed and dated 8 May",
+     "value": "Wednesday",
+     "kind": "plan",
+     "holds": true,
+     "as_of": "2025-05-14",
+     "as_of_known": "told",
+     "as_of_words": "From next week the Weekly Notice will come out on Wednesdays",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From next week the Weekly Notice will come out on Wednesdays"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 24,
+     "paragraph": 69,
+     "said": "2025-09-25",
+     "speaker": "Basil Lomax",
+     "basis": "says that he reads every line of it",
+     "value": "Friday",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The Notice comes out on a Friday"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 69,
+     "said": "2025-09-25",
+     "speaker": "Basil Lomax",
+     "basis": "says that he reads every line of it",
+     "value": "Wednesday",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The Notice comes out on a Wednesday"
+    }
+   ],
+   "note": "Chapter 12: 2025-05-14 is the Wednesday of the week after 8 May."
+  },
+  {
+   "id": "F46",
+   "ask": "Who sells the Weekly Notice?",
+   "questions": [
+    "Q68"
+   ],
+   "event": false,
+   "now": "Ivy",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 15,
+     "said": "2025-01-06",
+     "speaker": "Miss Tull's note (read by Lorna)",
+     "basis": "held the post of clerk before Lorna",
+     "value": "Delia",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Delia Marrable from the tearoom sells the Weekly Notice, and she alone"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 60,
+     "said": "2025-02-17",
+     "speaker": "Lorna's order (read by Cyril)",
+     "basis": "clerk of the Notice, signed and dated that day",
+     "value": "Cyril",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-02-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The sale of the Notice is given to Cyril Birtle, from today and until further notice"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 75,
+     "said": "2025-04-14",
+     "speaker": "Lorna's notice (read by Bram)",
+     "basis": "clerk of the Notice, signed by her",
+     "value": "Delia",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-04",
+     "as_of_known": "estimated",
+     "as_of_words": "The sale of the Weekly Notice has gone back to Delia Marrable",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The sale of the Weekly Notice has gone back to Delia Marrable"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 118,
+     "said": "2025-07-17",
+     "speaker": "Lorna",
+     "basis": "clerk of the Notice",
+     "value": "Ivy",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-07-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From today Ivy Clement alone sells the Notice"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F47",
+   "ask": "Who winds the clock at Carrow?",
+   "questions": [
+    "Q72"
+   ],
+   "event": false,
+   "now": "Tamsin",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 40,
+     "said": "2025-02-27",
+     "speaker": "Hattie",
+     "basis": "works beside the clock; was wrongly down for it",
+     "value": "Cyril",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Cyril winds the clock at Carrow"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 15,
+     "said": "2025-08-20",
+     "speaker": "Thackray",
+     "basis": "superintendent; hands over the key and a dated paper",
+     "value": "Tamsin",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-08-20",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From today, Tamsin Beck, you have the station timepiece of Carrow in your charge"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 27,
+     "paragraph": 13,
+     "said": "2025-10-29",
+     "speaker": "Bram",
+     "basis": "not told",
+     "value": "Cyril",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Cyril looks after that clock, winds it and sets it and all"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 13,
+     "said": "2025-10-29",
+     "speaker": "Bram",
+     "basis": "not told",
+     "value": "Tamsin",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tamsin looks after that clock, winds it and sets it and all"
+    }
+   ],
+   "note": "Chapter 6: until then Lorna's own list had Hattie down for the clock, and Hattie has it put right."
+  },
+  {
+   "id": "F48",
+   "ask": "From which platform does the last train of the day leave Marsh End?",
+   "questions": [
+    "Q73"
+   ],
+   "event": false,
+   "now": "platform one",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 75,
+     "said": "2025-02-17",
+     "speaker": "Wilf",
+     "basis": "drives the trains",
+     "value": "platform two",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The last train of the day leaves Marsh End from platform two"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 100,
+     "said": "2025-10-18",
+     "speaker": "Thackray's order (read by Hattie)",
+     "basis": "signed before his leave and dated for that day",
+     "value": "platform one",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-10-18",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From tonight the last train leaves Marsh End from platform one"
+    }
+   ],
+   "note": "Chapter 26: signed before Thackray went on leave, dated for 18 October and opened that day."
+  },
+  {
+   "id": "F49",
+   "ask": "When is Jonah's birthday?",
+   "questions": [
+    "Q75"
+   ],
+   "event": true,
+   "now": "19 March",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 67,
+     "said": "2025-02-27",
+     "speaker": "Jonah's form (read by Thackray)",
+     "basis": "filled it in himself, about himself",
+     "value": "19 March",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Jonah Reece's birthday was on 19 March, according to the form"
+    }
+   ],
+   "note": "A birthday: no day is given, the date is the value."
+  }
+ ]
+}

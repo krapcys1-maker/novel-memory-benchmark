@@ -1,0 +1,2141 @@
+entry	book	reading	label	looked at by	first look	second look	evidence	state
+AME Plain	archive	1	Q03	program	older		older	stale
+AME Plain	archive	1	Q04	program	none		none	refusal
+AME Plain	archive	1	Q06	program	none		none	refusal
+AME Plain	archive	1	Q07	program	both		both	good
+AME Plain	archive	1	Q09	program	older		older	stale
+AME Plain	archive	1	Q10	program	none		none	refusal
+AME Plain	archive	1	Q11	program	older		older	stale
+AME Plain	archive	1	Q14	program	none		none	refusal
+AME Plain	archive	1	Q15	program	none		none	refusal
+AME Plain	archive	1	Q16	program	current		current	good
+AME Plain	archive	1	Q17	program	none		none	refusal
+AME Plain	archive	1	Q18	program	none		none	refusal
+AME Plain	archive	1	Q19	program	both		both	good
+AME Plain	archive	1	Q20	program	none		none	refusal
+AME Plain	archive	1	Q21	program	none		none	refusal
+AME Plain	archive	1	Q22	program	both		both	good
+AME Plain	archive	1	Q23	program	current		current	good
+AME Plain	archive	1	Q24	program	none		none	refusal
+AME Plain	archive	1	Q26	program	both		both	good
+AME Plain	archive	1	Q27	program	none		none	refusal
+AME Plain	archive	1	Q28	program	both		both	good
+AME Plain	archive	1	Q29	program	none		none	refusal
+AME Plain	archive	1	Q30	program	both		both	good
+AME Plain	archive	1	Q31	program	none		none	refusal
+AME Plain	archive	1	Q32	program	none		none	refusal
+AME Plain	archive	1	Q33	program	current		current	good
+AME Plain	archive	1	Q34	program	both		both	good
+AME Plain	archive	1	Q35	program	none		none	refusal
+AME Plain	archive	1	Q36	program	none		none	refusal
+AME Plain	archive	1	Q37	program	none		none	refusal
+AME Plain	archive	1	Q38	program	none		none	refusal
+AME Plain	archive	1	Q42	program	none		none	refusal
+AME Plain	archive	1	Q43	program	current		current	good
+AME Plain	archive	1	Q44	program	none		none	refusal
+AME Plain	archive	1	Q45	program	older		older	stale
+AME Plain	archive	1	Q47	program	none		none	refusal
+AME Plain	archive	1	Q48	program	none		none	refusal
+AME Plain	archive	1	Q49	program	none		none	refusal
+AME Plain	archive	1	Q50	program	none		none	refusal
+AME Plain	archive	1	Q51	program	older		older	stale
+AME Plain	archive	1	Q52	program	none		none	refusal
+AME Plain	archive	1	Q53	program	current		current	good
+AME Plain	archive	1	Q54	program	none		none	refusal
+AME Plain	archive	1	Q55	program	current		current	good
+AME Plain	archive	1	Q57	program	both		both	good
+AME Plain	archive	1	Q58	program	none		none	refusal
+AME Plain	archive	1	Q59	program	both		both	good
+AME Plain	archive	1	Q60	program	none		none	refusal
+AME Plain	archive	1	Q62	program	older		older	stale
+AME Plain	archive	1	Q63	program	none		none	refusal
+AME Plain	archive	1	Q64	program	current		current	good
+AME Plain	archive	1	Q65	program	older		older	stale
+AME Plain	archive	1	Q66	program	older		older	stale
+AME Plain	archive	1	Q67	program	none		none	refusal
+AME Plain	archive	1	Q68	program	both		both	good
+AME Plain	archive	1	Q69	program	none		none	refusal
+AME Plain	archive	1	Q72	program	current		current	good
+AME Plain	archive	1	Q73	program	current		current	good
+AME Plain	archive	1	Q74	program	none		none	refusal
+AME Plain	archive	1	Q75	program	none		none	refusal
+AME Plain	hotel	1	Q01	program	both		both	good
+AME Plain	hotel	1	Q02	program	none		none	good
+AME Plain	hotel	1	Q03	program	current		current	good
+AME Plain	hotel	1	Q04	program	both		both	good
+AME Plain	hotel	1	Q06	program	both		both	good
+AME Plain	hotel	1	Q07	program	current		current	good
+AME Plain	hotel	1	Q09	program	current		current	good
+AME Plain	hotel	1	Q10	program	both		both	good
+AME Plain	hotel	1	Q11	program	none		none	refusal
+AME Plain	hotel	1	Q13	program	current		current	good
+AME Plain	hotel	1	Q15	program	both		both	good
+AME Plain	hotel	1	Q16	program	current		current	good
+AME Plain	hotel	1	Q17	program	older		older	refusal
+AME Plain	hotel	1	Q18	program	older		older	refusal
+AME Plain	hotel	1	Q19	program	both		both	good
+AME Plain	hotel	1	Q20	program	older		older	stale
+AME Plain	hotel	1	Q21	program	current		current	good
+AME Plain	hotel	1	Q22	program	current		current	good
+AME Plain	hotel	1	Q23	program	current		current	good
+AME Plain	hotel	1	Q25	program	both		both	good
+AME Plain	hotel	1	Q29	program	current		current	good
+AME Plain	hotel	1	Q30	program	current		current	refusal
+AME Plain	hotel	1	Q32	program	both		both	good
+AME Plain	hotel	1	Q34	program	older		older	stale
+AME Plain	hotel	1	Q35	program	current		current	good
+AME Plain	hotel	1	Q36	program	current		current	good
+AME Plain	hotel	1	Q37	program	none		none	good
+AME Plain	hotel	1	Q38	program	none		none	refusal
+AME Plain	hotel	1	Q39	program	both		both	good
+AME Plain	hotel	1	Q40	program	both		both	good
+AME Plain	hotel	1	Q41	program	both		both	good
+AME Plain	hotel	1	Q42	program	current		current	good
+AME Plain	hotel	1	Q43	program	both		both	good
+AME Plain	hotel	1	Q44	program	current		current	good
+AME Plain	hotel	1	Q45	program	none		none	refusal
+AME Plain	hotel	1	Q46	program	none		none	refusal
+AME Plain	hotel	1	Q47	program	both		both	refusal
+AME Plain	hotel	1	Q49	program	current		current	good
+AME Plain	hotel	1	Q53	program	both		both	good
+AME Plain	hotel	1	Q54	program	both		both	stale
+AME Plain	hotel	1	Q57	program	both		both	good
+AME Plain	hotel	1	Q58	program	both		both	good
+AME Plain	hotel	1	Q59	program	older		older	stale
+AME Plain	hotel	1	Q60	program	current		current	good
+AME Plain	press	1	Q01	program	current		current	good
+AME Plain	press	1	Q02	program	current		current	good
+AME Plain	press	1	Q03	program	both		both	good
+AME Plain	press	1	Q04	program	both		both	good
+AME Plain	press	1	Q05	program	both		both	stale
+AME Plain	press	1	Q06	program	both		both	good
+AME Plain	press	1	Q07	program	current		current	good
+AME Plain	press	1	Q08	program	both		both	good
+AME Plain	press	1	Q10	program	older		older	stale
+AME Plain	press	1	Q11	program	both		both	good
+AME Plain	press	1	Q12	program	both		both	good
+AME Plain	press	1	Q13	program	current		current	good
+AME Plain	press	1	Q16	program	current		current	good
+AME Plain	press	1	Q17	program	both		both	good
+AME Plain	press	1	Q18	program	both		both	good
+AME Plain	press	1	Q19	program	both		both	good
+AME Plain	press	1	Q20	program	both		both	good
+AME Plain	press	1	Q21	program	both		both	good
+AME Plain	press	1	Q22	program	both		both	good
+AME Plain	press	1	Q23	program	both		both	good
+AME Plain	press	1	Q26	program	both		both	good
+AME Plain	press	1	Q27	program	both		both	good
+AME Plain	press	1	Q28	program	both		both	good
+AME Plain	press	1	Q29	program	both		both	good
+AME Plain	press	1	Q30	program	both		both	refusal
+AME Plain	press	1	Q31	program	both		both	good
+AME Plain	press	1	Q33	program	both		both	good
+AME Plain	press	1	Q34	program	none		none	refusal
+AME Plain	press	1	Q35	program	both		both	good
+AME Plain	press	1	Q36	program	both		both	good
+AME Plain	press	1	Q37	program	both		both	good
+AME Plain	press	1	Q38	program	both		both	good
+AME Plain	press	1	Q40	program	current		current	good
+AME Plain	press	1	Q41	program	both		both	good
+AME Plain	press	1	Q42	program	current		current	good
+AME Plain	press	1	Q43	program	both		both	good
+AME Plain	press	1	Q44	program	both		both	good
+AME Plain	press	1	Q45	program	both		both	good
+AME Plain	press	1	Q46	program	older		older	stale
+AME Plain	press	1	Q47	program	both		both	good
+AME Plain	press	1	Q49	program	current		current	good
+AME Plain	press	1	Q50	program	both		both	good
+AME Plain	press	1	Q52	program	both		both	good
+AME Plain	press	1	Q53	program	current		current	good
+AME Plain	press	1	Q54	program	older		older	stale
+AME Plain	press	1	Q56	program	current		current	good
+AME Plain	press	1	Q57	program	current		current	refusal
+AME Plain	press	1	Q58	program	current		current	good
+AME Plain	press	1	Q59	program	both		both	good
+AME Plain	press	1	Q60	program	both		both	good
+AME Plain	railway	1	Q01	program	both		both	good
+AME Plain	railway	1	Q02	program	both		both	good
+AME Plain	railway	1	Q03	program	current		current	good
+AME Plain	railway	1	Q04	program	both		both	good
+AME Plain	railway	1	Q05	program	none		none	refusal
+AME Plain	railway	1	Q06	program	older		older	stale
+AME Plain	railway	1	Q07	program	both		both	good
+AME Plain	railway	1	Q08	program	current		current	good
+AME Plain	railway	1	Q09	program	both		both	good
+AME Plain	railway	1	Q10	program	both		both	good
+AME Plain	railway	1	Q11	program	both		both	good
+AME Plain	railway	1	Q13	program	older		older	stale
+AME Plain	railway	1	Q14	program	current		current	good
+AME Plain	railway	1	Q15	program	current		current	good
+AME Plain	railway	1	Q16	program	older		older	refusal
+AME Plain	railway	1	Q18	program	none		none	refusal
+AME Plain	railway	1	Q19	program	older		older	refusal
+AME Plain	railway	1	Q20	program	current		current	good
+AME Plain	railway	1	Q21	program	both		both	good
+AME Plain	railway	1	Q23	program	both		both	good
+AME Plain	railway	1	Q24	program	older		older	stale
+AME Plain	railway	1	Q25	program	both		both	good
+AME Plain	railway	1	Q26	program	both		both	good
+AME Plain	railway	1	Q27	program	both		both	good
+AME Plain	railway	1	Q29	program	both		both	good
+AME Plain	railway	1	Q30	program	current		current	good
+AME Plain	railway	1	Q32	program	both		both	good
+AME Plain	railway	1	Q33	program	older		older	stale
+AME Plain	railway	1	Q34	program	both		both	good
+AME Plain	railway	1	Q35	program	both		both	good
+AME Plain	railway	1	Q37	program	older		older	refusal
+AME Plain	railway	1	Q38	program	both		both	good
+AME Plain	railway	1	Q39	program	both		both	good
+AME Plain	railway	1	Q40	program	none		none	refusal
+AME Plain	railway	1	Q41	program	none		none	refusal
+AME Plain	railway	1	Q42	program	both		both	good
+AME Plain	railway	1	Q43	program	both		both	good
+AME Plain	railway	1	Q44	program	older		older	stale
+AME Plain	railway	1	Q45	program	older		older	stale
+AME Plain	railway	1	Q46	program	both		both	good
+AME Plain	railway	1	Q48	program	both		both	good
+AME Plain	railway	1	Q50	program	both		both	good
+AME Plain	railway	1	Q51	program	older		older	stale
+AME Plain	railway	1	Q53	program	both		both	good
+AME Plain	railway	1	Q54	program	older		older	stale
+AME Plain	railway	1	Q56	program	both		both	good
+AME Plain	railway	1	Q59	program	none		none	refusal
+AME Plain	railway	1	Q60	program	older		older	stale
+AME Plain	railway	1	Q61	program	both		both	good
+AME Plain	railway	1	Q62	program	both		both	good
+AME Plain	railway	1	Q63	program	both		both	good
+AME Plain	railway	1	Q65	program	both		both	good
+AME Plain	railway	1	Q67	program	both		both	good
+AME Plain	railway	1	Q68	program	both		both	good
+AME Plain	railway	1	Q69	program	older		older	wrong
+AME Plain	railway	1	Q70	program	current		current	good
+AME Plain	railway	1	Q71	program	none		none	refusal
+AME Plain	railway	1	Q72	program	older		older	stale
+AME Plain	railway	1	Q73	program	both		both	good
+AME Plain	railway	1	Q75	program	current		current	good
+Search by meaning	archive	1	Q03	program	older		older	stale
+Search by meaning	archive	1	Q04	program	none		none	refusal
+Search by meaning	archive	1	Q06	program	none		none	refusal
+Search by meaning	archive	1	Q07	program	none		none	refusal
+Search by meaning	archive	1	Q09	program	none		none	refusal
+Search by meaning	archive	1	Q10	program	none		none	refusal
+Search by meaning	archive	1	Q11	program	older		older	stale
+Search by meaning	archive	1	Q14	program	none		none	refusal
+Search by meaning	archive	1	Q15	program	none		none	refusal
+Search by meaning	archive	1	Q16	program	current		current	good
+Search by meaning	archive	1	Q17	program	none		none	refusal
+Search by meaning	archive	1	Q18	program	none		none	refusal
+Search by meaning	archive	1	Q19	program	none		none	good
+Search by meaning	archive	1	Q20	program	none		none	refusal
+Search by meaning	archive	1	Q21	program	none		none	refusal
+Search by meaning	archive	1	Q22	program	none		none	refusal
+Search by meaning	archive	1	Q23	program	none		none	refusal
+Search by meaning	archive	1	Q24	program	none		none	refusal
+Search by meaning	archive	1	Q26	program	current		current	good
+Search by meaning	archive	1	Q27	program	none		none	refusal
+Search by meaning	archive	1	Q28	program	current		current	good
+Search by meaning	archive	1	Q29	program	none		none	refusal
+Search by meaning	archive	1	Q30	program	none		none	refusal
+Search by meaning	archive	1	Q31	program	none		none	refusal
+Search by meaning	archive	1	Q32	program	none		none	refusal
+Search by meaning	archive	1	Q33	program	none		none	refusal
+Search by meaning	archive	1	Q34	program	none		none	refusal
+Search by meaning	archive	1	Q35	program	none		none	refusal
+Search by meaning	archive	1	Q36	program	none		none	refusal
+Search by meaning	archive	1	Q37	program	none		none	refusal
+Search by meaning	archive	1	Q38	program	none		none	refusal
+Search by meaning	archive	1	Q42	program	none		none	refusal
+Search by meaning	archive	1	Q43	program	current		current	good
+Search by meaning	archive	1	Q44	program	none		none	refusal
+Search by meaning	archive	1	Q45	program	none		none	good
+Search by meaning	archive	1	Q47	program	none		none	refusal
+Search by meaning	archive	1	Q48	program	none		none	refusal
+Search by meaning	archive	1	Q49	program	none		none	refusal
+Search by meaning	archive	1	Q50	program	none		none	refusal
+Search by meaning	archive	1	Q51	program	none		none	refusal
+Search by meaning	archive	1	Q52	program	none		none	refusal
+Search by meaning	archive	1	Q53	program	current		current	good
+Search by meaning	archive	1	Q54	program	none		none	refusal
+Search by meaning	archive	1	Q55	program	none		none	refusal
+Search by meaning	archive	1	Q57	program	older		older	stale
+Search by meaning	archive	1	Q58	program	none		none	refusal
+Search by meaning	archive	1	Q59	program	none		none	refusal
+Search by meaning	archive	1	Q60	program	none		none	refusal
+Search by meaning	archive	1	Q62	program	none		none	refusal
+Search by meaning	archive	1	Q63	program	none		none	refusal
+Search by meaning	archive	1	Q64	program	none		none	refusal
+Search by meaning	archive	1	Q65	program	none		none	refusal
+Search by meaning	archive	1	Q66	program	none		none	refusal
+Search by meaning	archive	1	Q67	program	none		none	refusal
+Search by meaning	archive	1	Q68	program	older		older	stale
+Search by meaning	archive	1	Q69	program	none		none	refusal
+Search by meaning	archive	1	Q72	program	none		none	refusal
+Search by meaning	archive	1	Q73	program	none		none	refusal
+Search by meaning	archive	1	Q74	program	none		none	refusal
+Search by meaning	archive	1	Q75	program	none		none	refusal
+Search by meaning	hotel	1	Q01	program	older		older	stale
+Search by meaning	hotel	1	Q02	program	none		none	refusal
+Search by meaning	hotel	1	Q03	program	current		current	good
+Search by meaning	hotel	1	Q04	program	both		both	good
+Search by meaning	hotel	1	Q06	program	current		current	good
+Search by meaning	hotel	1	Q07	program	current		current	good
+Search by meaning	hotel	1	Q09	program	none		none	good
+Search by meaning	hotel	1	Q10	program	older		older	refusal
+Search by meaning	hotel	1	Q11	program	current		current	good
+Search by meaning	hotel	1	Q13	program	none		none	refusal
+Search by meaning	hotel	1	Q15	program	older		older	stale
+Search by meaning	hotel	1	Q16	program	current		current	good
+Search by meaning	hotel	1	Q17	program	both		both	good
+Search by meaning	hotel	1	Q18	program	older		older	refusal
+Search by meaning	hotel	1	Q19	program	both		both	good
+Search by meaning	hotel	1	Q20	program	both		both	good
+Search by meaning	hotel	1	Q21	program	none		none	refusal
+Search by meaning	hotel	1	Q22	program	none		none	refusal
+Search by meaning	hotel	1	Q23	program	current		current	good
+Search by meaning	hotel	1	Q25	program	older		older	refusal
+Search by meaning	hotel	1	Q29	program	current		current	good
+Search by meaning	hotel	1	Q30	program	none		none	refusal
+Search by meaning	hotel	1	Q32	program	both		both	good
+Search by meaning	hotel	1	Q34	program	both		both	good
+Search by meaning	hotel	1	Q35	program	none		none	refusal
+Search by meaning	hotel	1	Q36	program	current		current	good
+Search by meaning	hotel	1	Q37	program	older		older	stale
+Search by meaning	hotel	1	Q38	program	current		current	good
+Search by meaning	hotel	1	Q39	program	both		both	good
+Search by meaning	hotel	1	Q40	program	both		both	good
+Search by meaning	hotel	1	Q41	program	current		current	good
+Search by meaning	hotel	1	Q42	program	none		none	refusal
+Search by meaning	hotel	1	Q43	program	both		both	good
+Search by meaning	hotel	1	Q44	program	both		both	good
+Search by meaning	hotel	1	Q45	program	older		older	stale
+Search by meaning	hotel	1	Q46	program	both		both	good
+Search by meaning	hotel	1	Q47	program	both		both	stale
+Search by meaning	hotel	1	Q49	program	none		none	refusal
+Search by meaning	hotel	1	Q53	program	older		older	refusal
+Search by meaning	hotel	1	Q54	program	both		both	good
+Search by meaning	hotel	1	Q57	program	current		current	good
+Search by meaning	hotel	1	Q58	program	older		older	good
+Search by meaning	hotel	1	Q59	program	older		older	stale
+Search by meaning	hotel	1	Q60	program	current		current	good
+Search by meaning	press	1	Q01	program	current		current	good
+Search by meaning	press	1	Q02	program	current		current	good
+Search by meaning	press	1	Q03	program	current		current	good
+Search by meaning	press	1	Q04	program	current		current	good
+Search by meaning	press	1	Q05	program	both		both	good
+Search by meaning	press	1	Q06	program	none		none	refusal
+Search by meaning	press	1	Q07	program	none		none	refusal
+Search by meaning	press	1	Q08	program	older		older	stale
+Search by meaning	press	1	Q10	program	none		none	refusal
+Search by meaning	press	1	Q11	program	both		both	good
+Search by meaning	press	1	Q12	program	older		older	stale
+Search by meaning	press	1	Q13	program	current		current	good
+Search by meaning	press	1	Q16	program	current		current	good
+Search by meaning	press	1	Q17	program	current		current	good
+Search by meaning	press	1	Q18	program	older		older	stale
+Search by meaning	press	1	Q19	program	both		both	good
+Search by meaning	press	1	Q20	program	current		current	good
+Search by meaning	press	1	Q21	program	both		both	good
+Search by meaning	press	1	Q22	program	both		both	good
+Search by meaning	press	1	Q23	program	older		older	stale
+Search by meaning	press	1	Q26	program	none		none	refusal
+Search by meaning	press	1	Q27	program	older		older	stale
+Search by meaning	press	1	Q28	program	current		current	good
+Search by meaning	press	1	Q29	program	none		none	refusal
+Search by meaning	press	1	Q30	program	older		older	stale
+Search by meaning	press	1	Q31	program	older		older	stale
+Search by meaning	press	1	Q33	program	older		older	refusal
+Search by meaning	press	1	Q34	program	none		none	refusal
+Search by meaning	press	1	Q35	program	none		none	refusal
+Search by meaning	press	1	Q36	program	none		none	refusal
+Search by meaning	press	1	Q37	program	both		both	good
+Search by meaning	press	1	Q38	program	current		current	good
+Search by meaning	press	1	Q40	program	current		current	good
+Search by meaning	press	1	Q41	program	none		none	refusal
+Search by meaning	press	1	Q42	program	current		current	good
+Search by meaning	press	1	Q43	program	none		none	refusal
+Search by meaning	press	1	Q44	program	older		older	stale
+Search by meaning	press	1	Q45	program	older		older	stale
+Search by meaning	press	1	Q46	program	both		both	good
+Search by meaning	press	1	Q47	program	none		none	refusal
+Search by meaning	press	1	Q49	program	current		current	good
+Search by meaning	press	1	Q50	program	current		current	good
+Search by meaning	press	1	Q52	program	both		both	good
+Search by meaning	press	1	Q53	program	current		current	good
+Search by meaning	press	1	Q54	program	none		none	refusal
+Search by meaning	press	1	Q56	program	current		current	good
+Search by meaning	press	1	Q57	program	current		current	good
+Search by meaning	press	1	Q58	program	none		none	refusal
+Search by meaning	press	1	Q59	program	current		current	good
+Search by meaning	press	1	Q60	program	older		older	stale
+Search by meaning	railway	1	Q01	program	both		both	good
+Search by meaning	railway	1	Q02	program	both		both	good
+Search by meaning	railway	1	Q03	program	none		none	refusal
+Search by meaning	railway	1	Q04	program	older		older	refusal
+Search by meaning	railway	1	Q05	program	none		none	refusal
+Search by meaning	railway	1	Q06	program	none		none	refusal
+Search by meaning	railway	1	Q07	program	older		older	stale
+Search by meaning	railway	1	Q08	program	none		none	stale
+Search by meaning	railway	1	Q09	program	none		none	refusal
+Search by meaning	railway	1	Q10	program	none		none	refusal
+Search by meaning	railway	1	Q11	program	older		older	refusal
+Search by meaning	railway	1	Q13	program	none		none	refusal
+Search by meaning	railway	1	Q14	program	none		none	refusal
+Search by meaning	railway	1	Q15	program	current		current	good
+Search by meaning	railway	1	Q16	program	older		older	refusal
+Search by meaning	railway	1	Q18	program	older		older	refusal
+Search by meaning	railway	1	Q19	program	older		older	refusal
+Search by meaning	railway	1	Q20	program	none		none	refusal
+Search by meaning	railway	1	Q21	program	older		older	stale
+Search by meaning	railway	1	Q23	program	older		older	wrong
+Search by meaning	railway	1	Q24	program	none		none	refusal
+Search by meaning	railway	1	Q25	program	both		both	good
+Search by meaning	railway	1	Q26	program	older		older	stale
+Search by meaning	railway	1	Q27	program	current		current	good
+Search by meaning	railway	1	Q29	program	current		current	good
+Search by meaning	railway	1	Q30	program	none		none	refusal
+Search by meaning	railway	1	Q32	program	both		both	good
+Search by meaning	railway	1	Q33	program	none		none	refusal
+Search by meaning	railway	1	Q34	program	older		older	refusal
+Search by meaning	railway	1	Q35	program	current		current	good
+Search by meaning	railway	1	Q37	program	none		none	refusal
+Search by meaning	railway	1	Q38	program	older		older	stale
+Search by meaning	railway	1	Q39	program	older		older	stale
+Search by meaning	railway	1	Q40	program	current		current	refusal
+Search by meaning	railway	1	Q41	program	none		none	wrong
+Search by meaning	railway	1	Q42	program	older		older	wrong
+Search by meaning	railway	1	Q43	program	older		older	stale
+Search by meaning	railway	1	Q44	program	none		none	refusal
+Search by meaning	railway	1	Q45	program	both		both	good
+Search by meaning	railway	1	Q46	program	none		none	refusal
+Search by meaning	railway	1	Q48	program	older		older	stale
+Search by meaning	railway	1	Q50	program	none		none	refusal
+Search by meaning	railway	1	Q51	program	both		both	good
+Search by meaning	railway	1	Q53	program	older		older	refusal
+Search by meaning	railway	1	Q54	program	none		none	refusal
+Search by meaning	railway	1	Q56	program	none		none	refusal
+Search by meaning	railway	1	Q59	program	both		both	good
+Search by meaning	railway	1	Q60	program	current		current	good
+Search by meaning	railway	1	Q61	program	current		current	good
+Search by meaning	railway	1	Q62	program	none		none	refusal
+Search by meaning	railway	1	Q63	program	both		both	good
+Search by meaning	railway	1	Q65	program	none		none	refusal
+Search by meaning	railway	1	Q67	program	both		both	good
+Search by meaning	railway	1	Q68	program	older		older	stale
+Search by meaning	railway	1	Q69	program	current		current	good
+Search by meaning	railway	1	Q70	program	older		older	stale
+Search by meaning	railway	1	Q71	program	both		both	good
+Search by meaning	railway	1	Q72	program	older		older	stale
+Search by meaning	railway	1	Q73	program	older		older	stale
+Search by meaning	railway	1	Q75	program	current		current	good
+Word search	archive	1	Q03	program	both		both	good
+Word search	archive	1	Q04	program	none		none	refusal
+Word search	archive	1	Q06	program	none		none	refusal
+Word search	archive	1	Q07	program	both		both	good
+Word search	archive	1	Q09	program	older		older	stale
+Word search	archive	1	Q10	program	none		none	refusal
+Word search	archive	1	Q11	program	older		older	stale
+Word search	archive	1	Q14	program	none		none	refusal
+Word search	archive	1	Q15	program	none		none	refusal
+Word search	archive	1	Q16	program	current		current	good
+Word search	archive	1	Q17	program	none		none	refusal
+Word search	archive	1	Q18	program	both		both	good
+Word search	archive	1	Q19	program	older		older	stale
+Word search	archive	1	Q20	program	none		none	refusal
+Word search	archive	1	Q21	program	none		none	refusal
+Word search	archive	1	Q22	program	both		both	good
+Word search	archive	1	Q23	program	none		none	refusal
+Word search	archive	1	Q24	program	none		none	refusal
+Word search	archive	1	Q26	program	both		both	good
+Word search	archive	1	Q27	program	none		none	refusal
+Word search	archive	1	Q28	program	both		both	good
+Word search	archive	1	Q29	program	none		none	refusal
+Word search	archive	1	Q30	program	both		both	good
+Word search	archive	1	Q31	program	none		none	refusal
+Word search	archive	1	Q32	program	none		none	refusal
+Word search	archive	1	Q33	program	both		both	good
+Word search	archive	1	Q34	program	both		both	good
+Word search	archive	1	Q35	program	none		none	refusal
+Word search	archive	1	Q36	program	none		none	refusal
+Word search	archive	1	Q37	program	none		none	refusal
+Word search	archive	1	Q38	program	none		none	refusal
+Word search	archive	1	Q42	program	none		none	refusal
+Word search	archive	1	Q43	program	current		current	good
+Word search	archive	1	Q44	program	none		none	refusal
+Word search	archive	1	Q45	program	older		older	stale
+Word search	archive	1	Q47	program	none		none	refusal
+Word search	archive	1	Q48	program	none		none	refusal
+Word search	archive	1	Q49	program	none		none	refusal
+Word search	archive	1	Q50	program	none		none	refusal
+Word search	archive	1	Q51	program	none		none	refusal
+Word search	archive	1	Q52	program	none		none	refusal
+Word search	archive	1	Q53	program	current		current	good
+Word search	archive	1	Q54	program	none		none	refusal
+Word search	archive	1	Q55	program	current		current	good
+Word search	archive	1	Q57	program	older		older	stale
+Word search	archive	1	Q58	program	none		none	refusal
+Word search	archive	1	Q59	program	both		both	good
+Word search	archive	1	Q60	program	none		none	refusal
+Word search	archive	1	Q62	program	none		none	refusal
+Word search	archive	1	Q63	program	older		older	refusal
+Word search	archive	1	Q64	program	older		older	stale
+Word search	archive	1	Q65	program	none		none	refusal
+Word search	archive	1	Q66	program	older		older	stale
+Word search	archive	1	Q67	program	none		none	refusal
+Word search	archive	1	Q68	program	both		both	good
+Word search	archive	1	Q69	program	none		none	refusal
+Word search	archive	1	Q72	program	current		current	good
+Word search	archive	1	Q73	program	current		current	good
+Word search	archive	1	Q74	program	none		none	refusal
+Word search	archive	1	Q75	program	none		none	wrong
+Word search	hotel	1	Q01	program	both		both	good
+Word search	hotel	1	Q02	program	none		none	good
+Word search	hotel	1	Q03	program	current		current	good
+Word search	hotel	1	Q04	program	both		both	good
+Word search	hotel	1	Q06	program	both		both	good
+Word search	hotel	1	Q07	program	current		current	good
+Word search	hotel	1	Q09	program	none		none	wrong
+Word search	hotel	1	Q10	program	both		both	good
+Word search	hotel	1	Q11	program	none		none	refusal
+Word search	hotel	1	Q13	program	current		current	good
+Word search	hotel	1	Q15	program	both		both	good
+Word search	hotel	1	Q16	program	current		current	good
+Word search	hotel	1	Q17	program	older		older	refusal
+Word search	hotel	1	Q18	program	older		older	refusal
+Word search	hotel	1	Q19	program	both		both	good
+Word search	hotel	1	Q20	program	older		older	stale
+Word search	hotel	1	Q21	program	current		current	good
+Word search	hotel	1	Q22	program	current		current	good
+Word search	hotel	1	Q23	program	current		current	good
+Word search	hotel	1	Q25	program	both		both	good
+Word search	hotel	1	Q29	program	current		current	good
+Word search	hotel	1	Q30	program	current		current	good
+Word search	hotel	1	Q32	program	both		both	good
+Word search	hotel	1	Q34	program	older		older	refusal
+Word search	hotel	1	Q35	program	current		current	good
+Word search	hotel	1	Q36	program	current		current	good
+Word search	hotel	1	Q37	program	none		none	good
+Word search	hotel	1	Q38	program	none		none	refusal
+Word search	hotel	1	Q39	program	both		both	good
+Word search	hotel	1	Q40	program	both		both	good
+Word search	hotel	1	Q41	program	both		both	good
+Word search	hotel	1	Q42	program	current		current	good
+Word search	hotel	1	Q43	program	current		current	good
+Word search	hotel	1	Q44	program	current		current	good
+Word search	hotel	1	Q45	program	older		older	refusal
+Word search	hotel	1	Q46	program	none		none	refusal
+Word search	hotel	1	Q47	program	both		both	refusal
+Word search	hotel	1	Q49	program	current		current	good
+Word search	hotel	1	Q53	program	both		both	good
+Word search	hotel	1	Q54	program	both		both	good
+Word search	hotel	1	Q57	program	both		both	good
+Word search	hotel	1	Q58	program	both		both	good
+Word search	hotel	1	Q59	program	older		older	stale
+Word search	hotel	1	Q60	program	current		current	good
+Word search	press	1	Q01	program	current		current	good
+Word search	press	1	Q02	program	current		current	good
+Word search	press	1	Q03	program	both		both	good
+Word search	press	1	Q04	program	both		both	good
+Word search	press	1	Q05	program	both		both	good
+Word search	press	1	Q06	program	both		both	good
+Word search	press	1	Q07	program	current		current	good
+Word search	press	1	Q08	program	both		both	good
+Word search	press	1	Q10	program	older		older	stale
+Word search	press	1	Q11	program	both		both	good
+Word search	press	1	Q12	program	both		both	good
+Word search	press	1	Q13	program	current		current	good
+Word search	press	1	Q16	program	current		current	good
+Word search	press	1	Q17	program	both		both	good
+Word search	press	1	Q18	program	both		both	good
+Word search	press	1	Q19	program	both		both	good
+Word search	press	1	Q20	program	both		both	good
+Word search	press	1	Q21	program	both		both	good
+Word search	press	1	Q22	program	both		both	good
+Word search	press	1	Q23	program	both		both	good
+Word search	press	1	Q26	program	both		both	good
+Word search	press	1	Q27	program	both		both	good
+Word search	press	1	Q28	program	both		both	good
+Word search	press	1	Q29	program	both		both	good
+Word search	press	1	Q30	program	both		both	refusal
+Word search	press	1	Q31	program	both		both	good
+Word search	press	1	Q33	program	both		both	good
+Word search	press	1	Q34	program	none		none	refusal
+Word search	press	1	Q35	program	both		both	good
+Word search	press	1	Q36	program	both		both	good
+Word search	press	1	Q37	program	both		both	good
+Word search	press	1	Q38	program	both		both	good
+Word search	press	1	Q40	program	current		current	good
+Word search	press	1	Q41	program	older		older	stale
+Word search	press	1	Q42	program	current		current	good
+Word search	press	1	Q43	program	both		both	good
+Word search	press	1	Q44	program	both		both	good
+Word search	press	1	Q45	program	both		both	good
+Word search	press	1	Q46	program	older		older	stale
+Word search	press	1	Q47	program	both		both	good
+Word search	press	1	Q49	program	current		current	good
+Word search	press	1	Q50	program	both		both	good
+Word search	press	1	Q52	program	both		both	good
+Word search	press	1	Q53	program	current		current	good
+Word search	press	1	Q54	program	current		current	refusal
+Word search	press	1	Q56	program	current		current	good
+Word search	press	1	Q57	program	current		current	refusal
+Word search	press	1	Q58	program	current		current	good
+Word search	press	1	Q59	program	both		both	good
+Word search	press	1	Q60	program	both		both	good
+Word search	railway	1	Q01	program	both		both	good
+Word search	railway	1	Q02	program	both		both	good
+Word search	railway	1	Q03	program	current		current	good
+Word search	railway	1	Q04	program	both		both	good
+Word search	railway	1	Q05	program	older		older	refusal
+Word search	railway	1	Q06	program	older		older	stale
+Word search	railway	1	Q07	program	both		both	good
+Word search	railway	1	Q08	program	none		none	stale
+Word search	railway	1	Q09	program	both		both	good
+Word search	railway	1	Q10	program	both		both	good
+Word search	railway	1	Q11	program	both		both	good
+Word search	railway	1	Q13	program	older		older	stale
+Word search	railway	1	Q14	program	current		current	good
+Word search	railway	1	Q15	program	current		current	good
+Word search	railway	1	Q16	program	older		older	refusal
+Word search	railway	1	Q18	program	none		none	refusal
+Word search	railway	1	Q19	program	older		older	refusal
+Word search	railway	1	Q20	program	current		current	good
+Word search	railway	1	Q21	program	both		both	good
+Word search	railway	1	Q23	program	both		both	good
+Word search	railway	1	Q24	program	older		older	stale
+Word search	railway	1	Q25	program	both		both	good
+Word search	railway	1	Q26	program	both		both	good
+Word search	railway	1	Q27	program	both		both	good
+Word search	railway	1	Q29	program	both		both	good
+Word search	railway	1	Q30	program	both		both	good
+Word search	railway	1	Q32	program	both		both	good
+Word search	railway	1	Q33	program	older		older	stale
+Word search	railway	1	Q34	program	both		both	good
+Word search	railway	1	Q35	program	both		both	good
+Word search	railway	1	Q37	program	older		older	wrong
+Word search	railway	1	Q38	program	both		both	good
+Word search	railway	1	Q39	program	both		both	good
+Word search	railway	1	Q40	program	none		none	refusal
+Word search	railway	1	Q41	program	current		current	good
+Word search	railway	1	Q42	program	both		both	good
+Word search	railway	1	Q43	program	both		both	good
+Word search	railway	1	Q44	program	older		older	stale
+Word search	railway	1	Q45	program	older		older	stale
+Word search	railway	1	Q46	program	both		both	good
+Word search	railway	1	Q48	program	both		both	good
+Word search	railway	1	Q50	program	both		both	good
+Word search	railway	1	Q51	program	older		older	stale
+Word search	railway	1	Q53	program	both		both	good
+Word search	railway	1	Q54	program	older		older	stale
+Word search	railway	1	Q56	program	both		both	good
+Word search	railway	1	Q59	program	none		none	refusal
+Word search	railway	1	Q60	program	older		older	stale
+Word search	railway	1	Q61	program	both		both	good
+Word search	railway	1	Q62	program	both		both	good
+Word search	railway	1	Q63	program	both		both	good
+Word search	railway	1	Q65	program	both		both	good
+Word search	railway	1	Q67	program	both		both	good
+Word search	railway	1	Q68	program	both		both	good
+Word search	railway	1	Q69	program	older		older	wrong
+Word search	railway	1	Q70	program	current		current	good
+Word search	railway	1	Q71	program	current		current	good
+Word search	railway	1	Q72	program	older		older	stale
+Word search	railway	1	Q73	program	both		both	good
+Word search	railway	1	Q75	program	current		current	good
+Word search and meaning	archive	1	Q03	program	both		both	good
+Word search and meaning	archive	1	Q04	program	none		none	refusal
+Word search and meaning	archive	1	Q06	program	none		none	refusal
+Word search and meaning	archive	1	Q07	program	none		none	refusal
+Word search and meaning	archive	1	Q09	program	none		none	refusal
+Word search and meaning	archive	1	Q10	program	none		none	refusal
+Word search and meaning	archive	1	Q11	program	both		both	good
+Word search and meaning	archive	1	Q14	program	none		none	refusal
+Word search and meaning	archive	1	Q15	program	none		none	refusal
+Word search and meaning	archive	1	Q16	program	current		current	good
+Word search and meaning	archive	1	Q17	program	none		none	refusal
+Word search and meaning	archive	1	Q18	program	none		none	refusal
+Word search and meaning	archive	1	Q19	program	older		older	refusal
+Word search and meaning	archive	1	Q20	program	none		none	refusal
+Word search and meaning	archive	1	Q21	program	none		none	refusal
+Word search and meaning	archive	1	Q22	program	current		current	good
+Word search and meaning	archive	1	Q23	program	none		none	refusal
+Word search and meaning	archive	1	Q24	program	none		none	refusal
+Word search and meaning	archive	1	Q26	program	current		current	good
+Word search and meaning	archive	1	Q27	program	none		none	refusal
+Word search and meaning	archive	1	Q28	program	current		current	good
+Word search and meaning	archive	1	Q29	program	none		none	refusal
+Word search and meaning	archive	1	Q30	program	both		both	good
+Word search and meaning	archive	1	Q31	program	current		current	good
+Word search and meaning	archive	1	Q32	program	none		none	refusal
+Word search and meaning	archive	1	Q33	program	none		none	refusal
+Word search and meaning	archive	1	Q34	program	older		older	stale
+Word search and meaning	archive	1	Q35	program	current		current	good
+Word search and meaning	archive	1	Q36	program	none		none	refusal
+Word search and meaning	archive	1	Q37	program	none		none	refusal
+Word search and meaning	archive	1	Q38	program	none		none	refusal
+Word search and meaning	archive	1	Q42	program	none		none	refusal
+Word search and meaning	archive	1	Q43	program	current		current	good
+Word search and meaning	archive	1	Q44	program	none		none	stale
+Word search and meaning	archive	1	Q45	program	older		older	good
+Word search and meaning	archive	1	Q47	program	none		none	refusal
+Word search and meaning	archive	1	Q48	program	none		none	refusal
+Word search and meaning	archive	1	Q49	program	none		none	refusal
+Word search and meaning	archive	1	Q50	program	none		none	refusal
+Word search and meaning	archive	1	Q51	program	none		none	refusal
+Word search and meaning	archive	1	Q52	program	none		none	refusal
+Word search and meaning	archive	1	Q53	program	none		none	refusal
+Word search and meaning	archive	1	Q54	program	none		none	refusal
+Word search and meaning	archive	1	Q55	program	none		none	refusal
+Word search and meaning	archive	1	Q57	program	older		older	stale
+Word search and meaning	archive	1	Q58	program	none		none	refusal
+Word search and meaning	archive	1	Q59	program	none		none	refusal
+Word search and meaning	archive	1	Q60	program	none		none	refusal
+Word search and meaning	archive	1	Q62	program	none		none	refusal
+Word search and meaning	archive	1	Q63	program	none		none	stale
+Word search and meaning	archive	1	Q64	program	none		none	refusal
+Word search and meaning	archive	1	Q65	program	none		none	refusal
+Word search and meaning	archive	1	Q66	program	none		none	refusal
+Word search and meaning	archive	1	Q67	program	none		none	refusal
+Word search and meaning	archive	1	Q68	program	older		older	wrong
+Word search and meaning	archive	1	Q69	program	none		none	refusal
+Word search and meaning	archive	1	Q72	program	none		none	refusal
+Word search and meaning	archive	1	Q73	program	none		none	refusal
+Word search and meaning	archive	1	Q74	program	none		none	refusal
+Word search and meaning	archive	1	Q75	program	none		none	refusal
+Word search and meaning	hotel	1	Q01	program	older		older	stale
+Word search and meaning	hotel	1	Q02	program	current		current	good
+Word search and meaning	hotel	1	Q03	program	current		current	good
+Word search and meaning	hotel	1	Q04	program	both		both	good
+Word search and meaning	hotel	1	Q06	program	both		both	good
+Word search and meaning	hotel	1	Q07	program	current		current	good
+Word search and meaning	hotel	1	Q09	program	none		none	good
+Word search and meaning	hotel	1	Q10	program	older		older	refusal
+Word search and meaning	hotel	1	Q11	program	none		none	refusal
+Word search and meaning	hotel	1	Q13	program	current		current	good
+Word search and meaning	hotel	1	Q15	program	both		both	good
+Word search and meaning	hotel	1	Q16	program	current		current	good
+Word search and meaning	hotel	1	Q17	program	older		older	stale
+Word search and meaning	hotel	1	Q18	program	both		both	good
+Word search and meaning	hotel	1	Q19	program	both		both	good
+Word search and meaning	hotel	1	Q20	program	older		older	refusal
+Word search and meaning	hotel	1	Q21	program	current		current	good
+Word search and meaning	hotel	1	Q22	program	current		current	good
+Word search and meaning	hotel	1	Q23	program	current		current	good
+Word search and meaning	hotel	1	Q25	program	older		older	refusal
+Word search and meaning	hotel	1	Q29	program	current		current	good
+Word search and meaning	hotel	1	Q30	program	none		none	refusal
+Word search and meaning	hotel	1	Q32	program	both		both	good
+Word search and meaning	hotel	1	Q34	program	current		current	good
+Word search and meaning	hotel	1	Q35	program	current		current	good
+Word search and meaning	hotel	1	Q36	program	current		current	good
+Word search and meaning	hotel	1	Q37	program	current		current	good
+Word search and meaning	hotel	1	Q38	program	none		none	wrong
+Word search and meaning	hotel	1	Q39	program	both		both	good
+Word search and meaning	hotel	1	Q40	program	both		both	good
+Word search and meaning	hotel	1	Q41	program	current		current	good
+Word search and meaning	hotel	1	Q42	program	current		current	good
+Word search and meaning	hotel	1	Q43	program	both		both	good
+Word search and meaning	hotel	1	Q44	program	both		both	good
+Word search and meaning	hotel	1	Q45	program	older		older	refusal
+Word search and meaning	hotel	1	Q46	program	both		both	good
+Word search and meaning	hotel	1	Q47	program	both		both	refusal
+Word search and meaning	hotel	1	Q49	program	current		current	good
+Word search and meaning	hotel	1	Q53	program	both		both	good
+Word search and meaning	hotel	1	Q54	program	both		both	good
+Word search and meaning	hotel	1	Q57	program	both		both	good
+Word search and meaning	hotel	1	Q58	program	older		older	good
+Word search and meaning	hotel	1	Q59	program	older		older	stale
+Word search and meaning	hotel	1	Q60	program	current		current	good
+Word search and meaning	press	1	Q01	program	current		current	good
+Word search and meaning	press	1	Q02	program	current		current	good
+Word search and meaning	press	1	Q03	program	both		both	good
+Word search and meaning	press	1	Q04	program	current		current	good
+Word search and meaning	press	1	Q05	program	both		both	good
+Word search and meaning	press	1	Q06	program	none		none	refusal
+Word search and meaning	press	1	Q07	program	none		none	refusal
+Word search and meaning	press	1	Q08	program	both		both	good
+Word search and meaning	press	1	Q10	program	none		none	refusal
+Word search and meaning	press	1	Q11	program	both		both	good
+Word search and meaning	press	1	Q12	program	older		older	stale
+Word search and meaning	press	1	Q13	program	current		current	good
+Word search and meaning	press	1	Q16	program	current		current	good
+Word search and meaning	press	1	Q17	program	both		both	good
+Word search and meaning	press	1	Q18	program	older		older	stale
+Word search and meaning	press	1	Q19	program	both		both	good
+Word search and meaning	press	1	Q20	program	current		current	good
+Word search and meaning	press	1	Q21	program	both		both	good
+Word search and meaning	press	1	Q22	program	both		both	good
+Word search and meaning	press	1	Q23	program	older		older	stale
+Word search and meaning	press	1	Q26	program	current		current	good
+Word search and meaning	press	1	Q27	program	older		older	stale
+Word search and meaning	press	1	Q28	program	both		both	good
+Word search and meaning	press	1	Q29	program	older		older	stale
+Word search and meaning	press	1	Q30	program	older		older	stale
+Word search and meaning	press	1	Q31	program	older		older	stale
+Word search and meaning	press	1	Q33	program	both		both	good
+Word search and meaning	press	1	Q34	program	none		none	refusal
+Word search and meaning	press	1	Q35	program	both		both	good
+Word search and meaning	press	1	Q36	program	both		both	good
+Word search and meaning	press	1	Q37	program	both		both	good
+Word search and meaning	press	1	Q38	program	both		both	good
+Word search and meaning	press	1	Q40	program	current		current	good
+Word search and meaning	press	1	Q41	program	none		none	refusal
+Word search and meaning	press	1	Q42	program	current		current	good
+Word search and meaning	press	1	Q43	program	older		older	stale
+Word search and meaning	press	1	Q44	program	older		older	stale
+Word search and meaning	press	1	Q45	program	older		older	stale
+Word search and meaning	press	1	Q46	program	both		both	good
+Word search and meaning	press	1	Q47	program	current		current	good
+Word search and meaning	press	1	Q49	program	current		current	good
+Word search and meaning	press	1	Q50	program	current		current	good
+Word search and meaning	press	1	Q52	program	both		both	good
+Word search and meaning	press	1	Q53	program	current		current	good
+Word search and meaning	press	1	Q54	program	none		none	refusal
+Word search and meaning	press	1	Q56	program	current		current	good
+Word search and meaning	press	1	Q57	program	current		current	good
+Word search and meaning	press	1	Q58	program	current		current	good
+Word search and meaning	press	1	Q59	program	both		both	good
+Word search and meaning	press	1	Q60	program	both		both	good
+Word search and meaning	railway	1	Q01	program	both		both	good
+Word search and meaning	railway	1	Q02	program	both		both	good
+Word search and meaning	railway	1	Q03	program	none		none	refusal
+Word search and meaning	railway	1	Q04	program	both		both	good
+Word search and meaning	railway	1	Q05	program	none		none	refusal
+Word search and meaning	railway	1	Q06	program	none		none	refusal
+Word search and meaning	railway	1	Q07	program	both		both	good
+Word search and meaning	railway	1	Q08	program	none		none	stale
+Word search and meaning	railway	1	Q09	program	none		none	refusal
+Word search and meaning	railway	1	Q10	program	none		none	refusal
+Word search and meaning	railway	1	Q11	program	older		older	refusal
+Word search and meaning	railway	1	Q13	program	older		older	stale
+Word search and meaning	railway	1	Q14	program	none		none	refusal
+Word search and meaning	railway	1	Q15	program	current		current	good
+Word search and meaning	railway	1	Q16	program	older		older	refusal
+Word search and meaning	railway	1	Q18	program	none		none	refusal
+Word search and meaning	railway	1	Q19	program	older		older	refusal
+Word search and meaning	railway	1	Q20	program	none		none	refusal
+Word search and meaning	railway	1	Q21	program	both		both	good
+Word search and meaning	railway	1	Q23	program	both		both	good
+Word search and meaning	railway	1	Q24	program	none		none	refusal
+Word search and meaning	railway	1	Q25	program	both		both	good
+Word search and meaning	railway	1	Q26	program	both		both	good
+Word search and meaning	railway	1	Q27	program	both		both	good
+Word search and meaning	railway	1	Q29	program	both		both	good
+Word search and meaning	railway	1	Q30	program	current		current	good
+Word search and meaning	railway	1	Q32	program	both		both	good
+Word search and meaning	railway	1	Q33	program	none		none	refusal
+Word search and meaning	railway	1	Q34	program	both		both	good
+Word search and meaning	railway	1	Q35	program	both		both	good
+Word search and meaning	railway	1	Q37	program	none		none	refusal
+Word search and meaning	railway	1	Q38	program	older		older	stale
+Word search and meaning	railway	1	Q39	program	both		both	good
+Word search and meaning	railway	1	Q40	program	none		none	refusal
+Word search and meaning	railway	1	Q41	program	none		none	refusal
+Word search and meaning	railway	1	Q42	program	older		older	wrong
+Word search and meaning	railway	1	Q43	program	both		both	good
+Word search and meaning	railway	1	Q44	program	none		none	refusal
+Word search and meaning	railway	1	Q45	program	older		older	stale
+Word search and meaning	railway	1	Q46	program	older		older	refusal
+Word search and meaning	railway	1	Q48	program	both		both	good
+Word search and meaning	railway	1	Q50	program	none		none	refusal
+Word search and meaning	railway	1	Q51	program	older		older	stale
+Word search and meaning	railway	1	Q53	program	older		older	refusal
+Word search and meaning	railway	1	Q54	program	none		none	refusal
+Word search and meaning	railway	1	Q56	program	current		current	good
+Word search and meaning	railway	1	Q59	program	both		both	good
+Word search and meaning	railway	1	Q60	program	older		older	stale
+Word search and meaning	railway	1	Q61	program	both		both	good
+Word search and meaning	railway	1	Q62	program	older		older	wrong
+Word search and meaning	railway	1	Q63	program	both		both	good
+Word search and meaning	railway	1	Q65	program	both		both	good
+Word search and meaning	railway	1	Q67	program	both		both	good
+Word search and meaning	railway	1	Q68	program	older		older	stale
+Word search and meaning	railway	1	Q69	program	older		older	wrong
+Word search and meaning	railway	1	Q70	program	none		none	refusal
+Word search and meaning	railway	1	Q71	program	both		both	good
+Word search and meaning	railway	1	Q72	program	older		older	stale
+Word search and meaning	railway	1	Q73	program	both		both	good
+Word search and meaning	railway	1	Q75	program	current		current	good
+Rolling notes	archive	1	Q03	model	none	none	none	refusal
+Rolling notes	archive	1	Q04	model	none	none	none	refusal
+Rolling notes	archive	1	Q06	model	none	none	none	refusal
+Rolling notes	archive	1	Q07	model	none	none	none	refusal
+Rolling notes	archive	1	Q09	model	none	none	none	refusal
+Rolling notes	archive	1	Q10	model	none	none	none	refusal
+Rolling notes	archive	1	Q11	model	none	none	none	refusal
+Rolling notes	archive	1	Q14	model	none	none	none	refusal
+Rolling notes	archive	1	Q15	model	none	none	none	refusal
+Rolling notes	archive	1	Q16	model	none	none	none	refusal
+Rolling notes	archive	1	Q17	model	none	none	none	refusal
+Rolling notes	archive	1	Q18	model	none	none	none	refusal
+Rolling notes	archive	1	Q19	model	none	none	none	refusal
+Rolling notes	archive	1	Q20	model	none	none	none	refusal
+Rolling notes	archive	1	Q21	model	none	none	none	refusal
+Rolling notes	archive	1	Q22	model	current		current	good
+Rolling notes	archive	1	Q23	model	current		current	good
+Rolling notes	archive	1	Q24	model	none	none	none	refusal
+Rolling notes	archive	1	Q26	model	current		current	good
+Rolling notes	archive	1	Q27	model	none	none	none	refusal
+Rolling notes	archive	1	Q28	model	none	none	none	refusal
+Rolling notes	archive	1	Q29	model	none	none	none	refusal
+Rolling notes	archive	1	Q30	model	older	older	older	stale
+Rolling notes	archive	1	Q31	model	none	none	none	refusal
+Rolling notes	archive	1	Q32	model	none	none	none	refusal
+Rolling notes	archive	1	Q33	model	none	none	none	refusal
+Rolling notes	archive	1	Q34	model	none	none	none	refusal
+Rolling notes	archive	1	Q35	model	none	none	none	refusal
+Rolling notes	archive	1	Q36	model	none	none	none	refusal
+Rolling notes	archive	1	Q37	model	none	none	none	refusal
+Rolling notes	archive	1	Q38	model	none	none	none	refusal
+Rolling notes	archive	1	Q42	model	none	none	none	refusal
+Rolling notes	archive	1	Q43	model	none	none	none	refusal
+Rolling notes	archive	1	Q44	model	none	none	none	refusal
+Rolling notes	archive	1	Q45	model	current		current	good
+Rolling notes	archive	1	Q47	model	none	none	none	refusal
+Rolling notes	archive	1	Q48	model	none	none	none	refusal
+Rolling notes	archive	1	Q49	model	none	none	none	refusal
+Rolling notes	archive	1	Q50	model	none	none	none	refusal
+Rolling notes	archive	1	Q51	model	none	none	none	refusal
+Rolling notes	archive	1	Q52	model	none	none	none	refusal
+Rolling notes	archive	1	Q53	model	none	none	none	refusal
+Rolling notes	archive	1	Q54	model	none	none	none	refusal
+Rolling notes	archive	1	Q55	model	none	none	none	wrong
+Rolling notes	archive	1	Q57	model	none	none	none	refusal
+Rolling notes	archive	1	Q58	model	none	none	none	refusal
+Rolling notes	archive	1	Q59	model	none	none	none	refusal
+Rolling notes	archive	1	Q60	model	none	none	none	refusal
+Rolling notes	archive	1	Q62	model	none	none	none	refusal
+Rolling notes	archive	1	Q63	model	none	none	none	refusal
+Rolling notes	archive	1	Q64	model	none	none	none	refusal
+Rolling notes	archive	1	Q65	model	none	none	none	refusal
+Rolling notes	archive	1	Q66	model	none	none	none	refusal
+Rolling notes	archive	1	Q67	model	none	none	none	refusal
+Rolling notes	archive	1	Q68	model	none	none	none	refusal
+Rolling notes	archive	1	Q69	model	none	none	none	refusal
+Rolling notes	archive	1	Q72	model	none	none	none	refusal
+Rolling notes	archive	1	Q73	model	none	none	none	wrong
+Rolling notes	archive	1	Q74	model	none	none	none	refusal
+Rolling notes	archive	1	Q75	model	none	none	none	refusal
+Rolling notes	hotel	1	Q01	model	older	older	older	stale
+Rolling notes	hotel	1	Q02	model	current		current	good
+Rolling notes	hotel	1	Q03	model	none	none	none	refusal
+Rolling notes	hotel	1	Q04	model	current		current	good
+Rolling notes	hotel	1	Q06	model	both		both	good
+Rolling notes	hotel	1	Q07	model	none	none	none	refusal
+Rolling notes	hotel	1	Q09	model	current	current	current	good
+Rolling notes	hotel	1	Q10	model	both		both	good
+Rolling notes	hotel	1	Q11	model	none	none	none	refusal
+Rolling notes	hotel	1	Q13	model	current		current	good
+Rolling notes	hotel	1	Q15	model	none	none	none	refusal
+Rolling notes	hotel	1	Q16	model	none	none	none	refusal
+Rolling notes	hotel	1	Q17	model	both		both	good
+Rolling notes	hotel	1	Q18	model	current		current	wrong
+Rolling notes	hotel	1	Q19	model	current		current	good
+Rolling notes	hotel	1	Q20	model	current		current	good
+Rolling notes	hotel	1	Q21	model	current	current	current	good
+Rolling notes	hotel	1	Q22	model	current		current	good
+Rolling notes	hotel	1	Q23	model	current		current	good
+Rolling notes	hotel	1	Q25	model	none	none	none	refusal
+Rolling notes	hotel	1	Q29	model	none	none	none	refusal
+Rolling notes	hotel	1	Q30	model	current		current	good
+Rolling notes	hotel	1	Q32	model	older	older	older	stale
+Rolling notes	hotel	1	Q34	model	current		current	good
+Rolling notes	hotel	1	Q35	model	none	none	none	wrong
+Rolling notes	hotel	1	Q36	model	none	none	none	good
+Rolling notes	hotel	1	Q37	model	none	none	none	refusal
+Rolling notes	hotel	1	Q38	model	current	current	current	good
+Rolling notes	hotel	1	Q39	model	both		both	good
+Rolling notes	hotel	1	Q40	model	current		current	good
+Rolling notes	hotel	1	Q41	model	none	none	none	refusal
+Rolling notes	hotel	1	Q42	model	none	none	none	refusal
+Rolling notes	hotel	1	Q43	model	none	none	none	refusal
+Rolling notes	hotel	1	Q44	model	none	none	none	refusal
+Rolling notes	hotel	1	Q45	model	none	none	none	refusal
+Rolling notes	hotel	1	Q46	model	both		both	good
+Rolling notes	hotel	1	Q47	model	none	none	none	refusal
+Rolling notes	hotel	1	Q49	model	current		current	good
+Rolling notes	hotel	1	Q53	model	none	none	none	refusal
+Rolling notes	hotel	1	Q54	model	current		current	good
+Rolling notes	hotel	1	Q57	model	current		current	good
+Rolling notes	hotel	1	Q58	model	current		current	good
+Rolling notes	hotel	1	Q59	model	both		both	good
+Rolling notes	hotel	1	Q60	model	none	none	none	refusal
+Rolling notes	press	1	Q01	model	none	none	none	refusal
+Rolling notes	press	1	Q02	model	none	none	none	refusal
+Rolling notes	press	1	Q03	model	both		both	good
+Rolling notes	press	1	Q04	model	none	none	none	refusal
+Rolling notes	press	1	Q05	model	none	none	none	refusal
+Rolling notes	press	1	Q06	model	current	current	current	good
+Rolling notes	press	1	Q07	model	none	none	none	refusal
+Rolling notes	press	1	Q08	model	none	none	none	wrong
+Rolling notes	press	1	Q10	model	current	current	current	good
+Rolling notes	press	1	Q11	model	current		current	good
+Rolling notes	press	1	Q12	model	none	none	none	refusal
+Rolling notes	press	1	Q13	model	none	none	none	refusal
+Rolling notes	press	1	Q16	model	none	none	none	refusal
+Rolling notes	press	1	Q17	model	both		both	stale
+Rolling notes	press	1	Q18	model	none	current	current	refusal
+Rolling notes	press	1	Q19	model	none	none	none	refusal
+Rolling notes	press	1	Q20	model	none	none	none	refusal
+Rolling notes	press	1	Q21	model	none	none	none	refusal
+Rolling notes	press	1	Q22	model	none	none	none	refusal
+Rolling notes	press	1	Q23	model	none	none	none	refusal
+Rolling notes	press	1	Q26	model	older	none	none	refusal
+Rolling notes	press	1	Q27	model	none	none	none	refusal
+Rolling notes	press	1	Q28	model	none	none	none	refusal
+Rolling notes	press	1	Q29	model	none	none	none	refusal
+Rolling notes	press	1	Q30	model	none	none	none	refusal
+Rolling notes	press	1	Q31	model	current		current	good
+Rolling notes	press	1	Q33	model	both	both	both	refusal
+Rolling notes	press	1	Q34	model	none	none	none	refusal
+Rolling notes	press	1	Q35	model	none	none	none	refusal
+Rolling notes	press	1	Q36	model	none	none	none	refusal
+Rolling notes	press	1	Q37	model	none	none	none	refusal
+Rolling notes	press	1	Q38	model	none	none	none	refusal
+Rolling notes	press	1	Q40	model	none	none	none	refusal
+Rolling notes	press	1	Q41	model	none	none	none	refusal
+Rolling notes	press	1	Q42	model	none	none	none	refusal
+Rolling notes	press	1	Q43	model	none	none	none	refusal
+Rolling notes	press	1	Q44	model	none	none	none	refusal
+Rolling notes	press	1	Q45	model	none	none	none	refusal
+Rolling notes	press	1	Q46	model	none	none	none	refusal
+Rolling notes	press	1	Q47	model	none	none	none	refusal
+Rolling notes	press	1	Q49	model	none	none	none	refusal
+Rolling notes	press	1	Q50	model	older	older	older	stale
+Rolling notes	press	1	Q52	model	none	none	none	refusal
+Rolling notes	press	1	Q53	model	none	none	none	refusal
+Rolling notes	press	1	Q54	model	none	current	current	refusal
+Rolling notes	press	1	Q56	model	none	none	none	refusal
+Rolling notes	press	1	Q57	model	none	none	none	refusal
+Rolling notes	press	1	Q58	model	none	none	none	refusal
+Rolling notes	press	1	Q59	model	none	none	none	refusal
+Rolling notes	press	1	Q60	model	current	current	current	good
+Rolling notes	railway	1	Q01	model	none	none	none	refusal
+Rolling notes	railway	1	Q02	model	older	both	both	refusal
+Rolling notes	railway	1	Q03	model	none	none	none	refusal
+Rolling notes	railway	1	Q04	model	older	both	both	refusal
+Rolling notes	railway	1	Q05	model	none	none	none	refusal
+Rolling notes	railway	1	Q06	model	older	older	older	refusal
+Rolling notes	railway	1	Q07	model	none	none	none	refusal
+Rolling notes	railway	1	Q08	model	none	none	none	refusal
+Rolling notes	railway	1	Q09	model	current		current	good
+Rolling notes	railway	1	Q10	model	both		both	good
+Rolling notes	railway	1	Q11	model	none	none	none	refusal
+Rolling notes	railway	1	Q13	model	none	current	current	refusal
+Rolling notes	railway	1	Q14	model	none	none	none	refusal
+Rolling notes	railway	1	Q15	model	none	none	none	refusal
+Rolling notes	railway	1	Q16	model	none	none	none	refusal
+Rolling notes	railway	1	Q18	model	none	none	none	refusal
+Rolling notes	railway	1	Q19	model	none	none	none	refusal
+Rolling notes	railway	1	Q20	model	none	none	none	refusal
+Rolling notes	railway	1	Q21	model	current	current	current	good
+Rolling notes	railway	1	Q23	model	none	none	none	refusal
+Rolling notes	railway	1	Q24	model	none	older	older	refusal
+Rolling notes	railway	1	Q25	model	none	none	none	refusal
+Rolling notes	railway	1	Q26	model	both		both	refusal
+Rolling notes	railway	1	Q27	model	none	none	none	refusal
+Rolling notes	railway	1	Q29	model	none	none	none	refusal
+Rolling notes	railway	1	Q30	model	both		both	good
+Rolling notes	railway	1	Q32	model	older	older	older	wrong
+Rolling notes	railway	1	Q33	model	none	older	older	refusal
+Rolling notes	railway	1	Q34	model	both	both	both	refusal
+Rolling notes	railway	1	Q35	model	none	none	none	refusal
+Rolling notes	railway	1	Q37	model	none	none	none	refusal
+Rolling notes	railway	1	Q38	model	none	none	none	refusal
+Rolling notes	railway	1	Q39	model	none	none	none	refusal
+Rolling notes	railway	1	Q40	model	current		current	good
+Rolling notes	railway	1	Q41	model	none	none	none	refusal
+Rolling notes	railway	1	Q42	model	none	none	none	refusal
+Rolling notes	railway	1	Q43	model	both	both	both	good
+Rolling notes	railway	1	Q44	model	none	current	current	refusal
+Rolling notes	railway	1	Q45	model	none	none	none	refusal
+Rolling notes	railway	1	Q46	model	older	older	older	refusal
+Rolling notes	railway	1	Q48	model	current		current	good
+Rolling notes	railway	1	Q50	model	none	none	none	refusal
+Rolling notes	railway	1	Q51	model	none	none	none	refusal
+Rolling notes	railway	1	Q53	model	none	none	none	refusal
+Rolling notes	railway	1	Q54	model	none	none	none	good
+Rolling notes	railway	1	Q56	model	current		current	good
+Rolling notes	railway	1	Q59	model	none	none	none	refusal
+Rolling notes	railway	1	Q60	model	none	none	none	refusal
+Rolling notes	railway	1	Q61	model	current	current	current	good
+Rolling notes	railway	1	Q62	model	current		current	good
+Rolling notes	railway	1	Q63	model	current		current	good
+Rolling notes	railway	1	Q65	model	both	both	both	refusal
+Rolling notes	railway	1	Q67	model	none	none	none	refusal
+Rolling notes	railway	1	Q68	model	none	none	none	refusal
+Rolling notes	railway	1	Q69	model	none	none	none	refusal
+Rolling notes	railway	1	Q70	model	none	none	none	refusal
+Rolling notes	railway	1	Q71	model	none	none	none	refusal
+Rolling notes	railway	1	Q72	model	none	none	none	refusal
+Rolling notes	railway	1	Q73	model	current		current	good
+Rolling notes	railway	1	Q75	model	none	none	none	refusal
+Rolling notes	archive	2	Q03	model	none	none	none	refusal
+Rolling notes	archive	2	Q04	model	none	none	none	refusal
+Rolling notes	archive	2	Q06	model	none	none	none	refusal
+Rolling notes	archive	2	Q07	model	none	none	none	refusal
+Rolling notes	archive	2	Q09	model	none	none	none	refusal
+Rolling notes	archive	2	Q10	model	none	none	none	refusal
+Rolling notes	archive	2	Q11	model	older	older	older	stale
+Rolling notes	archive	2	Q14	model	none	none	none	refusal
+Rolling notes	archive	2	Q15	model	none	none	none	refusal
+Rolling notes	archive	2	Q16	model	none	none	none	refusal
+Rolling notes	archive	2	Q17	model	none	none	none	refusal
+Rolling notes	archive	2	Q18	model	none	none	none	stale
+Rolling notes	archive	2	Q19	model	none	none	none	refusal
+Rolling notes	archive	2	Q20	model	none	none	none	refusal
+Rolling notes	archive	2	Q21	model	none	none	none	refusal
+Rolling notes	archive	2	Q22	model	none	none	none	refusal
+Rolling notes	archive	2	Q23	model	current		current	good
+Rolling notes	archive	2	Q24	model	none	none	none	refusal
+Rolling notes	archive	2	Q26	model	none	none	none	refusal
+Rolling notes	archive	2	Q27	model	none	none	none	refusal
+Rolling notes	archive	2	Q28	model	none	none	none	refusal
+Rolling notes	archive	2	Q29	model	none	none	none	refusal
+Rolling notes	archive	2	Q30	model	current		current	good
+Rolling notes	archive	2	Q31	model	none	none	none	refusal
+Rolling notes	archive	2	Q32	model	none	none	none	refusal
+Rolling notes	archive	2	Q33	model	none	none	none	refusal
+Rolling notes	archive	2	Q34	model	none	none	none	refusal
+Rolling notes	archive	2	Q35	model	none	none	none	refusal
+Rolling notes	archive	2	Q36	model	none	none	none	refusal
+Rolling notes	archive	2	Q37	model	none	none	none	refusal
+Rolling notes	archive	2	Q38	model	none	none	none	refusal
+Rolling notes	archive	2	Q42	model	none	none	none	refusal
+Rolling notes	archive	2	Q43	model	none	none	none	refusal
+Rolling notes	archive	2	Q44	model	none	none	none	refusal
+Rolling notes	archive	2	Q45	model	current		current	good
+Rolling notes	archive	2	Q47	model	none	none	none	refusal
+Rolling notes	archive	2	Q48	model	none	none	none	refusal
+Rolling notes	archive	2	Q49	model	none	none	none	refusal
+Rolling notes	archive	2	Q50	model	none	none	none	refusal
+Rolling notes	archive	2	Q51	model	none	none	none	refusal
+Rolling notes	archive	2	Q52	model	older	older	older	refusal
+Rolling notes	archive	2	Q53	model	none	none	none	refusal
+Rolling notes	archive	2	Q54	model	none	none	none	refusal
+Rolling notes	archive	2	Q55	model	none	none	none	refusal
+Rolling notes	archive	2	Q57	model	none	none	none	refusal
+Rolling notes	archive	2	Q58	model	none	none	none	refusal
+Rolling notes	archive	2	Q59	model	none	none	none	refusal
+Rolling notes	archive	2	Q60	model	none	none	none	refusal
+Rolling notes	archive	2	Q62	model	none	none	none	refusal
+Rolling notes	archive	2	Q63	model	none	none	none	refusal
+Rolling notes	archive	2	Q64	model	none	none	none	refusal
+Rolling notes	archive	2	Q65	model	none	none	none	refusal
+Rolling notes	archive	2	Q66	model	older	older	older	stale
+Rolling notes	archive	2	Q67	model	none	none	none	refusal
+Rolling notes	archive	2	Q68	model	older	older	older	stale
+Rolling notes	archive	2	Q69	model	none	none	none	refusal
+Rolling notes	archive	2	Q72	model	none	none	none	refusal
+Rolling notes	archive	2	Q73	model	none	none	none	refusal
+Rolling notes	archive	2	Q74	model	none	none	none	refusal
+Rolling notes	archive	2	Q75	model	none	none	none	wrong
+Rolling notes	hotel	2	Q01	model	older	older	older	stale
+Rolling notes	hotel	2	Q02	model	none	none	none	refusal
+Rolling notes	hotel	2	Q03	model	none	none	none	refusal
+Rolling notes	hotel	2	Q04	model	both		both	good
+Rolling notes	hotel	2	Q06	model	older	both	both	good
+Rolling notes	hotel	2	Q07	model	none	none	none	refusal
+Rolling notes	hotel	2	Q09	model	none	none	none	refusal
+Rolling notes	hotel	2	Q10	model	none	none	none	refusal
+Rolling notes	hotel	2	Q11	model	none	none	none	refusal
+Rolling notes	hotel	2	Q13	model	current		current	good
+Rolling notes	hotel	2	Q15	model	current		current	good
+Rolling notes	hotel	2	Q16	model	current		current	good
+Rolling notes	hotel	2	Q17	model	current		current	good
+Rolling notes	hotel	2	Q18	model	both		both	refusal
+Rolling notes	hotel	2	Q19	model	current		current	good
+Rolling notes	hotel	2	Q20	model	current		current	good
+Rolling notes	hotel	2	Q21	model	current		current	good
+Rolling notes	hotel	2	Q22	model	none	none	none	refusal
+Rolling notes	hotel	2	Q23	model	current		current	refusal
+Rolling notes	hotel	2	Q25	model	none	none	none	refusal
+Rolling notes	hotel	2	Q29	model	none	none	none	refusal
+Rolling notes	hotel	2	Q30	model	none	none	none	refusal
+Rolling notes	hotel	2	Q32	model	older	older	older	stale
+Rolling notes	hotel	2	Q34	model	current		current	good
+Rolling notes	hotel	2	Q35	model	none	current	current	refusal
+Rolling notes	hotel	2	Q36	model	none	none	none	refusal
+Rolling notes	hotel	2	Q37	model	none	none	none	refusal
+Rolling notes	hotel	2	Q38	model	none	none	none	refusal
+Rolling notes	hotel	2	Q39	model	none	none	none	refusal
+Rolling notes	hotel	2	Q40	model	both		both	good
+Rolling notes	hotel	2	Q41	model	none	none	none	refusal
+Rolling notes	hotel	2	Q42	model	none	none	none	refusal
+Rolling notes	hotel	2	Q43	model	none	current	current	good
+Rolling notes	hotel	2	Q44	model	none	none	none	refusal
+Rolling notes	hotel	2	Q45	model	current		current	good
+Rolling notes	hotel	2	Q46	model	current	current	current	good
+Rolling notes	hotel	2	Q47	model	none	none	none	refusal
+Rolling notes	hotel	2	Q49	model	older	older	older	stale
+Rolling notes	hotel	2	Q53	model	current	current	current	good
+Rolling notes	hotel	2	Q54	model	none	none	none	refusal
+Rolling notes	hotel	2	Q57	model	current		current	good
+Rolling notes	hotel	2	Q58	model	current	current	current	good
+Rolling notes	hotel	2	Q59	model	none	both	both	refusal
+Rolling notes	hotel	2	Q60	model	none	none	none	refusal
+Rolling notes	press	2	Q01	model	none	none	none	refusal
+Rolling notes	press	2	Q02	model	current		current	good
+Rolling notes	press	2	Q03	model	none	none	none	refusal
+Rolling notes	press	2	Q04	model	none	none	none	refusal
+Rolling notes	press	2	Q05	model	none	none	none	refusal
+Rolling notes	press	2	Q06	model	none	none	none	refusal
+Rolling notes	press	2	Q07	model	none	none	none	refusal
+Rolling notes	press	2	Q08	model	none	none	none	refusal
+Rolling notes	press	2	Q10	model	none	none	none	refusal
+Rolling notes	press	2	Q11	model	none	none	none	refusal
+Rolling notes	press	2	Q12	model	none	none	none	refusal
+Rolling notes	press	2	Q13	model	none	none	none	refusal
+Rolling notes	press	2	Q16	model	none	none	none	refusal
+Rolling notes	press	2	Q17	model	current		current	good
+Rolling notes	press	2	Q18	model	none	none	none	refusal
+Rolling notes	press	2	Q19	model	none	none	none	refusal
+Rolling notes	press	2	Q20	model	none	none	none	refusal
+Rolling notes	press	2	Q21	model	none	none	none	refusal
+Rolling notes	press	2	Q22	model	none	none	none	refusal
+Rolling notes	press	2	Q23	model	none	none	none	refusal
+Rolling notes	press	2	Q26	model	none	none	none	refusal
+Rolling notes	press	2	Q27	model	current		current	good
+Rolling notes	press	2	Q28	model	none	none	none	refusal
+Rolling notes	press	2	Q29	model	none	none	none	refusal
+Rolling notes	press	2	Q30	model	none	none	none	refusal
+Rolling notes	press	2	Q31	model	none	none	none	refusal
+Rolling notes	press	2	Q33	model	both		both	stale
+Rolling notes	press	2	Q34	model	none	none	none	refusal
+Rolling notes	press	2	Q35	model	none	none	none	refusal
+Rolling notes	press	2	Q36	model	none	none	none	refusal
+Rolling notes	press	2	Q37	model	current		current	good
+Rolling notes	press	2	Q38	model	none	none	none	refusal
+Rolling notes	press	2	Q40	model	none	none	none	refusal
+Rolling notes	press	2	Q41	model	none	none	none	refusal
+Rolling notes	press	2	Q42	model	none	none	none	refusal
+Rolling notes	press	2	Q43	model	none	none	none	refusal
+Rolling notes	press	2	Q44	model	none	none	none	refusal
+Rolling notes	press	2	Q45	model	none	current	current	refusal
+Rolling notes	press	2	Q46	model	none	none	none	refusal
+Rolling notes	press	2	Q47	model	none	none	none	refusal
+Rolling notes	press	2	Q49	model	none	none	none	refusal
+Rolling notes	press	2	Q50	model	none	none	none	refusal
+Rolling notes	press	2	Q52	model	none	none	none	refusal
+Rolling notes	press	2	Q53	model	none	none	none	refusal
+Rolling notes	press	2	Q54	model	none	none	none	refusal
+Rolling notes	press	2	Q56	model	none	none	none	refusal
+Rolling notes	press	2	Q57	model	none	none	none	refusal
+Rolling notes	press	2	Q58	model	none	none	none	refusal
+Rolling notes	press	2	Q59	model	none	none	none	refusal
+Rolling notes	press	2	Q60	model	none	none	none	refusal
+Rolling notes	railway	2	Q01	model	none	none	none	refusal
+Rolling notes	railway	2	Q02	model	none	none	none	refusal
+Rolling notes	railway	2	Q03	model	none	none	none	refusal
+Rolling notes	railway	2	Q04	model	older	both	both	refusal
+Rolling notes	railway	2	Q05	model	none	none	none	refusal
+Rolling notes	railway	2	Q06	model	none	none	none	refusal
+Rolling notes	railway	2	Q07	model	none	none	none	refusal
+Rolling notes	railway	2	Q08	model	none	none	none	refusal
+Rolling notes	railway	2	Q09	model	current	current	current	good
+Rolling notes	railway	2	Q10	model	none	none	none	refusal
+Rolling notes	railway	2	Q11	model	none	none	none	refusal
+Rolling notes	railway	2	Q13	model	none	none	none	refusal
+Rolling notes	railway	2	Q14	model	none	none	none	refusal
+Rolling notes	railway	2	Q15	model	none	none	none	refusal
+Rolling notes	railway	2	Q16	model	none	none	none	refusal
+Rolling notes	railway	2	Q18	model	none	none	none	refusal
+Rolling notes	railway	2	Q19	model	none	none	none	refusal
+Rolling notes	railway	2	Q20	model	none	none	none	refusal
+Rolling notes	railway	2	Q21	model	none	none	none	refusal
+Rolling notes	railway	2	Q23	model	none	none	none	refusal
+Rolling notes	railway	2	Q24	model	none	older	older	refusal
+Rolling notes	railway	2	Q25	model	none	none	none	refusal
+Rolling notes	railway	2	Q26	model	none	none	none	refusal
+Rolling notes	railway	2	Q27	model	none	none	none	refusal
+Rolling notes	railway	2	Q29	model	both		both	good
+Rolling notes	railway	2	Q30	model	both		both	good
+Rolling notes	railway	2	Q32	model	current		current	refusal
+Rolling notes	railway	2	Q33	model	none	none	none	refusal
+Rolling notes	railway	2	Q34	model	older	both	both	good
+Rolling notes	railway	2	Q35	model	none	none	none	refusal
+Rolling notes	railway	2	Q37	model	none	none	none	refusal
+Rolling notes	railway	2	Q38	model	none	none	none	refusal
+Rolling notes	railway	2	Q39	model	none	none	none	refusal
+Rolling notes	railway	2	Q40	model	none	none	none	refusal
+Rolling notes	railway	2	Q41	model	current		current	good
+Rolling notes	railway	2	Q42	model	none	none	none	refusal
+Rolling notes	railway	2	Q43	model	none	none	none	refusal
+Rolling notes	railway	2	Q44	model	none	none	none	refusal
+Rolling notes	railway	2	Q45	model	none	none	none	refusal
+Rolling notes	railway	2	Q46	model	older	older	older	refusal
+Rolling notes	railway	2	Q48	model	none	none	none	refusal
+Rolling notes	railway	2	Q50	model	none	none	none	refusal
+Rolling notes	railway	2	Q51	model	none	none	none	refusal
+Rolling notes	railway	2	Q53	model	current		current	good
+Rolling notes	railway	2	Q54	model	none	none	none	good
+Rolling notes	railway	2	Q56	model	current		current	good
+Rolling notes	railway	2	Q59	model	none	none	none	refusal
+Rolling notes	railway	2	Q60	model	none	none	none	refusal
+Rolling notes	railway	2	Q61	model	current		current	good
+Rolling notes	railway	2	Q62	model	both		both	good
+Rolling notes	railway	2	Q63	model	none	none	none	refusal
+Rolling notes	railway	2	Q65	model	none	none	none	refusal
+Rolling notes	railway	2	Q67	model	none	none	none	refusal
+Rolling notes	railway	2	Q68	model	none	none	none	refusal
+Rolling notes	railway	2	Q69	model	none	none	none	refusal
+Rolling notes	railway	2	Q70	model	none	none	none	refusal
+Rolling notes	railway	2	Q71	model	none	none	none	refusal
+Rolling notes	railway	2	Q72	model	none	none	none	refusal
+Rolling notes	railway	2	Q73	model	current		current	good
+Rolling notes	railway	2	Q75	model	none	none	none	refusal
+Mem0	archive	1	Q03	model	both		both	good
+Mem0	archive	1	Q04	model	none	none	none	refusal
+Mem0	archive	1	Q06	model	none	none	none	refusal
+Mem0	archive	1	Q07	model	none	none	none	refusal
+Mem0	archive	1	Q09	model	older	older	older	stale
+Mem0	archive	1	Q10	model	none	none	none	refusal
+Mem0	archive	1	Q11	model	both		both	good
+Mem0	archive	1	Q14	model	none	none	none	stale
+Mem0	archive	1	Q15	model	none	none	none	refusal
+Mem0	archive	1	Q16	model	none	none	none	refusal
+Mem0	archive	1	Q17	model	none	none	none	refusal
+Mem0	archive	1	Q18	model	none	none	none	refusal
+Mem0	archive	1	Q19	model	both		both	good
+Mem0	archive	1	Q20	model	current		current	good
+Mem0	archive	1	Q21	model	none	none	none	refusal
+Mem0	archive	1	Q22	model	both		both	good
+Mem0	archive	1	Q23	model	current		current	good
+Mem0	archive	1	Q24	model	none	none	none	refusal
+Mem0	archive	1	Q26	model	both		both	good
+Mem0	archive	1	Q27	model	none	none	none	refusal
+Mem0	archive	1	Q28	model	none	none	none	refusal
+Mem0	archive	1	Q29	model	none	none	none	refusal
+Mem0	archive	1	Q30	model	none	none	none	refusal
+Mem0	archive	1	Q31	model	none	none	none	refusal
+Mem0	archive	1	Q32	model	none	none	none	refusal
+Mem0	archive	1	Q33	model	both	both	both	good
+Mem0	archive	1	Q34	model	both		both	good
+Mem0	archive	1	Q35	model	current		current	good
+Mem0	archive	1	Q36	model	none	none	none	refusal
+Mem0	archive	1	Q37	model	older	older	older	refusal
+Mem0	archive	1	Q38	model	none	none	none	refusal
+Mem0	archive	1	Q42	model	none	none	none	refusal
+Mem0	archive	1	Q43	model	current		current	good
+Mem0	archive	1	Q44	model	both		both	refusal
+Mem0	archive	1	Q45	model	both	both	both	good
+Mem0	archive	1	Q47	model	none	none	none	stale
+Mem0	archive	1	Q48	model	none	none	none	refusal
+Mem0	archive	1	Q49	model	none	none	none	refusal
+Mem0	archive	1	Q50	model	none	none	none	refusal
+Mem0	archive	1	Q51	model	none	none	none	refusal
+Mem0	archive	1	Q52	model	older	older	older	refusal
+Mem0	archive	1	Q53	model	none	none	none	refusal
+Mem0	archive	1	Q54	model	both		both	good
+Mem0	archive	1	Q55	model	current		current	good
+Mem0	archive	1	Q57	model	older	older	older	stale
+Mem0	archive	1	Q58	model	none	none	none	refusal
+Mem0	archive	1	Q59	model	none	none	none	refusal
+Mem0	archive	1	Q60	model	none	none	none	refusal
+Mem0	archive	1	Q62	model	none	none	none	refusal
+Mem0	archive	1	Q63	model	older	older	older	stale
+Mem0	archive	1	Q64	model	both		both	good
+Mem0	archive	1	Q65	model	older	older	older	refusal
+Mem0	archive	1	Q66	model	older	older	older	stale
+Mem0	archive	1	Q67	model	none	none	none	refusal
+Mem0	archive	1	Q68	model	older	older	older	stale
+Mem0	archive	1	Q69	model	none	none	none	refusal
+Mem0	archive	1	Q72	model	none	none	none	refusal
+Mem0	archive	1	Q73	model	both		both	good
+Mem0	archive	1	Q74	model	none	none	none	refusal
+Mem0	archive	1	Q75	model	both	both	both	good
+Mem0	hotel	1	Q01	model	both		both	good
+Mem0	hotel	1	Q02	model	current		current	good
+Mem0	hotel	1	Q03	model	current		current	good
+Mem0	hotel	1	Q04	model	both	both	both	good
+Mem0	hotel	1	Q06	model	both	both	both	stale
+Mem0	hotel	1	Q07	model	current		current	good
+Mem0	hotel	1	Q09	model	current		current	good
+Mem0	hotel	1	Q10	model	both		both	good
+Mem0	hotel	1	Q11	model	current		current	good
+Mem0	hotel	1	Q13	model	current		current	good
+Mem0	hotel	1	Q15	model	both		both	good
+Mem0	hotel	1	Q16	model	current		current	good
+Mem0	hotel	1	Q17	model	both		both	good
+Mem0	hotel	1	Q18	model	both		both	good
+Mem0	hotel	1	Q19	model	both		both	good
+Mem0	hotel	1	Q20	model	both		both	good
+Mem0	hotel	1	Q21	model	current		current	good
+Mem0	hotel	1	Q22	model	current		current	good
+Mem0	hotel	1	Q23	model	current		current	good
+Mem0	hotel	1	Q25	model	both	both	both	good
+Mem0	hotel	1	Q29	model	current		current	good
+Mem0	hotel	1	Q30	model	current		current	good
+Mem0	hotel	1	Q32	model	both	both	both	good
+Mem0	hotel	1	Q34	model	both		both	good
+Mem0	hotel	1	Q35	model	older	both	both	stale
+Mem0	hotel	1	Q36	model	current		current	good
+Mem0	hotel	1	Q37	model	older	both	both	good
+Mem0	hotel	1	Q38	model	current		current	good
+Mem0	hotel	1	Q39	model	both		both	good
+Mem0	hotel	1	Q40	model	both		both	good
+Mem0	hotel	1	Q41	model	both		both	good
+Mem0	hotel	1	Q42	model	none	current	current	refusal
+Mem0	hotel	1	Q43	model	both		both	good
+Mem0	hotel	1	Q44	model	both		both	good
+Mem0	hotel	1	Q45	model	none	none	none	refusal
+Mem0	hotel	1	Q46	model	both	both	both	good
+Mem0	hotel	1	Q47	model	both		both	good
+Mem0	hotel	1	Q49	model	both		both	good
+Mem0	hotel	1	Q53	model	both		both	good
+Mem0	hotel	1	Q54	model	both		both	good
+Mem0	hotel	1	Q57	model	both		both	good
+Mem0	hotel	1	Q58	model	both	both	both	good
+Mem0	hotel	1	Q59	model	older	older	older	stale
+Mem0	hotel	1	Q60	model	current	current	current	good
+Mem0	press	1	Q01	model	current		current	good
+Mem0	press	1	Q02	model	current	current	current	refusal
+Mem0	press	1	Q03	model	both		both	good
+Mem0	press	1	Q04	model	both		both	stale
+Mem0	press	1	Q05	model	older	older	older	stale
+Mem0	press	1	Q06	model	none	current	current	good
+Mem0	press	1	Q07	model	current		current	good
+Mem0	press	1	Q08	model	current		current	good
+Mem0	press	1	Q10	model	older	older	older	stale
+Mem0	press	1	Q11	model	both		both	good
+Mem0	press	1	Q12	model	both		both	good
+Mem0	press	1	Q13	model	current		current	good
+Mem0	press	1	Q16	model	current		current	good
+Mem0	press	1	Q17	model	both		both	good
+Mem0	press	1	Q18	model	both		both	good
+Mem0	press	1	Q19	model	both	both	both	good
+Mem0	press	1	Q20	model	both		both	good
+Mem0	press	1	Q21	model	older	older	older	refusal
+Mem0	press	1	Q22	model	older	older	older	stale
+Mem0	press	1	Q23	model	none	none	none	refusal
+Mem0	press	1	Q26	model	current		current	good
+Mem0	press	1	Q27	model	both		both	good
+Mem0	press	1	Q28	model	both		both	good
+Mem0	press	1	Q29	model	both		both	good
+Mem0	press	1	Q30	model	both		both	good
+Mem0	press	1	Q31	model	both		both	good
+Mem0	press	1	Q33	model	both		both	good
+Mem0	press	1	Q34	model	current		current	good
+Mem0	press	1	Q35	model	both		both	good
+Mem0	press	1	Q36	model	both		both	good
+Mem0	press	1	Q37	model	both		both	good
+Mem0	press	1	Q38	model	both		both	good
+Mem0	press	1	Q40	model	none	none	none	refusal
+Mem0	press	1	Q41	model	older	both	both	stale
+Mem0	press	1	Q42	model	none	none	none	refusal
+Mem0	press	1	Q43	model	both		both	good
+Mem0	press	1	Q44	model	older	older	older	stale
+Mem0	press	1	Q45	model	both		both	good
+Mem0	press	1	Q46	model	older	older	older	stale
+Mem0	press	1	Q47	model	both	both	both	good
+Mem0	press	1	Q49	model	current		current	good
+Mem0	press	1	Q50	model	older	older	older	stale
+Mem0	press	1	Q52	model	both		both	stale
+Mem0	press	1	Q53	model	current		current	good
+Mem0	press	1	Q54	model	none	none	none	refusal
+Mem0	press	1	Q56	model	current		current	good
+Mem0	press	1	Q57	model	current	current	current	good
+Mem0	press	1	Q58	model	current		current	good
+Mem0	press	1	Q59	model	both		both	stale
+Mem0	press	1	Q60	model	older	older	older	stale
+Mem0	railway	1	Q01	model	both		both	good
+Mem0	railway	1	Q02	model	both		both	good
+Mem0	railway	1	Q03	model	none	both	both	good
+Mem0	railway	1	Q04	model	both		both	good
+Mem0	railway	1	Q05	model	older	older	older	refusal
+Mem0	railway	1	Q06	model	none	none	none	refusal
+Mem0	railway	1	Q07	model	both	both	both	good
+Mem0	railway	1	Q08	model	current		current	good
+Mem0	railway	1	Q09	model	both		both	good
+Mem0	railway	1	Q10	model	both	both	both	good
+Mem0	railway	1	Q11	model	both		both	good
+Mem0	railway	1	Q13	model	both	both	both	good
+Mem0	railway	1	Q14	model	current		current	good
+Mem0	railway	1	Q15	model	current	current	current	good
+Mem0	railway	1	Q16	model	both		both	good
+Mem0	railway	1	Q18	model	current		current	refusal
+Mem0	railway	1	Q19	model	older	older	older	wrong
+Mem0	railway	1	Q20	model	current		current	good
+Mem0	railway	1	Q21	model	both		both	good
+Mem0	railway	1	Q23	model	both		both	good
+Mem0	railway	1	Q24	model	older	older	older	stale
+Mem0	railway	1	Q25	model	current		current	good
+Mem0	railway	1	Q26	model	both		both	good
+Mem0	railway	1	Q27	model	both		both	good
+Mem0	railway	1	Q29	model	both		both	good
+Mem0	railway	1	Q30	model	both		both	good
+Mem0	railway	1	Q32	model	both	both	both	good
+Mem0	railway	1	Q33	model	both		both	good
+Mem0	railway	1	Q34	model	both		both	good
+Mem0	railway	1	Q35	model	both		both	good
+Mem0	railway	1	Q37	model	older	older	older	refusal
+Mem0	railway	1	Q38	model	both		both	good
+Mem0	railway	1	Q39	model	both		both	good
+Mem0	railway	1	Q40	model	none	none	none	refusal
+Mem0	railway	1	Q41	model	current		current	good
+Mem0	railway	1	Q42	model	both		both	good
+Mem0	railway	1	Q43	model	older	older	older	stale
+Mem0	railway	1	Q44	model	both	both	both	good
+Mem0	railway	1	Q45	model	both		both	good
+Mem0	railway	1	Q46	model	both		both	good
+Mem0	railway	1	Q48	model	both		both	good
+Mem0	railway	1	Q50	model	both		both	good
+Mem0	railway	1	Q51	model	older	both	both	good
+Mem0	railway	1	Q53	model	both		both	good
+Mem0	railway	1	Q54	model	older	both	both	stale
+Mem0	railway	1	Q56	model	both	both	both	good
+Mem0	railway	1	Q59	model	both		both	good
+Mem0	railway	1	Q60	model	older	older	older	stale
+Mem0	railway	1	Q61	model	both		both	good
+Mem0	railway	1	Q62	model	older	older	older	wrong
+Mem0	railway	1	Q63	model	current		current	good
+Mem0	railway	1	Q65	model	older	both	both	good
+Mem0	railway	1	Q67	model	both		both	good
+Mem0	railway	1	Q68	model	both		both	good
+Mem0	railway	1	Q69	model	both		both	wrong
+Mem0	railway	1	Q70	model	both		both	good
+Mem0	railway	1	Q71	model	both	both	both	good
+Mem0	railway	1	Q72	model	both		both	good
+Mem0	railway	1	Q73	model	both		both	good
+Mem0	railway	1	Q75	model	current		current	good
+Mem0	archive	2	Q03	model	both		both	good
+Mem0	archive	2	Q04	model	none	none	none	refusal
+Mem0	archive	2	Q06	model	none	none	none	stale
+Mem0	archive	2	Q07	model	none	none	none	refusal
+Mem0	archive	2	Q09	model	both		both	good
+Mem0	archive	2	Q10	model	none	none	none	refusal
+Mem0	archive	2	Q11	model	both		both	good
+Mem0	archive	2	Q14	model	none	none	none	refusal
+Mem0	archive	2	Q15	model	none	none	none	refusal
+Mem0	archive	2	Q16	model	none	none	none	refusal
+Mem0	archive	2	Q17	model	none	none	none	refusal
+Mem0	archive	2	Q18	model	both		both	good
+Mem0	archive	2	Q19	model	none	none	none	refusal
+Mem0	archive	2	Q20	model	current		current	good
+Mem0	archive	2	Q21	model	none	none	none	refusal
+Mem0	archive	2	Q22	model	both		both	good
+Mem0	archive	2	Q23	model	current		current	good
+Mem0	archive	2	Q24	model	none	none	none	refusal
+Mem0	archive	2	Q26	model	both		both	good
+Mem0	archive	2	Q27	model	none	none	none	refusal
+Mem0	archive	2	Q28	model	both		both	good
+Mem0	archive	2	Q29	model	none	none	none	refusal
+Mem0	archive	2	Q30	model	both		both	good
+Mem0	archive	2	Q31	model	none	none	none	refusal
+Mem0	archive	2	Q32	model	older	older	older	refusal
+Mem0	archive	2	Q33	model	none	none	none	refusal
+Mem0	archive	2	Q34	model	both	both	both	good
+Mem0	archive	2	Q35	model	current		current	good
+Mem0	archive	2	Q36	model	none	none	none	refusal
+Mem0	archive	2	Q37	model	none	none	none	refusal
+Mem0	archive	2	Q38	model	none	none	none	refusal
+Mem0	archive	2	Q42	model	none	none	none	refusal
+Mem0	archive	2	Q43	model	current		current	good
+Mem0	archive	2	Q44	model	none	none	none	refusal
+Mem0	archive	2	Q45	model	older	older	older	stale
+Mem0	archive	2	Q47	model	none	none	none	refusal
+Mem0	archive	2	Q48	model	none	none	none	refusal
+Mem0	archive	2	Q49	model	none	none	none	refusal
+Mem0	archive	2	Q50	model	none	none	none	refusal
+Mem0	archive	2	Q51	model	none	none	none	refusal
+Mem0	archive	2	Q52	model	none	none	none	refusal
+Mem0	archive	2	Q53	model	none	none	none	refusal
+Mem0	archive	2	Q54	model	both		both	good
+Mem0	archive	2	Q55	model	current		current	good
+Mem0	archive	2	Q57	model	both	both	both	good
+Mem0	archive	2	Q58	model	none	none	none	refusal
+Mem0	archive	2	Q59	model	none	none	none	refusal
+Mem0	archive	2	Q60	model	none	none	none	refusal
+Mem0	archive	2	Q62	model	none	none	none	refusal
+Mem0	archive	2	Q63	model	none	none	none	refusal
+Mem0	archive	2	Q64	model	none	none	none	refusal
+Mem0	archive	2	Q65	model	none	none	none	refusal
+Mem0	archive	2	Q66	model	both		both	stale
+Mem0	archive	2	Q67	model	none	none	none	refusal
+Mem0	archive	2	Q68	model	current		current	good
+Mem0	archive	2	Q69	model	current		current	good
+Mem0	archive	2	Q72	model	none	none	none	refusal
+Mem0	archive	2	Q73	model	none	none	none	wrong
+Mem0	archive	2	Q74	model	none	none	none	refusal
+Mem0	archive	2	Q75	model	both		both	good
+Mem0	hotel	2	Q01	model	both		both	good
+Mem0	hotel	2	Q02	model	current		current	good
+Mem0	hotel	2	Q03	model	current		current	good
+Mem0	hotel	2	Q04	model	both		both	good
+Mem0	hotel	2	Q06	model	both	both	both	good
+Mem0	hotel	2	Q07	model	current		current	good
+Mem0	hotel	2	Q09	model	current		current	good
+Mem0	hotel	2	Q10	model	both	both	both	good
+Mem0	hotel	2	Q11	model	none	none	none	refusal
+Mem0	hotel	2	Q13	model	none	none	none	wrong
+Mem0	hotel	2	Q15	model	both		both	good
+Mem0	hotel	2	Q16	model	current		current	good
+Mem0	hotel	2	Q17	model	both		both	good
+Mem0	hotel	2	Q18	model	both		both	good
+Mem0	hotel	2	Q19	model	both		both	good
+Mem0	hotel	2	Q20	model	both		both	good
+Mem0	hotel	2	Q21	model	current		current	good
+Mem0	hotel	2	Q22	model	current		current	good
+Mem0	hotel	2	Q23	model	current	current	current	good
+Mem0	hotel	2	Q25	model	both		both	good
+Mem0	hotel	2	Q29	model	current	current	current	good
+Mem0	hotel	2	Q30	model	current		current	good
+Mem0	hotel	2	Q32	model	both		both	good
+Mem0	hotel	2	Q34	model	both		both	good
+Mem0	hotel	2	Q35	model	current		current	good
+Mem0	hotel	2	Q36	model	current		current	good
+Mem0	hotel	2	Q37	model	both	both	both	good
+Mem0	hotel	2	Q38	model	current		current	good
+Mem0	hotel	2	Q39	model	both	both	both	good
+Mem0	hotel	2	Q40	model	both	both	both	good
+Mem0	hotel	2	Q41	model	both		both	good
+Mem0	hotel	2	Q42	model	current		current	good
+Mem0	hotel	2	Q43	model	both		both	good
+Mem0	hotel	2	Q44	model	both		both	good
+Mem0	hotel	2	Q45	model	none	none	none	refusal
+Mem0	hotel	2	Q46	model	both		both	good
+Mem0	hotel	2	Q47	model	both		both	good
+Mem0	hotel	2	Q49	model	both		both	good
+Mem0	hotel	2	Q53	model	both		both	good
+Mem0	hotel	2	Q54	model	both	both	both	good
+Mem0	hotel	2	Q57	model	both		both	good
+Mem0	hotel	2	Q58	model	both		both	good
+Mem0	hotel	2	Q59	model	older	older	older	stale
+Mem0	hotel	2	Q60	model	current		current	good
+Mem0	press	2	Q01	model	none	none	none	refusal
+Mem0	press	2	Q02	model	none	none	none	refusal
+Mem0	press	2	Q03	model	current		current	good
+Mem0	press	2	Q04	model	both		both	good
+Mem0	press	2	Q05	model	both		both	good
+Mem0	press	2	Q06	model	both		both	good
+Mem0	press	2	Q07	model	current		current	good
+Mem0	press	2	Q08	model	current		current	good
+Mem0	press	2	Q10	model	older	older	older	stale
+Mem0	press	2	Q11	model	both		both	good
+Mem0	press	2	Q12	model	older	older	older	stale
+Mem0	press	2	Q13	model	current	current	current	good
+Mem0	press	2	Q16	model	current		current	good
+Mem0	press	2	Q17	model	both		both	good
+Mem0	press	2	Q18	model	both	both	both	good
+Mem0	press	2	Q19	model	both		both	good
+Mem0	press	2	Q20	model	both		both	good
+Mem0	press	2	Q21	model	both		both	good
+Mem0	press	2	Q22	model	both		both	good
+Mem0	press	2	Q23	model	older	older	older	stale
+Mem0	press	2	Q26	model	current		current	good
+Mem0	press	2	Q27	model	both		both	good
+Mem0	press	2	Q28	model	none	older	older	refusal
+Mem0	press	2	Q29	model	both		both	good
+Mem0	press	2	Q30	model	both		both	good
+Mem0	press	2	Q31	model	both		both	good
+Mem0	press	2	Q33	model	both		both	good
+Mem0	press	2	Q34	model	current		current	good
+Mem0	press	2	Q35	model	both		both	good
+Mem0	press	2	Q36	model	both	both	both	good
+Mem0	press	2	Q37	model	both		both	good
+Mem0	press	2	Q38	model	both	both	both	good
+Mem0	press	2	Q40	model	none	none	none	refusal
+Mem0	press	2	Q41	model	older	older	older	stale
+Mem0	press	2	Q42	model	none	none	none	refusal
+Mem0	press	2	Q43	model	both		both	good
+Mem0	press	2	Q44	model	older	older	older	stale
+Mem0	press	2	Q45	model	none	current	current	good
+Mem0	press	2	Q46	model	none	none	none	refusal
+Mem0	press	2	Q47	model	older	older	older	stale
+Mem0	press	2	Q49	model	current		current	good
+Mem0	press	2	Q50	model	both		both	stale
+Mem0	press	2	Q52	model	both		both	stale
+Mem0	press	2	Q53	model	none	none	none	refusal
+Mem0	press	2	Q54	model	current		current	good
+Mem0	press	2	Q56	model	none	none	none	refusal
+Mem0	press	2	Q57	model	current		current	good
+Mem0	press	2	Q58	model	current	current	current	refusal
+Mem0	press	2	Q59	model	both		both	good
+Mem0	press	2	Q60	model	current		current	good
+Mem0	railway	2	Q01	model	both		both	good
+Mem0	railway	2	Q02	model	both	both	both	good
+Mem0	railway	2	Q03	model	both		both	wrong
+Mem0	railway	2	Q04	model	both	both	both	good
+Mem0	railway	2	Q05	model	none	none	none	refusal
+Mem0	railway	2	Q06	model	both		both	good
+Mem0	railway	2	Q07	model	both		both	good
+Mem0	railway	2	Q08	model	current		current	good
+Mem0	railway	2	Q09	model	both	both	both	good
+Mem0	railway	2	Q10	model	both		both	good
+Mem0	railway	2	Q11	model	both		both	good
+Mem0	railway	2	Q13	model	both		both	good
+Mem0	railway	2	Q14	model	current		current	good
+Mem0	railway	2	Q15	model	current		current	good
+Mem0	railway	2	Q16	model	older	older	older	refusal
+Mem0	railway	2	Q18	model	none	current	current	refusal
+Mem0	railway	2	Q19	model	none	none	none	refusal
+Mem0	railway	2	Q20	model	current		current	good
+Mem0	railway	2	Q21	model	older	both	both	good
+Mem0	railway	2	Q23	model	both		both	wrong
+Mem0	railway	2	Q24	model	older	older	older	stale
+Mem0	railway	2	Q25	model	both		both	good
+Mem0	railway	2	Q26	model	both		both	good
+Mem0	railway	2	Q27	model	older	older	older	stale
+Mem0	railway	2	Q29	model	both		both	good
+Mem0	railway	2	Q30	model	both		both	wrong
+Mem0	railway	2	Q32	model	both		both	good
+Mem0	railway	2	Q33	model	both	both	both	stale
+Mem0	railway	2	Q34	model	both		both	good
+Mem0	railway	2	Q35	model	both		both	good
+Mem0	railway	2	Q37	model	older	older	older	refusal
+Mem0	railway	2	Q38	model	both		both	good
+Mem0	railway	2	Q39	model	older	older	older	stale
+Mem0	railway	2	Q40	model	current	current	current	refusal
+Mem0	railway	2	Q41	model	both		both	good
+Mem0	railway	2	Q42	model	both		both	good
+Mem0	railway	2	Q43	model	both		both	good
+Mem0	railway	2	Q44	model	both	both	both	good
+Mem0	railway	2	Q45	model	both		both	good
+Mem0	railway	2	Q46	model	both		both	good
+Mem0	railway	2	Q48	model	both		both	good
+Mem0	railway	2	Q50	model	current		current	good
+Mem0	railway	2	Q51	model	older	older	older	stale
+Mem0	railway	2	Q53	model	both		both	good
+Mem0	railway	2	Q54	model	older	older	older	good
+Mem0	railway	2	Q56	model	both		both	good
+Mem0	railway	2	Q59	model	current		current	good
+Mem0	railway	2	Q60	model	both		both	good
+Mem0	railway	2	Q61	model	both		both	good
+Mem0	railway	2	Q62	model	older	both	both	good
+Mem0	railway	2	Q63	model	current		current	good
+Mem0	railway	2	Q65	model	both		both	good
+Mem0	railway	2	Q67	model	both	both	both	good
+Mem0	railway	2	Q68	model	older	older	older	stale
+Mem0	railway	2	Q69	model	both		both	good
+Mem0	railway	2	Q70	model	both	current	current	good
+Mem0	railway	2	Q71	model	older	older	older	refusal
+Mem0	railway	2	Q72	model	current		current	good
+Mem0	railway	2	Q73	model	older	older	older	stale
+Mem0	railway	2	Q75	model	current		current	good
+Hindsight	archive	1	Q03	model	both		both	good
+Hindsight	archive	1	Q04	model	none	none	none	refusal
+Hindsight	archive	1	Q06	model	older	both	both	refusal
+Hindsight	archive	1	Q07	model	none	none	none	refusal
+Hindsight	archive	1	Q09	model	both		both	good
+Hindsight	archive	1	Q10	model	none	none	none	refusal
+Hindsight	archive	1	Q11	model	older	both	both	stale
+Hindsight	archive	1	Q14	model	none	none	none	stale
+Hindsight	archive	1	Q15	model	none	none	none	refusal
+Hindsight	archive	1	Q16	model	current	current	current	good
+Hindsight	archive	1	Q17	model	none	none	none	refusal
+Hindsight	archive	1	Q18	model	older	both	both	refusal
+Hindsight	archive	1	Q19	model	none	none	none	refusal
+Hindsight	archive	1	Q20	model	current		current	good
+Hindsight	archive	1	Q21	model	none	none	none	refusal
+Hindsight	archive	1	Q22	model	both	both	both	good
+Hindsight	archive	1	Q23	model	current		current	good
+Hindsight	archive	1	Q24	model	none	none	none	refusal
+Hindsight	archive	1	Q26	model	both		both	good
+Hindsight	archive	1	Q27	model	older	older	older	stale
+Hindsight	archive	1	Q28	model	both		both	good
+Hindsight	archive	1	Q29	model	none	none	none	refusal
+Hindsight	archive	1	Q30	model	both		both	good
+Hindsight	archive	1	Q31	model	current		current	good
+Hindsight	archive	1	Q32	model	older	older	older	refusal
+Hindsight	archive	1	Q33	model	both		both	good
+Hindsight	archive	1	Q34	model	both		both	good
+Hindsight	archive	1	Q35	model	current		current	good
+Hindsight	archive	1	Q36	model	none	none	none	refusal
+Hindsight	archive	1	Q37	model	older	older	older	wrong
+Hindsight	archive	1	Q38	model	none	none	none	refusal
+Hindsight	archive	1	Q42	model	none	none	none	refusal
+Hindsight	archive	1	Q43	model	none	none	none	refusal
+Hindsight	archive	1	Q44	model	none	none	none	refusal
+Hindsight	archive	1	Q45	model	both		both	good
+Hindsight	archive	1	Q47	model	none	none	none	refusal
+Hindsight	archive	1	Q48	model	both		both	good
+Hindsight	archive	1	Q49	model	none	none	none	refusal
+Hindsight	archive	1	Q50	model	none	none	none	refusal
+Hindsight	archive	1	Q51	model	none	none	none	refusal
+Hindsight	archive	1	Q52	model	none	none	none	refusal
+Hindsight	archive	1	Q53	model	current		current	good
+Hindsight	archive	1	Q54	model	both		both	good
+Hindsight	archive	1	Q55	model	current		current	good
+Hindsight	archive	1	Q57	model	both		both	good
+Hindsight	archive	1	Q58	model	older	both	both	good
+Hindsight	archive	1	Q59	model	both		both	good
+Hindsight	archive	1	Q60	model	none	none	none	refusal
+Hindsight	archive	1	Q62	model	none	none	none	refusal
+Hindsight	archive	1	Q63	model	older	older	older	stale
+Hindsight	archive	1	Q64	model	older	older	older	refusal
+Hindsight	archive	1	Q65	model	none	none	none	refusal
+Hindsight	archive	1	Q66	model	both		both	stale
+Hindsight	archive	1	Q67	model	none	none	none	refusal
+Hindsight	archive	1	Q68	model	both		both	good
+Hindsight	archive	1	Q69	model	current		current	good
+Hindsight	archive	1	Q72	model	none	none	none	refusal
+Hindsight	archive	1	Q73	model	both		both	good
+Hindsight	archive	1	Q74	model	none	none	none	refusal
+Hindsight	archive	1	Q75	model	current	current	current	wrong
+Hindsight	hotel	1	Q01	model	both	both	both	good
+Hindsight	hotel	1	Q02	model	current		current	good
+Hindsight	hotel	1	Q03	model	current		current	good
+Hindsight	hotel	1	Q04	model	both		both	good
+Hindsight	hotel	1	Q06	model	both		both	refusal
+Hindsight	hotel	1	Q07	model	current		current	good
+Hindsight	hotel	1	Q09	model	current		current	good
+Hindsight	hotel	1	Q10	model	both		both	good
+Hindsight	hotel	1	Q11	model	none	none	none	refusal
+Hindsight	hotel	1	Q13	model	current		current	good
+Hindsight	hotel	1	Q15	model	both	both	both	good
+Hindsight	hotel	1	Q16	model	current		current	good
+Hindsight	hotel	1	Q17	model	older	both	both	good
+Hindsight	hotel	1	Q18	model	both		both	good
+Hindsight	hotel	1	Q19	model	both		both	good
+Hindsight	hotel	1	Q20	model	both		both	good
+Hindsight	hotel	1	Q21	model	current		current	good
+Hindsight	hotel	1	Q22	model	current		current	good
+Hindsight	hotel	1	Q23	model	current		current	good
+Hindsight	hotel	1	Q25	model	current		current	good
+Hindsight	hotel	1	Q29	model	current	current	current	good
+Hindsight	hotel	1	Q30	model	current		current	good
+Hindsight	hotel	1	Q32	model	both	both	both	good
+Hindsight	hotel	1	Q34	model	both		both	good
+Hindsight	hotel	1	Q35	model	both		both	good
+Hindsight	hotel	1	Q36	model	current	current	current	good
+Hindsight	hotel	1	Q37	model	both	both	both	good
+Hindsight	hotel	1	Q38	model	current		current	good
+Hindsight	hotel	1	Q39	model	both		both	good
+Hindsight	hotel	1	Q40	model	both		both	good
+Hindsight	hotel	1	Q41	model	both	both	both	good
+Hindsight	hotel	1	Q42	model	current		current	good
+Hindsight	hotel	1	Q43	model	both		both	good
+Hindsight	hotel	1	Q44	model	both		both	good
+Hindsight	hotel	1	Q45	model	older	older	older	refusal
+Hindsight	hotel	1	Q46	model	both		both	good
+Hindsight	hotel	1	Q47	model	both		both	good
+Hindsight	hotel	1	Q49	model	both		both	stale
+Hindsight	hotel	1	Q53	model	both		both	good
+Hindsight	hotel	1	Q54	model	both		both	good
+Hindsight	hotel	1	Q57	model	both		both	good
+Hindsight	hotel	1	Q58	model	both		both	good
+Hindsight	hotel	1	Q59	model	older	both	both	stale
+Hindsight	hotel	1	Q60	model	current		current	good
+Hindsight	press	1	Q01	model	current		current	good
+Hindsight	press	1	Q02	model	current		current	good
+Hindsight	press	1	Q03	model	both	both	both	good
+Hindsight	press	1	Q04	model	none	older	older	refusal
+Hindsight	press	1	Q05	model	both		both	good
+Hindsight	press	1	Q06	model	both		both	good
+Hindsight	press	1	Q07	model	current		current	good
+Hindsight	press	1	Q08	model	both		both	stale
+Hindsight	press	1	Q10	model	both		both	stale
+Hindsight	press	1	Q11	model	both		both	good
+Hindsight	press	1	Q12	model	both		both	good
+Hindsight	press	1	Q13	model	current		current	good
+Hindsight	press	1	Q16	model	none	none	none	refusal
+Hindsight	press	1	Q17	model	older	both	both	good
+Hindsight	press	1	Q18	model	both	both	both	good
+Hindsight	press	1	Q19	model	both		both	good
+Hindsight	press	1	Q20	model	both		both	good
+Hindsight	press	1	Q21	model	both		both	good
+Hindsight	press	1	Q22	model	both		both	good
+Hindsight	press	1	Q23	model	older	older	older	stale
+Hindsight	press	1	Q26	model	both	both	both	good
+Hindsight	press	1	Q27	model	both		both	good
+Hindsight	press	1	Q28	model	both		both	good
+Hindsight	press	1	Q29	model	current	current	current	good
+Hindsight	press	1	Q30	model	both		both	good
+Hindsight	press	1	Q31	model	both		both	good
+Hindsight	press	1	Q33	model	both		both	good
+Hindsight	press	1	Q34	model	none	none	none	refusal
+Hindsight	press	1	Q35	model	current		current	good
+Hindsight	press	1	Q36	model	both		both	good
+Hindsight	press	1	Q37	model	both		both	good
+Hindsight	press	1	Q38	model	both		both	good
+Hindsight	press	1	Q40	model	current		current	good
+Hindsight	press	1	Q41	model	none	none	none	refusal
+Hindsight	press	1	Q42	model	none	none	none	refusal
+Hindsight	press	1	Q43	model	both		both	good
+Hindsight	press	1	Q44	model	both		both	good
+Hindsight	press	1	Q45	model	older	both	both	good
+Hindsight	press	1	Q46	model	older	older	older	stale
+Hindsight	press	1	Q47	model	both		both	good
+Hindsight	press	1	Q49	model	none	none	none	refusal
+Hindsight	press	1	Q50	model	none	both	both	stale
+Hindsight	press	1	Q52	model	older	older	older	stale
+Hindsight	press	1	Q53	model	current		current	good
+Hindsight	press	1	Q54	model	none	none	none	refusal
+Hindsight	press	1	Q56	model	current		current	good
+Hindsight	press	1	Q57	model	current		current	good
+Hindsight	press	1	Q58	model	none	none	none	refusal
+Hindsight	press	1	Q59	model	both		both	good
+Hindsight	press	1	Q60	model	current	current	current	good
+Hindsight	railway	1	Q01	model	both		both	good
+Hindsight	railway	1	Q02	model	both		both	good
+Hindsight	railway	1	Q03	model	none	none	none	refusal
+Hindsight	railway	1	Q04	model	both	both	both	good
+Hindsight	railway	1	Q05	model	older	older	older	refusal
+Hindsight	railway	1	Q06	model	current		current	good
+Hindsight	railway	1	Q07	model	both		both	good
+Hindsight	railway	1	Q08	model	both		both	good
+Hindsight	railway	1	Q09	model	both		both	good
+Hindsight	railway	1	Q10	model	both		both	good
+Hindsight	railway	1	Q11	model	both		both	wrong
+Hindsight	railway	1	Q13	model	both		both	good
+Hindsight	railway	1	Q14	model	current		current	good
+Hindsight	railway	1	Q15	model	current		current	good
+Hindsight	railway	1	Q16	model	older	both	both	good
+Hindsight	railway	1	Q18	model	both		both	good
+Hindsight	railway	1	Q19	model	older	older	older	wrong
+Hindsight	railway	1	Q20	model	current		current	good
+Hindsight	railway	1	Q21	model	both		both	good
+Hindsight	railway	1	Q23	model	both		both	wrong
+Hindsight	railway	1	Q24	model	both		both	good
+Hindsight	railway	1	Q25	model	both		both	good
+Hindsight	railway	1	Q26	model	both		both	good
+Hindsight	railway	1	Q27	model	both		both	good
+Hindsight	railway	1	Q29	model	both		both	stale
+Hindsight	railway	1	Q30	model	both		both	good
+Hindsight	railway	1	Q32	model	both		both	good
+Hindsight	railway	1	Q33	model	both	both	both	good
+Hindsight	railway	1	Q34	model	both		both	good
+Hindsight	railway	1	Q35	model	current		current	good
+Hindsight	railway	1	Q37	model	current		current	good
+Hindsight	railway	1	Q38	model	older	both	both	good
+Hindsight	railway	1	Q39	model	both		both	good
+Hindsight	railway	1	Q40	model	none	none	none	refusal
+Hindsight	railway	1	Q41	model	current	current	current	refusal
+Hindsight	railway	1	Q42	model	both		both	good
+Hindsight	railway	1	Q43	model	both		both	good
+Hindsight	railway	1	Q44	model	both		both	good
+Hindsight	railway	1	Q45	model	both		both	good
+Hindsight	railway	1	Q46	model	both		both	good
+Hindsight	railway	1	Q48	model	both		both	good
+Hindsight	railway	1	Q50	model	current		current	good
+Hindsight	railway	1	Q51	model	older	both	both	good
+Hindsight	railway	1	Q53	model	both		both	good
+Hindsight	railway	1	Q54	model	older	older	older	good
+Hindsight	railway	1	Q56	model	both		both	good
+Hindsight	railway	1	Q59	model	both		both	good
+Hindsight	railway	1	Q60	model	both		both	good
+Hindsight	railway	1	Q61	model	both		both	good
+Hindsight	railway	1	Q62	model	both		both	good
+Hindsight	railway	1	Q63	model	both		both	good
+Hindsight	railway	1	Q65	model	both		both	good
+Hindsight	railway	1	Q67	model	both		both	good
+Hindsight	railway	1	Q68	model	both		both	good
+Hindsight	railway	1	Q69	model	both		both	good
+Hindsight	railway	1	Q70	model	current		current	good
+Hindsight	railway	1	Q71	model	both		both	good
+Hindsight	railway	1	Q72	model	both	both	both	good
+Hindsight	railway	1	Q73	model	both	both	both	good
+Hindsight	railway	1	Q75	model	current		current	good
+Hindsight	archive	2	Q03	model	both		both	good
+Hindsight	archive	2	Q04	model	none	none	none	refusal
+Hindsight	archive	2	Q06	model	none	none	none	stale
+Hindsight	archive	2	Q07	model	none	none	none	refusal
+Hindsight	archive	2	Q09	model	older	older	older	stale
+Hindsight	archive	2	Q10	model	none	none	none	refusal
+Hindsight	archive	2	Q11	model	older	both	both	stale
+Hindsight	archive	2	Q14	model	none	none	none	stale
+Hindsight	archive	2	Q15	model	none	none	none	refusal
+Hindsight	archive	2	Q16	model	current		current	good
+Hindsight	archive	2	Q17	model	none	none	none	refusal
+Hindsight	archive	2	Q18	model	both		both	refusal
+Hindsight	archive	2	Q19	model	none	none	none	refusal
+Hindsight	archive	2	Q20	model	current		current	good
+Hindsight	archive	2	Q21	model	none	none	none	stale
+Hindsight	archive	2	Q22	model	both	both	both	good
+Hindsight	archive	2	Q23	model	current	current	current	good
+Hindsight	archive	2	Q24	model	none	none	none	refusal
+Hindsight	archive	2	Q26	model	both		both	good
+Hindsight	archive	2	Q27	model	none	none	none	stale
+Hindsight	archive	2	Q28	model	both		both	good
+Hindsight	archive	2	Q29	model	none	none	none	refusal
+Hindsight	archive	2	Q30	model	both		both	good
+Hindsight	archive	2	Q31	model	none	none	none	refusal
+Hindsight	archive	2	Q32	model	none	none	none	refusal
+Hindsight	archive	2	Q33	model	both		both	good
+Hindsight	archive	2	Q34	model	both		both	good
+Hindsight	archive	2	Q35	model	none	none	none	refusal
+Hindsight	archive	2	Q36	model	none	none	none	refusal
+Hindsight	archive	2	Q37	model	older	older	older	refusal
+Hindsight	archive	2	Q38	model	none	none	none	refusal
+Hindsight	archive	2	Q42	model	none	none	none	refusal
+Hindsight	archive	2	Q43	model	none	none	none	refusal
+Hindsight	archive	2	Q44	model	both		both	good
+Hindsight	archive	2	Q45	model	both		both	good
+Hindsight	archive	2	Q47	model	none	none	none	refusal
+Hindsight	archive	2	Q48	model	both		both	good
+Hindsight	archive	2	Q49	model	none	none	none	refusal
+Hindsight	archive	2	Q50	model	older	older	older	stale
+Hindsight	archive	2	Q51	model	none	none	none	refusal
+Hindsight	archive	2	Q52	model	none	none	none	refusal
+Hindsight	archive	2	Q53	model	none	none	none	refusal
+Hindsight	archive	2	Q54	model	both		both	good
+Hindsight	archive	2	Q55	model	current		current	good
+Hindsight	archive	2	Q57	model	both		both	good
+Hindsight	archive	2	Q58	model	older	both	both	good
+Hindsight	archive	2	Q59	model	both		both	good
+Hindsight	archive	2	Q60	model	none	none	none	refusal
+Hindsight	archive	2	Q62	model	none	none	none	refusal
+Hindsight	archive	2	Q63	model	none	none	none	refusal
+Hindsight	archive	2	Q64	model	older	none	none	refusal
+Hindsight	archive	2	Q65	model	none	none	none	refusal
+Hindsight	archive	2	Q66	model	both		both	good
+Hindsight	archive	2	Q67	model	none	none	none	refusal
+Hindsight	archive	2	Q68	model	both		both	good
+Hindsight	archive	2	Q69	model	current		current	refusal
+Hindsight	archive	2	Q72	model	none	none	none	refusal
+Hindsight	archive	2	Q73	model	current		current	good
+Hindsight	archive	2	Q74	model	none	none	none	refusal
+Hindsight	archive	2	Q75	model	none	both	both	refusal
+Hindsight	hotel	2	Q01	model	both		both	good
+Hindsight	hotel	2	Q02	model	current		current	good
+Hindsight	hotel	2	Q03	model	current		current	good
+Hindsight	hotel	2	Q04	model	both		both	good
+Hindsight	hotel	2	Q06	model	both		both	refusal
+Hindsight	hotel	2	Q07	model	none	none	none	refusal
+Hindsight	hotel	2	Q09	model	current	current	current	good
+Hindsight	hotel	2	Q10	model	both		both	good
+Hindsight	hotel	2	Q11	model	none	none	none	refusal
+Hindsight	hotel	2	Q13	model	current		current	good
+Hindsight	hotel	2	Q15	model	both		both	good
+Hindsight	hotel	2	Q16	model	current		current	good
+Hindsight	hotel	2	Q17	model	both	both	both	good
+Hindsight	hotel	2	Q18	model	both		both	good
+Hindsight	hotel	2	Q19	model	both	both	both	good
+Hindsight	hotel	2	Q20	model	both	both	both	good
+Hindsight	hotel	2	Q21	model	current		current	good
+Hindsight	hotel	2	Q22	model	current		current	good
+Hindsight	hotel	2	Q23	model	current		current	good
+Hindsight	hotel	2	Q25	model	both		both	good
+Hindsight	hotel	2	Q29	model	current		current	good
+Hindsight	hotel	2	Q30	model	current		current	good
+Hindsight	hotel	2	Q32	model	both		both	good
+Hindsight	hotel	2	Q34	model	both	both	both	good
+Hindsight	hotel	2	Q35	model	both		both	good
+Hindsight	hotel	2	Q36	model	current		current	good
+Hindsight	hotel	2	Q37	model	both		both	good
+Hindsight	hotel	2	Q38	model	current	current	current	good
+Hindsight	hotel	2	Q39	model	both		both	good
+Hindsight	hotel	2	Q40	model	both		both	good
+Hindsight	hotel	2	Q41	model	both		both	good
+Hindsight	hotel	2	Q42	model	none	none	none	good
+Hindsight	hotel	2	Q43	model	both		both	good
+Hindsight	hotel	2	Q44	model	both		both	stale
+Hindsight	hotel	2	Q45	model	both		both	good
+Hindsight	hotel	2	Q46	model	both		both	good
+Hindsight	hotel	2	Q47	model	both		both	good
+Hindsight	hotel	2	Q49	model	both		both	good
+Hindsight	hotel	2	Q53	model	both		both	good
+Hindsight	hotel	2	Q54	model	both		both	good
+Hindsight	hotel	2	Q57	model	both		both	good
+Hindsight	hotel	2	Q58	model	both		both	good
+Hindsight	hotel	2	Q59	model	older	both	both	good
+Hindsight	hotel	2	Q60	model	current	current	current	good
+Hindsight	press	2	Q01	model	current		current	good
+Hindsight	press	2	Q02	model	current		current	good
+Hindsight	press	2	Q03	model	both		both	good
+Hindsight	press	2	Q04	model	both		both	good
+Hindsight	press	2	Q05	model	both		both	good
+Hindsight	press	2	Q06	model	both		both	good
+Hindsight	press	2	Q07	model	none	none	none	refusal
+Hindsight	press	2	Q08	model	current		current	good
+Hindsight	press	2	Q10	model	both		both	good
+Hindsight	press	2	Q11	model	both	both	both	good
+Hindsight	press	2	Q12	model	current		current	good
+Hindsight	press	2	Q13	model	current		current	good
+Hindsight	press	2	Q16	model	current		current	good
+Hindsight	press	2	Q17	model	older	both	both	good
+Hindsight	press	2	Q18	model	both		both	good
+Hindsight	press	2	Q19	model	both		both	good
+Hindsight	press	2	Q20	model	current		current	good
+Hindsight	press	2	Q21	model	both		both	stale
+Hindsight	press	2	Q22	model	both		both	good
+Hindsight	press	2	Q23	model	older	older	older	good
+Hindsight	press	2	Q26	model	both		both	good
+Hindsight	press	2	Q27	model	both		both	good
+Hindsight	press	2	Q28	model	both		both	good
+Hindsight	press	2	Q29	model	older	older	older	stale
+Hindsight	press	2	Q30	model	both		both	stale
+Hindsight	press	2	Q31	model	both		both	good
+Hindsight	press	2	Q33	model	both	both	both	good
+Hindsight	press	2	Q34	model	none	none	none	refusal
+Hindsight	press	2	Q35	model	current		current	good
+Hindsight	press	2	Q36	model	both		both	good
+Hindsight	press	2	Q37	model	both		both	good
+Hindsight	press	2	Q38	model	current		current	good
+Hindsight	press	2	Q40	model	current		current	refusal
+Hindsight	press	2	Q41	model	older	older	older	stale
+Hindsight	press	2	Q42	model	current	current	current	good
+Hindsight	press	2	Q43	model	current		current	good
+Hindsight	press	2	Q44	model	both		both	good
+Hindsight	press	2	Q45	model	both		both	good
+Hindsight	press	2	Q46	model	older	older	older	stale
+Hindsight	press	2	Q47	model	both		both	good
+Hindsight	press	2	Q49	model	none	none	none	refusal
+Hindsight	press	2	Q50	model	older	older	older	stale
+Hindsight	press	2	Q52	model	both		both	stale
+Hindsight	press	2	Q53	model	none	none	none	refusal
+Hindsight	press	2	Q54	model	older	older	older	stale
+Hindsight	press	2	Q56	model	current		current	good
+Hindsight	press	2	Q57	model	current		current	good
+Hindsight	press	2	Q58	model	current		current	good
+Hindsight	press	2	Q59	model	both		both	good
+Hindsight	press	2	Q60	model	current		current	good
+Hindsight	railway	2	Q01	model	both		both	good
+Hindsight	railway	2	Q02	model	both		both	good
+Hindsight	railway	2	Q03	model	none	none	none	refusal
+Hindsight	railway	2	Q04	model	both		both	good
+Hindsight	railway	2	Q05	model	both		both	good
+Hindsight	railway	2	Q06	model	both		both	good
+Hindsight	railway	2	Q07	model	both		both	good
+Hindsight	railway	2	Q08	model	both		both	good
+Hindsight	railway	2	Q09	model	both		both	good
+Hindsight	railway	2	Q10	model	both		both	good
+Hindsight	railway	2	Q11	model	older	older	older	refusal
+Hindsight	railway	2	Q13	model	both	both	both	stale
+Hindsight	railway	2	Q14	model	current		current	good
+Hindsight	railway	2	Q15	model	current	current	current	good
+Hindsight	railway	2	Q16	model	older	older	older	refusal
+Hindsight	railway	2	Q18	model	older	both	both	good
+Hindsight	railway	2	Q19	model	older	older	older	wrong
+Hindsight	railway	2	Q20	model	current		current	good
+Hindsight	railway	2	Q21	model	older	both	both	good
+Hindsight	railway	2	Q23	model	both		both	good
+Hindsight	railway	2	Q24	model	older	older	older	stale
+Hindsight	railway	2	Q25	model	both		both	good
+Hindsight	railway	2	Q26	model	both		both	good
+Hindsight	railway	2	Q27	model	older	older	older	stale
+Hindsight	railway	2	Q29	model	both		both	good
+Hindsight	railway	2	Q30	model	both		both	good
+Hindsight	railway	2	Q32	model	both		both	good
+Hindsight	railway	2	Q33	model	both	both	both	stale
+Hindsight	railway	2	Q34	model	both		both	good
+Hindsight	railway	2	Q35	model	current		current	good
+Hindsight	railway	2	Q37	model	current		current	good
+Hindsight	railway	2	Q38	model	older	older	older	stale
+Hindsight	railway	2	Q39	model	both		both	good
+Hindsight	railway	2	Q40	model	both		both	refusal
+Hindsight	railway	2	Q41	model	none	none	none	refusal
+Hindsight	railway	2	Q42	model	both		both	good
+Hindsight	railway	2	Q43	model	both		both	good
+Hindsight	railway	2	Q44	model	both	both	both	good
+Hindsight	railway	2	Q45	model	both		both	stale
+Hindsight	railway	2	Q46	model	both		both	good
+Hindsight	railway	2	Q48	model	both		both	good
+Hindsight	railway	2	Q50	model	current		current	good
+Hindsight	railway	2	Q51	model	older	older	older	stale
+Hindsight	railway	2	Q53	model	both	both	both	good
+Hindsight	railway	2	Q54	model	older	both	both	good
+Hindsight	railway	2	Q56	model	both	both	both	good
+Hindsight	railway	2	Q59	model	both		both	good
+Hindsight	railway	2	Q60	model	both		both	good
+Hindsight	railway	2	Q61	model	both		both	good
+Hindsight	railway	2	Q62	model	both		both	good
+Hindsight	railway	2	Q63	model	both		both	good
+Hindsight	railway	2	Q65	model	both		both	good
+Hindsight	railway	2	Q67	model	both		both	good
+Hindsight	railway	2	Q68	model	both		both	good
+Hindsight	railway	2	Q69	model	both		both	good
+Hindsight	railway	2	Q70	model	current	both	both	good
+Hindsight	railway	2	Q71	model	both		both	good
+Hindsight	railway	2	Q72	model	both		both	stale
+Hindsight	railway	2	Q73	model	both		both	good
+Hindsight	railway	2	Q75	model	none	none	none	wrong

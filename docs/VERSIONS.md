@@ -1,5 +1,19 @@
 # Reproducing results across kit versions
 
+## 1.7.0 · 2 January 2027
+
+Data and tools for research on the four public books. The questions came from a project that studies how a memory should date its entries.
+
+* New: `facts/` with [every statement about every fact](FACTS.md) behind the 214 settled questions, and `facts.py`. New: `pairs.py` and `published.py`.
+* New results: [where the answer was lost](../results/evidence/README.md), [the same messages with a small reader](../results/second-reader/README.md), [the three editions](../results/editions/README.md).
+* The public books, questions, keys, known answers, passages and the programs that measure are byte-identical to 1.6.0, so the kit digest stays the same and readings of both versions may be compared. The ranking is the same.
+
+For the last checkout without these files, run the following in a full clone.
+
+```sh
+git worktree add --detach ../novel-before-facts 427a01ff8729e03975552702dd29b61c6de96d20
+```
+
 ## 1.6.0 · 1 January 2027
 
 The engine of the author of this benchmark, AME Plain, is in the table. The owner decided to publish it after seeing the result. [What it is, how it was run and what came out](../results/ame-plain/README.md). Its code is not public.

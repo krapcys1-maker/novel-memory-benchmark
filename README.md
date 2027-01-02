@@ -6,7 +6,7 @@ A memory system reads a whole novel once, chapter by chapter, about 100,000 word
 
 So this measures whether a memory brings the **present** state, not just something similar that was said once.
 
-**Version 1.6.0** adds [AME Plain](results/ame-plain/README.md), the engine of the author of this benchmark. Version 1.5.0 added a sixth book, [in which the memories score lowest on average](results/hidden-book/README.md). It is called `hidden` and stays private, as `baths` does. The public books, questions, keys and programs that measure are those of 1.3.0. [What changed between the versions and how to reproduce an earlier table](docs/VERSIONS.md).
+**Version 1.7.0** adds data for research: [the history of every fact](docs/FACTS.md) behind the questions, [where each answer was lost](results/evidence/README.md), [a small reader on the same messages](results/second-reader/README.md) and [the cost of a late remark](results/editions/README.md). The ranking is unchanged. Version 1.6.0 added [AME Plain](results/ame-plain/README.md), the engine of the author of this benchmark. Version 1.5.0 added a sixth book, [in which the memories score lowest on average](results/hidden-book/README.md). It is called `hidden` and stays private, as `baths` does. The public books, questions, keys and programs that measure are those of 1.3.0. [What changed between the versions and how to reproduce an earlier table](docs/VERSIONS.md).
 
 ## Ranking, 1 January 2027
 
@@ -43,6 +43,12 @@ Mem0, Hindsight and the notes wrote with Claude Haiku 5.5. GPT-6.3 Astra answere
 * **The order changes with the book.** Hindsight and Mem0 are nearly level in `hotel`, the word search and AME Plain lead in `press`, where our questions often repeat the words of the passage.
 * **Another name is hard.** On the 28 questions of `baths` with two names the three searches and AME Plain have 0 right, the notes 0.5, Mem0 7 and Hindsight 9.
 * **Rolling notes,** one page rewritten after every chapter, have 14 %.
+
+**New in 1.7.0, for the four public books**
+
+* **With a strong reader the answer is lost in the memory.** When the needed facts were in the message, 91 to 99 of 100 answers are right for every memory but the notes. When they were not, almost none. Hindsight and Mem0 are ahead because they hand over more. [Table](results/evidence/README.md).
+* **A small reader keeps the order** and loses 3 to 10 points, mostly where an old value stands beside the new one. [Table](results/second-reader/README.md).
+* **Taking the newest information** solves every question about a single fact in `archive`, `hotel` and `press`, if nothing is lost on the way, and none of the 12 with an outdated remark in `railway`, where nobody says how old the knowledge is. [Simple rules](docs/FACTS.md#what-simple-rules-reach).
 
 Why the memories missed, with cases to look up: [first three books](results/README.md#why-the-memories-missed), [`archive` and `railway`](results/archive-railway/README.md#where-the-fact-was-lost).
 
@@ -170,7 +176,7 @@ A memory run with `run.py` has the rights of your account. For a stranger's memo
 
 ## Files and licence
 
-`run.py` feeds, reads and marks. `judge.py` asks the judges. `rank.py` makes the tables: `python rank.py table results/six-books-with-ame.tsv` prints the one above, `results/six-books.tsv` holds it without AME Plain, `results/five-books-four-builds.tsv` the first five books, `results/five-books.tsv` the first two builds alone, `results/states.tsv` the first three books, and `rank.py kinds` shows each kind of question apart. `builds.py` shows every build and how far a difference depends on them. `isolated.py` runs a stranger's memory without network and without access to your files ([how](docs/ISOLATED.md)).
+`run.py` feeds, reads and marks. `judge.py` asks the judges. `rank.py` makes the tables: `python rank.py table results/six-books-with-ame.tsv` prints the one above, `results/six-books.tsv` holds it without AME Plain, `results/five-books-four-builds.tsv` the first five books, `results/five-books.tsv` the first two builds alone, `results/states.tsv` the first three books, and `rank.py kinds` shows each kind of question apart. `builds.py` shows every build and how far a difference depends on them. `pairs.py` sets two memories side by side, question by question. `facts.py` shows the history of a fact and what a memory handed over of it ([how](docs/FACTS.md)). `published.py` takes the published messages for a reader of your own ([how](results/second-reader/README.md#try-your-own-reader)). `isolated.py` runs a stranger's memory without network and without access to your files ([how](docs/ISOLATED.md)).
 
 Programs: [MIT](LICENSE). Books, questions, keys, passages and results: [CC BY 4.0](LICENSE-DATA.md). The tokenizer file belongs to its authors ([MIT](parts/TOKENIZER-LICENSE.txt)).
 

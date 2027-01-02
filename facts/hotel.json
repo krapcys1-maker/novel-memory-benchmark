@@ -1,0 +1,4086 @@
+{
+ "format": "novel-facts-v1",
+ "book": "hotel",
+ "last_day": "2026-09-18",
+ "questions": {
+  "Q01": {
+   "facts": [
+    "F01"
+   ],
+   "answer": "under the terrace",
+   "day": null
+  },
+  "Q02": {
+   "facts": [
+    "F02"
+   ],
+   "answer": "Clementine",
+   "day": null
+  },
+  "Q03": {
+   "facts": [
+    "F03"
+   ],
+   "answer": "40",
+   "day": null
+  },
+  "Q04": {
+   "facts": [
+    "F04"
+   ],
+   "answer": "Osric",
+   "day": null
+  },
+  "Q06": {
+   "facts": [
+    "F05"
+   ],
+   "answer": "Petra",
+   "day": null
+  },
+  "Q07": {
+   "facts": [
+    "F06"
+   ],
+   "answer": "2-9-6",
+   "day": null
+  },
+  "Q09": {
+   "facts": [
+    "F07"
+   ],
+   "answer": "behind the mirror in the cloakroom",
+   "day": null
+  },
+  "Q10": {
+   "facts": [
+    "F08"
+   ],
+   "answer": "room four",
+   "day": null
+  },
+  "Q11": {
+   "facts": [
+    "F09"
+   ],
+   "answer": "9 January",
+   "day": null
+  },
+  "Q13": {
+   "facts": [
+    "F10"
+   ],
+   "answer": "Proverb",
+   "day": null
+  },
+  "Q15": {
+   "facts": [
+    "F11"
+   ],
+   "answer": "in the cupboard under the main stairs",
+   "day": null
+  },
+  "Q16": {
+   "facts": [
+    "F12"
+   ],
+   "answer": "Osric Tamm",
+   "day": null
+  },
+  "Q17": {
+   "facts": [
+    "F13"
+   ],
+   "answer": "the Swallow Baths",
+   "day": null
+  },
+  "Q18": {
+   "facts": [
+    "F14"
+   ],
+   "answer": "in the blue teapot in Tilda's room",
+   "day": null
+  },
+  "Q19": {
+   "facts": [
+    "F15"
+   ],
+   "answer": "dark red",
+   "day": null
+  },
+  "Q20": {
+   "facts": [
+    "F16"
+   ],
+   "answer": "conservatory",
+   "day": null
+  },
+  "Q21": {
+   "facts": [
+    "F17"
+   ],
+   "answer": "112",
+   "day": null
+  },
+  "Q22": {
+   "facts": [
+    "F18"
+   ],
+   "answer": "A Bed Facing North",
+   "day": null
+  },
+  "Q23": {
+   "facts": [
+    "F19"
+   ],
+   "answer": "3 October",
+   "day": null
+  },
+  "Q25": {
+   "facts": [
+    "F20"
+   ],
+   "answer": "2.5",
+   "day": null
+  },
+  "Q29": {
+   "facts": [
+    "F21"
+   ],
+   "answer": "three and a half hours",
+   "day": null
+  },
+  "Q30": {
+   "facts": [
+    "F22"
+   ],
+   "answer": "baker",
+   "day": null
+  },
+  "Q32": {
+   "facts": [
+    "F23"
+   ],
+   "answer": "Tilda",
+   "day": null
+  },
+  "Q34": {
+   "facts": [
+    "F24"
+   ],
+   "answer": "Maren Vole",
+   "day": null
+  },
+  "Q35": {
+   "facts": [
+    "F25"
+   ],
+   "answer": "through the wood",
+   "day": null
+  },
+  "Q36": {
+   "facts": [
+    "F26"
+   ],
+   "answer": "Anselm Korb",
+   "day": null
+  },
+  "Q37": {
+   "facts": [
+    "F27"
+   ],
+   "answer": "Dr Amalie Stern",
+   "day": null
+  },
+  "Q38": {
+   "facts": [
+    "F28"
+   ],
+   "answer": "Lisle",
+   "day": null
+  },
+  "Q39": {
+   "facts": [
+    "F29"
+   ],
+   "answer": "8",
+   "day": null
+  },
+  "Q40": {
+   "facts": [
+    "F30"
+   ],
+   "answer": "Ivo",
+   "day": null
+  },
+  "Q41": {
+   "facts": [
+    "F31"
+   ],
+   "answer": "Mr Wren",
+   "day": null
+  },
+  "Q42": {
+   "facts": [
+    "F32"
+   ],
+   "answer": "above the chemist's in Brenn",
+   "day": null
+  },
+  "Q43": {
+   "facts": [
+    "F33"
+   ],
+   "answer": "in the old dairy",
+   "day": null
+  },
+  "Q44": {
+   "facts": [
+    "F34"
+   ],
+   "answer": "Friday",
+   "day": null
+  },
+  "Q45": {
+   "facts": [
+    "F35"
+   ],
+   "answer": "19:20",
+   "day": null
+  },
+  "Q46": {
+   "facts": [
+    "F36"
+   ],
+   "answer": "the brass gong",
+   "day": null
+  },
+  "Q47": {
+   "facts": [
+    "F37"
+   ],
+   "answer": "in Sister Agathe's room",
+   "day": null
+  },
+  "Q49": {
+   "facts": [
+    "F38"
+   ],
+   "answer": "library",
+   "day": null
+  },
+  "Q53": {
+   "facts": [
+    "F39"
+   ],
+   "answer": "38",
+   "day": null
+  },
+  "Q54": {
+   "facts": [
+    "F40"
+   ],
+   "answer": "27",
+   "day": null
+  },
+  "Q57": {
+   "facts": [
+    "F41"
+   ],
+   "answer": "Thursday",
+   "day": null
+  },
+  "Q58": {
+   "facts": [
+    "F42"
+   ],
+   "answer": "oil",
+   "day": null
+  },
+  "Q59": {
+   "facts": [
+    "F43"
+   ],
+   "answer": "Tilda Quist",
+   "day": null
+  },
+  "Q60": {
+   "facts": [
+    "F44"
+   ],
+   "answer": "walnuts",
+   "day": null
+  }
+ },
+ "facts": [
+  {
+   "id": "F01",
+   "ask": "Where is the rowing boat currently stored when it is off the water?",
+   "questions": [
+    "Q01"
+   ],
+   "event": false,
+   "now": "under the terrace",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 43,
+     "said": "2025-11-12",
+     "speaker": "Maren Vole",
+     "basis": "saw it on a walk after the harvest",
+     "value": "in the boathouse at the lake",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-10",
+     "as_of_known": "estimated",
+     "as_of_words": "I saw it when I walked round that way after the harvest.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The rowing boat lies in the boathouse at the lake"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 23,
+     "said": "2026-01-22",
+     "speaker": "Ivo Brandt",
+     "basis": "had been down that morning and seen the fallen roof",
+     "value": "in the boathouse at the lake",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-01-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The boat's sitting under it with its nose out, looking sorry for itself."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 56,
+     "said": "2026-01-22",
+     "speaker": "narrator",
+     "basis": "told as it is done; five people drag it there",
+     "value": "in the hay barn",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-01-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "they set off to drag the rowing boat to the hay barn"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 66,
+     "said": "2026-01-22",
+     "speaker": "narrator",
+     "basis": "told as it is done; the boat is laid down there",
+     "value": "in the hay barn",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-01-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "By the time they had the boat in the barn, laid across two trestles with the oars beside it"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 55,
+     "said": "2026-06-03",
+     "speaker": "narrator",
+     "basis": "told as it is done; three men carry it there",
+     "value": "under the terrace",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-06-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "to lay it under the terrace, where it would be out of everybody's way"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 58,
+     "said": "2026-06-03",
+     "speaker": "narrator",
+     "basis": "told as it is done; Maren calls the steps",
+     "value": "under the terrace",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-06-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "here they tipped the thing off their shoulders and let it down keel upward onto two billets of wood"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 28,
+     "paragraph": 120,
+     "said": "2026-08-26",
+     "speaker": "Benedikt Orlo",
+     "basis": "had been away with the sheep since the end of April",
+     "value": "in the hay barn",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2026-04-29",
+     "as_of_known": "told",
+     "as_of_words": "I go up to the high pastures with the sheep tomorrow",
+     "as_of_chapter": 18,
+     "until": null,
+     "quote": "The boat only has to be fetched out of the hay barn"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 120,
+     "said": "2026-08-26",
+     "speaker": "Benedikt Orlo",
+     "basis": "was told by Ivo at the pump that morning",
+     "value": "under the terrace",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-08-26",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The boat only has to be fetched out from under the terrace"
+    }
+   ],
+   "note": "Harvest is only a season: 2025-10 is an estimate. Chapter 10 paragraph 23 was right when said; the boat is moved later that day. Benedikt's day: chapter 28 says only 'since the end of April', chapter 18 (28 April) gives the day he went up."
+  },
+  {
+   "id": "F02",
+   "ask": "What is the engine of the mountain railway called?",
+   "questions": [
+    "Q02"
+   ],
+   "event": false,
+   "now": "Clementine",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 23,
+     "said": "2026-02-15",
+     "speaker": "brass plate on the engine (read by Emil and Osric)",
+     "basis": "read on the plate when the soot was rubbed off",
+     "value": "Clementine",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2026-02-15",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "When a man had finished, it said CLEMENTINE."
+    }
+   ],
+   "note": "Found out that day; the name itself is older."
+  },
+  {
+   "id": "F03",
+   "ask": "How deep is the lake at its centre, in metres?",
+   "questions": [
+    "Q03"
+   ],
+   "event": false,
+   "now": "40",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 96,
+     "said": "2026-02-15",
+     "speaker": "Osric Tamm",
+     "basis": "his own guess, spoken while the line runs out",
+     "value": "about 20",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "at twenty he said that he had always put it at about twenty"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 99,
+     "said": "2026-02-15",
+     "speaker": "Emil",
+     "basis": "measured it that day with Benedikt, lead and marked line",
+     "value": "40",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2026-02-15",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's forty metres deep in the middle."
+    }
+   ],
+   "note": "Measured that day; the depth itself is of course older."
+  },
+  {
+   "id": "F04",
+   "ask": "Who keeps the hives behind the orchard?",
+   "questions": [
+    "Q04"
+   ],
+   "event": false,
+   "now": "Osric",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 46,
+     "said": "2025-10-30",
+     "speaker": "narrator",
+     "basis": "not told",
+     "value": "Benedikt Orlo",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The six hives behind the orchard were Benedikt Orlo's care"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 65,
+     "said": "2026-04-28",
+     "speaker": "Benedikt Orlo",
+     "basis": "decided it himself, as he leaves with the sheep",
+     "value": "Osric",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-04-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He's to have the hives."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 68,
+     "said": "2026-04-28",
+     "speaker": "Osric Tamm",
+     "basis": "Benedikt made them over to him that day",
+     "value": "Osric",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-04-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He has made them over to me. I'm to keep them for good."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 38,
+     "said": "2026-08-02",
+     "speaker": "Osric Tamm",
+     "basis": "they are his own; he had been out to them that morning",
+     "value": "Osric",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"My own hives. They've been in a temper all morning.\""
+    }
+   ],
+   "note": "Chapter 3 paragraph 55 'Took it in August' (the honey) hints that Benedikt kept them in August 2025 already, but does not say since when. In chapter 18 Benedikt leaves the next day; the gift is made on the day."
+  },
+  {
+   "id": "F05",
+   "ask": "Who is currently expected to cook the bath house opening dinner?",
+   "questions": [
+    "Q06"
+   ],
+   "event": false,
+   "now": "Petra",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 37,
+     "said": "2026-04-28",
+     "speaker": "Maren Vole",
+     "basis": "settled it herself with Petra that day",
+     "value": "Petra",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2026-04-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You're cooking the great dinner for the opening. You, and no one brought in."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 81,
+     "said": "2026-06-03",
+     "speaker": "Dorian Falk",
+     "basis": "engaged him himself on the way home",
+     "value": "Auguste Duval",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2026-05",
+     "as_of_known": "estimated",
+     "as_of_words": "I sat up with him two nights running on my way back through",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I've engaged him. Auguste Duval will cook the great dinner for the opening"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 28,
+     "said": "2026-07-21",
+     "speaker": "Maren Vole",
+     "basis": "had just read Duval's letter that he is not coming",
+     "value": "Petra",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-07-21",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I suppose it's your great dinner again"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 30,
+     "said": "2026-07-21",
+     "speaker": "Petra Kessel",
+     "basis": "takes up the offer Maren has just made",
+     "value": "Petra",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-07-21",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"If I'll have it! Who else is going to have it?"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 27,
+     "paragraph": 64,
+     "said": "2026-08-15",
+     "speaker": "Brenn newspaper of 4 July (read by Lisbet)",
+     "basis": "read it in the Brenn newspaper of 4 July",
+     "value": "Auguste Duval",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2026-07-04",
+     "as_of_known": "told",
+     "as_of_words": "The fourth of July.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "will be from the hands of Monsieur Auguste Duval"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 64,
+     "said": "2026-08-15",
+     "speaker": "Brenn newspaper of 1 August (read by Lisbet)",
+     "basis": "read it in the Brenn newspaper of 1 August",
+     "value": "Petra",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-08-01",
+     "as_of_known": "told",
+     "as_of_words": "The first of August.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "will be from the hands of Petra Kessel"
+    }
+   ],
+   "note": "Falk came home on 2 June after two nights with Duval 'on my way back through': end of May or 1 June, so 2026-05 is an estimate; the household hears it on 3 June. Chapter 25 paragraph 28 is an offer ('If you'll have it'); paragraph 30 accepts it. In the silent edition the newspaper of 4 July names no cook."
+  },
+  {
+   "id": "F06",
+   "ask": "What is the combination for the ice house lock, in order?",
+   "questions": [
+    "Q07"
+   ],
+   "event": false,
+   "now": "2-9-6",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 54,
+     "said": "2025-11-23",
+     "speaker": "Maren Vole",
+     "basis": "not told; the lock opens with the figures as she says them",
+     "value": "2-9-6",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It opens at two, nine, six."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F07",
+   "ask": "In which room are the fuses, and what are they hidden behind?",
+   "questions": [
+    "Q09"
+   ],
+   "event": false,
+   "now": "behind the mirror in the cloakroom",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 109,
+     "said": "2026-04-04",
+     "speaker": "Ivo Brandt",
+     "basis": "not told; he goes straight there and shows them",
+     "value": "behind the mirror in the cloakroom",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"They're behind here,\" he said. \"Behind the mirror."
+    }
+   ],
+   "note": "The cloakroom is named in the sentence before the quote."
+  },
+  {
+   "id": "F08",
+   "ask": "In which room does Casimir Wren live?",
+   "questions": [
+    "Q10"
+   ],
+   "event": false,
+   "now": "room four",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 84,
+     "said": "2025-10-06",
+     "speaker": "narrator",
+     "basis": "not told",
+     "value": "room eleven",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2016",
+     "as_of_known": "told",
+     "as_of_words": "Casimir Wren had now lived in room eleven for nine years",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Casimir Wren had now lived in room eleven for nine years"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 62,
+     "said": "2026-01-10",
+     "speaker": "Casimir Wren",
+     "basis": "decided it himself, after Maren offered him the room",
+     "value": "room four",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-01-10",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I will move down into room four for good."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 13,
+     "paragraph": 73,
+     "said": "2026-02-28",
+     "speaker": "postcard from Ottoline Varga (read by Maren)",
+     "basis": "had last been in the house in November",
+     "value": "room eleven",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025-11-23",
+     "as_of_known": "told",
+     "as_of_words": "I shall be going down this afternoon.",
+     "as_of_chapter": 5,
+     "until": null,
+     "quote": "it was addressed to Mr Wren, room eleven"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 73,
+     "said": "2026-02-28",
+     "speaker": "postcard from Ottoline Varga (read by Maren)",
+     "basis": "Maren gave her the new number by telephone",
+     "value": "room four",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "it was addressed to Mr Wren, room four"
+    }
+   ],
+   "note": "2016 is counted back from 'nine years' in October 2025. Chapter 13 says 'had left in November'; the day is that of chapter 5. Twin: the telephone call lies between 10 January and 28 February 2026, no day is told."
+  },
+  {
+   "id": "F09",
+   "ask": "What day and month is Tilda Quist's birthday?",
+   "questions": [
+    "Q11"
+   ],
+   "event": false,
+   "now": "9 January",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 51,
+     "said": "2025-12-05",
+     "speaker": "Tilda Quist",
+     "basis": "her own birthday",
+     "value": "9 January",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I was born on the ninth of January"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F10",
+   "ask": "What is the house's grey cat called?",
+   "questions": [
+    "Q13"
+   ],
+   "event": false,
+   "now": "Proverb",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 118,
+     "said": "2025-10-06",
+     "speaker": "Emil",
+     "basis": "lives in the house; calls the cat by its name",
+     "value": "Proverb",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Proverb. Proverb, come here,\" in a small coaxing voice"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F11",
+   "ask": "Where in the house is the telephone installed?",
+   "questions": [
+    "Q15"
+   ],
+   "event": false,
+   "now": "in the cupboard under the main stairs",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 91,
+     "said": "2025-10-18",
+     "speaker": "narrator",
+     "basis": "not told",
+     "value": "on Maren's desk in her office",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the telephone stood where it always stood, on Maren's desk in her office"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 26,
+     "said": "2026-01-10",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Maren takes calls at her desk",
+     "value": "on Maren's desk in her office",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-01-10",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the telephone rang. Maren, at her desk in the office"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 42,
+     "said": "2026-01-10",
+     "speaker": "Maren Vole",
+     "basis": "decided it herself that day",
+     "value": "in the porter's lodge",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-01-10",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Put it in the porter's lodge."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 103,
+     "said": "2026-01-10",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Ivo has just wired it",
+     "value": "in the porter's lodge",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-01-10",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The telephone sat on an upturned crate."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 7,
+     "said": "2026-04-28",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Maren telephones there",
+     "value": "in the porter's lodge",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-04-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the rain coming sideways past the little window of the porter's lodge"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 16,
+     "said": "2026-04-28",
+     "speaker": "Ivo Brandt",
+     "basis": "proposes it; Maren had asked for a place with a door",
+     "value": "in the cupboard under the main stairs",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-04-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Cupboard under the main stairs,\" he said at last."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 122,
+     "said": "2026-04-28",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Ivo finishes the work",
+     "value": "in the cupboard under the main stairs",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-04-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The door of the cupboard under the main stairs stood open"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 62,
+     "said": "2026-07-09",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Tilda telephones there",
+     "value": "in the cupboard under the main stairs",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-07-09",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Tilda Quist had her head and one shoulder in the cupboard under the main stairs"
+    }
+   ],
+   "note": "Chapter 9 paragraph 26 and chapter 18 paragraph 7 were right when said; the telephone is moved later the same day."
+  },
+  {
+   "id": "F12",
+   "ask": "Who is Emil's godfather?",
+   "questions": [
+    "Q16"
+   ],
+   "event": false,
+   "now": "Osric Tamm",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 67,
+     "said": "2026-04-17",
+     "speaker": "Petra Kessel",
+     "basis": "the boy's mother; tells of the christening",
+     "value": "Osric Tamm",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It was Osric Tamm that held him at the font."
+    }
+   ],
+   "note": "The christening is not dated."
+  },
+  {
+   "id": "F13",
+   "ask": "What name was finally chosen for the bath house?",
+   "questions": [
+    "Q17"
+   ],
+   "event": false,
+   "now": "the Swallow Baths",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 117,
+     "said": "2026-01-22",
+     "speaker": "Jonas Pell",
+     "basis": "lettered it on his own drawing",
+     "value": "the Falk Baths",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2026-01-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "That's its name. That's what goes on the drawing, so that's what goes over the door."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 88,
+     "said": "2026-05-10",
+     "speaker": "letter from Dorian Falk (read by Maren)",
+     "basis": "decided it himself and wrote it from abroad",
+     "value": "the Crown Baths",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-05",
+     "as_of_known": "estimated",
+     "as_of_words": "the post from the day before was still lying",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It was to be the Crown Baths"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 93,
+     "said": "2026-08-02",
+     "speaker": "Dorian Falk",
+     "basis": "his own choice, not yet changed",
+     "value": "the Crown Baths",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "CROWN BATHS. Can't you see it?"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 120,
+     "said": "2026-08-02",
+     "speaker": "Dorian Falk",
+     "basis": "decided it himself that day",
+     "value": "the Swallow Baths",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-08-02",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's settled. The Swallow Baths."
+    }
+   ],
+   "note": "The name of the first value stands in chapter 10 paragraph 115 (lettering on the drawing), not in the quote. The letter is undated: posted two days after another, both arrived on 9 May; 2026-05 is an estimate; the house learns it on 10 May. Chapter 26 paragraph 93 was right when said, minutes before the change. Chapter 29 (the board) does not tell the name."
+  },
+  {
+   "id": "F14",
+   "ask": "Where is the spare key to the wine cellar normally kept? Give the container and the room.",
+   "questions": [
+    "Q18"
+   ],
+   "event": false,
+   "now": "in the blue teapot in Tilda's room",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 30,
+     "said": "2025-10-18",
+     "speaker": "Petra Kessel",
+     "basis": "it hangs in her own kitchen; she points to it",
+     "value": "on a nail behind the kitchen door",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The second key to the vault with the bottles hangs on a nail behind the kitchen door"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 20,
+     "said": "2026-03-23",
+     "speaker": "Tilda Quist",
+     "basis": "decided it herself that day",
+     "value": "in the blue teapot in Tilda's room",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-03-23",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "this lives in the blue teapot in my own room"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 17,
+     "paragraph": 46,
+     "said": "2026-04-17",
+     "speaker": "Osric Tamm",
+     "basis": "knew it for years; in hospital since early March",
+     "value": "on a nail behind the kitchen door",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2026-03",
+     "as_of_known": "told",
+     "as_of_words": "Since the very beginning of March",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You want the other key to the bottles. It's on the nail behind the kitchen door."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 46,
+     "said": "2026-04-17",
+     "speaker": "Osric Tamm",
+     "basis": "was told by Ivo, who came to see his leg",
+     "value": "in the blue teapot in Tilda's room",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You want the other key to the bottles. It's in the blue teapot in her own room."
+    }
+   ],
+   "note": "Osric's knowledge ends in EARLY March, before the change of 23 March, though '2026-03' alone does not show the order. Twin: Ivo's visit lies between 23 March and 17 April, no day is told. Chapter 2 paragraph 34: the key has hung there 'longer than you've been coming in my kitchen with your boots on', no date."
+  },
+  {
+   "id": "F15",
+   "ask": "What shade of paint was chosen for the bath house doors?",
+   "questions": [
+    "Q19"
+   ],
+   "event": false,
+   "now": "dark red",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 97,
+     "said": "2026-03-11",
+     "speaker": "Maren Vole",
+     "basis": "leaves it as Pell drew it; decided that day",
+     "value": "green",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2026-03-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Jonas Pell's drawing has the bath house doors green"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 55,
+     "said": "2026-05-10",
+     "speaker": "letter from Dorian Falk (read by Maren)",
+     "basis": "his own wish, written from abroad",
+     "value": "yellow",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-05",
+     "as_of_known": "estimated",
+     "as_of_words": "the post from the day before was still lying",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "He wanted the doors of our own bath house yellow."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 63,
+     "said": "2026-05-10",
+     "speaker": "Jonas Pell",
+     "basis": "was told by Maren what Falk wrote",
+     "value": "yellow",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-05-10",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Yellow it is, then,\" he said."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 58,
+     "said": "2026-07-21",
+     "speaker": "Maren Vole",
+     "basis": "tried a stripe on a door and decided it herself",
+     "value": "dark red",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-07-21",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "We'll have the bath house doors dark red"
+    }
+   ],
+   "note": "The letter is undated; it arrived on 9 May and is read and accepted on 10 May, so 2026-05 is an estimate."
+  },
+  {
+   "id": "F16",
+   "ask": "Where is the grand piano?",
+   "questions": [
+    "Q20"
+   ],
+   "event": false,
+   "now": "conservatory",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 64,
+     "said": "2025-10-06",
+     "speaker": "narrator",
+     "basis": "not told",
+     "value": "ballroom",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The big Bechmann with the yellow keys had stood in the ballroom through the sanatorium and everything since"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 14,
+     "said": "2025-12-17",
+     "speaker": "narrator",
+     "basis": "told as the plan of that morning",
+     "value": "dining room",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-12-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the big Bechmann had to be rolled into the dining room, where it would not crack"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 50,
+     "said": "2025-12-17",
+     "speaker": "narrator",
+     "basis": "told as it is done",
+     "value": "dining room",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-12-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "they had it standing against the inner wall between the sideboard and the serving table"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 94,
+     "said": "2026-05-22",
+     "speaker": "narrator",
+     "basis": "told as it is done",
+     "value": "conservatory",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-05-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Over the sill of the conservatory it went"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 98,
+     "said": "2026-05-22",
+     "speaker": "Maren Vole",
+     "basis": "decided it herself that day",
+     "value": "conservatory",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-05-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The big Bechmann stays in the conservatory, under the glass."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 46,
+     "said": "2026-08-15",
+     "speaker": "narrator",
+     "basis": "told as it is seen; the tuner is shown in",
+     "value": "conservatory",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-08-15",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the big Bechmann stood in the middle of it, black and vast"
+    }
+   ],
+   "note": "First place: 'through the sanatorium and everything since', many years but no date. Dining room is meant for the winter; no end day told."
+  },
+  {
+   "id": "F17",
+   "ask": "How many steps are there up the tower?",
+   "questions": [
+    "Q21"
+   ],
+   "event": false,
+   "now": "112",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 24,
+     "said": "2025-12-29",
+     "speaker": "Emil",
+     "basis": "climbed the tower that morning and counted",
+     "value": "112",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-12-29",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It's a hundred and twelve steps."
+    }
+   ],
+   "note": "Counted that day; the number itself is older."
+  },
+  {
+   "id": "F18",
+   "ask": "What title did Ottoline Varga choose for her memoirs?",
+   "questions": [
+    "Q22"
+   ],
+   "event": false,
+   "now": "A Bed Facing North",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 87,
+     "said": "2026-06-16",
+     "speaker": "Ottoline Varga",
+     "basis": "chose it herself",
+     "value": "A Bed Facing North",
+     "kind": "told late",
+     "holds": true,
+     "as_of": "2026-02",
+     "as_of_known": "told",
+     "as_of_words": "It came to me in February, in the night.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"*A Bed Facing North*,\" she said. \"That is what they are to be called."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F19",
+   "ask": "For what day and month, if any, is the next test of the lift scheduled?",
+   "questions": [
+    "Q23"
+   ],
+   "event": false,
+   "now": "3 October",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 38,
+     "said": "2026-08-15",
+     "speaker": "the man for the lift",
+     "basis": "fixed the day himself from his diary",
+     "value": "3 October",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2026-08-15",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "on the third of October."
+    }
+   ],
+   "note": "The day given is the day the appointment was made; the value is a later day that the story does not reach."
+  },
+  {
+   "id": "F20",
+   "ask": "What is the agreed price in crowns for a can of milk for the house?",
+   "questions": [
+    "Q25"
+   ],
+   "event": false,
+   "now": "2.5",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 17,
+     "said": "2025-11-23",
+     "speaker": "Petra Kessel",
+     "basis": "not told",
+     "value": "2",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the dairy in Brenn takes two crowns the can"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 42,
+     "said": "2026-02-28",
+     "speaker": "Tilda Quist",
+     "basis": "read it on the dairy's slip that the boy brought",
+     "value": "3",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-02-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Three crowns the can"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 69,
+     "said": "2026-05-22",
+     "speaker": "the woman from the dairy",
+     "basis": "names the price herself; shakes hands on it",
+     "value": "2.5",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-05-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The dairy'll let you have the can for two and a half crowns"
+    }
+   ],
+   "note": "Petra does not say since when two crowns is the price."
+  },
+  {
+   "id": "F21",
+   "ask": "How long is the walk up to the shepherds' hut estimated to take?",
+   "questions": [
+    "Q29"
+   ],
+   "event": false,
+   "now": "three and a half hours",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 97,
+     "said": "2026-04-28",
+     "speaker": "Benedikt Orlo",
+     "basis": "not told",
+     "value": "three and a half hours",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"To the shepherds' hut,\" he said, \"three and a half hours. On foot.\""
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F22",
+   "ask": "What occupation, if any, did Ivo Brandt have before he first came to work at Halden House?",
+   "questions": [
+    "Q30"
+   ],
+   "event": false,
+   "now": "baker",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 9,
+     "paragraph": 8,
+     "said": "2026-01-10",
+     "speaker": "Ivo Brandt",
+     "basis": "his own past",
+     "value": "baker",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I was a baker before I first came up here to work."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F23",
+   "ask": "Who is responsible for the house's medicine cupboard?",
+   "questions": [
+    "Q32"
+   ],
+   "event": false,
+   "now": "Tilda",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 79,
+     "said": "2025-10-30",
+     "speaker": "Maren Vole",
+     "basis": "not told",
+     "value": "Sister Agathe",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The cupboard with the powders, drops and tablets is Sister Agathe's"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 82,
+     "said": "2025-10-30",
+     "speaker": "Sister Agathe",
+     "basis": "it is her own cupboard",
+     "value": "Sister Agathe",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You will have nothing from my cupboard."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 23,
+     "said": "2026-04-17",
+     "speaker": "Sister Agathe",
+     "basis": "gave it away herself, for good, that day",
+     "value": "Tilda",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-04-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "So it's yours. The whole cupboard, powders and drops and tablets and everything behind them."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 21,
+     "paragraph": 14,
+     "said": "2026-06-03",
+     "speaker": "Dorian Falk",
+     "basis": "went to her often before he went abroad",
+     "value": "Sister Agathe",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025-11-23",
+     "as_of_known": "told",
+     "as_of_words": "Falk was going abroad this morning",
+     "as_of_chapter": 5,
+     "until": null,
+     "quote": "You get them from Sister Agathe. She keeps the medicine cupboard."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 14,
+     "said": "2026-06-03",
+     "speaker": "Dorian Falk",
+     "basis": "Sister Agathe sent him to her the night before",
+     "value": "Tilda",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-06-02",
+     "as_of_known": "told",
+     "as_of_words": "Sister Agathe sent me to her last night.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You get them from Tilda Quist. She keeps the medicine cupboard."
+    }
+   ],
+   "note": "Falk's day: chapter 21 says 'before I went abroad'; chapter 5 gives the day."
+  },
+  {
+   "id": "F24",
+   "ask": "Who signs the wage slips?",
+   "questions": [
+    "Q34"
+   ],
+   "event": false,
+   "now": "Maren Vole",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 31,
+     "said": "2025-11-23",
+     "speaker": "Dorian Falk",
+     "basis": "decided it himself as he leaves",
+     "value": "Maren Vole",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-11-23",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "you are to put your name to what the staff are paid. Your name, not mine."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 105,
+     "said": "2026-06-03",
+     "speaker": "narrator",
+     "basis": "told as it is seen; her name is on the sheets",
+     "value": "Maren Vole",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-06-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "at the foot of the page, where she had written her own name"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 21,
+     "paragraph": 110,
+     "said": "2026-06-03",
+     "speaker": "Dorian Falk",
+     "basis": "decided it himself that day",
+     "value": "Dorian Falk",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-06-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"From now on my own name goes under what the staff are paid. Not yours.\""
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 74,
+     "said": "2026-08-02",
+     "speaker": "Maren Vole",
+     "basis": "keeps the wage sheet and brings it to him",
+     "value": "Dorian Falk",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"And I want you to sign for the wages first.\""
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 80,
+     "said": "2026-08-02",
+     "speaker": "Dorian Falk",
+     "basis": "decided it himself that day",
+     "value": "Maren Vole",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-08-02",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Put your name under it. Yours, Maren, under what the staff are paid."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 86,
+     "said": "2026-09-07",
+     "speaker": "narrator",
+     "basis": "told as it is done; she signs every slip",
+     "value": "Maren Vole",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-09-07",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Then she put her name to it. Maren Vole."
+    }
+   ],
+   "note": "Chapter 5 is the first mention, but it is itself a change: before it Falk signed. Chapter 21 paragraph 105 and chapter 26 paragraph 74 were right when said; each is changed later the same day."
+  },
+  {
+   "id": "F25",
+   "ask": "Which walking route from the house down to the lake is open?",
+   "questions": [
+    "Q35"
+   ],
+   "event": false,
+   "now": "through the wood",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 22,
+     "said": "2025-12-05",
+     "speaker": "Emil",
+     "basis": "saw it from the top of the tower",
+     "value": "past the quarry",
+     "kind": "mistaken",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You went straight down past the quarry, keeping the big rock on your left"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 23,
+     "said": "2025-12-05",
+     "speaker": "Benedikt Orlo",
+     "basis": "not told; knows the mountain as shepherd",
+     "value": "through the wood",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "To get down to the water you go by the track through the wood."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 75,
+     "said": "2026-04-04",
+     "speaker": "Jonas Pell",
+     "basis": "has walked it a dozen times",
+     "value": "through the wood",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"We're off to the lake,\" said Pell. \"By the wood."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 79,
+     "said": "2026-04-04",
+     "speaker": "Benedikt Orlo",
+     "basis": "saw the landslip on the track at first light",
+     "value": "by the quarry",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-04-04",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "You want the water, you go round by the quarry."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 99,
+     "said": "2026-06-27",
+     "speaker": "narrator",
+     "basis": "told as it is seen; the trees are cleared",
+     "value": "through the wood",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-06-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the old track ran down between the standing firs, scraped and muddy and perfectly open"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 100,
+     "said": "2026-06-27",
+     "speaker": "the elder sawyer",
+     "basis": "cleared the track himself",
+     "value": "through the wood",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-06-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"You can go down that way again,\" said the elder sawyer"
+    }
+   ],
+   "note": "In chapter 6 Benedikt warns off the quarry 'in snow'. The track is also simply walked in chapter 6 and chapter 12, without a statement."
+  },
+  {
+   "id": "F26",
+   "ask": "Who made the tower clock?",
+   "questions": [
+    "Q36"
+   ],
+   "event": false,
+   "now": "Anselm Korb",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 106,
+     "said": "2026-02-03",
+     "speaker": "Casimir Wren",
+     "basis": "read the maker's name on the back plate",
+     "value": "Anselm Korb",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2026-02-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Anselm Korb. He made our tower clock."
+    }
+   ],
+   "note": "Found out that day; the clock itself is old."
+  },
+  {
+   "id": "F27",
+   "ask": "Which doctor looks after the people in the house?",
+   "questions": [
+    "Q37"
+   ],
+   "event": false,
+   "now": "Dr Amalie Stern",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 83,
+     "said": "2025-12-17",
+     "speaker": "Maren Vole",
+     "basis": "not told",
+     "value": "Dr Hollis",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Old Dr Hollis comes up from Brenn"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 58,
+     "said": "2026-03-23",
+     "speaker": "Dr Amalie Stern",
+     "basis": "took over Dr Hollis's patients herself",
+     "value": "Dr Amalie Stern",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I've taken over his patients, this house among them"
+    }
+   ],
+   "note": "She took over some time before her visit of 23 March; no day is told."
+  },
+  {
+   "id": "F28",
+   "ask": "What is the surname of the person who holds the deeds of the house?",
+   "questions": [
+    "Q38"
+   ],
+   "event": false,
+   "now": "Lisle",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 49,
+     "said": "2025-12-29",
+     "speaker": "Maren Vole",
+     "basis": "not told",
+     "value": "Lisle",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The papers that prove whose the house is lie with the notary in Brenn. Mr Lisle has them."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F29",
+   "ask": "What is the regular time for the evening meal at the house?",
+   "questions": [
+    "Q39"
+   ],
+   "event": false,
+   "now": "8",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 108,
+     "said": "2025-10-18",
+     "speaker": "narrator",
+     "basis": "told as it is seen, and as the habit",
+     "value": "7",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The evening meal was on the table at seven, as it was every evening"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 80,
+     "said": "2026-02-03",
+     "speaker": "Maren Vole",
+     "basis": "decided it herself and wrote the card",
+     "value": "half past six",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-02-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From today, the evening meal at half past six"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 113,
+     "said": "2026-02-03",
+     "speaker": "narrator",
+     "basis": "told as it is done that evening",
+     "value": "half past six",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-02-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Petra set down the dumplings at half past six precisely"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 110,
+     "said": "2026-07-09",
+     "speaker": "Maren Vole",
+     "basis": "decided it herself that day",
+     "value": "8",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-07-09",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From now on the evening meal is at eight."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 26,
+     "paragraph": 134,
+     "said": "2026-08-02",
+     "speaker": "Jonas Pell",
+     "basis": "had been away for ten weeks",
+     "value": "half past six",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2026-05-24",
+     "as_of_known": "told",
+     "as_of_words": "a man who had been away for ten weeks",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They eat at half past six here."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 134,
+     "said": "2026-08-02",
+     "speaker": "Jonas Pell",
+     "basis": "asked Petra through the kitchen window",
+     "value": "8",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-08-02",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "They eat at eight here."
+    }
+   ],
+   "note": "24 May is ten weeks counted back from 2 August."
+  },
+  {
+   "id": "F30",
+   "ask": "Who is the regular driver of the mountain railway engine?",
+   "questions": [
+    "Q40"
+   ],
+   "event": false,
+   "now": "Ivo",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 108,
+     "said": "2025-10-06",
+     "speaker": "Osric Tamm",
+     "basis": "he has driven it himself for thirty years",
+     "value": "Osric Tamm",
+     "kind": "first",
+     "holds": true,
+     "as_of": "1995",
+     "as_of_known": "told",
+     "as_of_words": "that's thirty years I've been driving her up and down this mountain",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "that's thirty years I've been driving her up and down this mountain"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 69,
+     "said": "2026-03-11",
+     "speaker": "Ivo Brandt",
+     "basis": "passed the examination; reads it from the company's paper",
+     "value": "Ivo",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-03-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Ivo Brandt takes over the engine, it says."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 69,
+     "said": "2026-05-10",
+     "speaker": "Osric Tamm",
+     "basis": "cannot drive again; gave the engine to Ivo himself",
+     "value": "Ivo",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the engine's Ivo's. For good."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 24,
+     "paragraph": 60,
+     "said": "2026-07-09",
+     "speaker": "Mrs Hallam",
+     "basis": "was last there two summers ago",
+     "value": "Osric Tamm",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2024",
+     "as_of_known": "told",
+     "as_of_words": "\"Two summers ago,\" said Maren.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "dear Mr Tamm will be at the throttle. He always is."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 60,
+     "said": "2026-07-09",
+     "speaker": "Mrs Hallam",
+     "basis": "was told so at the gate",
+     "value": "Ivo",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-07-09",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "young Mr Brandt will be at the throttle. They told us so at the gate."
+    }
+   ],
+   "note": "1995 is counted back from 'thirty years'. In chapter 14 Ivo arrives with the engine that day; the day of the paper is not told. In chapter 19 Osric says he has already told Ivo, without a day."
+  },
+  {
+   "id": "F31",
+   "ask": "Who teaches Emil both his sums and his reading?",
+   "questions": [
+    "Q41"
+   ],
+   "event": false,
+   "now": "Mr Wren",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 15,
+     "said": "2025-11-12",
+     "speaker": "narrator",
+     "basis": "told as it is seen, and as the habit",
+     "value": "Sister Agathe",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Emil doing his sums and then his reading with Sister Agathe"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 75,
+     "said": "2026-02-15",
+     "speaker": "Sister Agathe",
+     "basis": "gave the lessons away herself that day",
+     "value": "Mr Wren",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-02-15",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"I give him to you. His sums and his reading. Both."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 35,
+     "said": "2026-02-28",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Wren sets him a sum",
+     "value": "Mr Wren",
+     "kind": "in part",
+     "holds": true,
+     "as_of": "2026-02-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"If there are a hundred and four beans,\" said Mr Wren loudly"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 100,
+     "said": "2026-03-11",
+     "speaker": "narrator",
+     "basis": "Maren hears the reading lesson through the door",
+     "value": "Mr Wren",
+     "kind": "in part",
+     "holds": true,
+     "as_of": "2026-03-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "stopping at intervals for the boy to take the next sentence"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 15,
+     "said": "2026-04-04",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Wren marks his sums",
+     "value": "Mr Wren",
+     "kind": "in part",
+     "holds": true,
+     "as_of": "2026-04-04",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "he was going down a page of sums with a sharpened pencil"
+    }
+   ],
+   "note": "'in part': the scene shows only the sums (chapter 13, 16) or only the reading (chapter 14). The last statement that names both is chapter 12."
+  },
+  {
+   "id": "F32",
+   "ask": "Above what business and in which town does the vet have her rooms?",
+   "questions": [
+    "Q42"
+   ],
+   "event": false,
+   "now": "above the chemist's in Brenn",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 40,
+     "said": "2026-05-22",
+     "speaker": "Maren Vole",
+     "basis": "not told",
+     "value": "above the chemist's in Brenn",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Hedda Strom has her rooms above the chemist's in Brenn,\" said Maren."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F33",
+   "ask": "Where are Petra's hens housed?",
+   "questions": [
+    "Q43"
+   ],
+   "event": false,
+   "now": "in the old dairy",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 97,
+     "said": "2025-10-18",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Maren carries a hen back",
+     "value": "behind the boiler house",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Petra's hens lived behind the boiler house"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 11,
+     "paragraph": 25,
+     "said": "2026-02-03",
+     "speaker": "Petra Kessel",
+     "basis": "decided it herself that day",
+     "value": "in the conservatory",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-02-03",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The hens go into the glass conservatory this morning"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 101,
+     "said": "2026-02-28",
+     "speaker": "narrator",
+     "basis": "told as it is seen; Maren finds them there",
+     "value": "in the conservatory",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-02-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "found the hens. They had arranged themselves among the pots."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 28,
+     "said": "2026-05-10",
+     "speaker": "Tilda Quist",
+     "basis": "demands it after the palms are ruined",
+     "value": "in the old dairy",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-05-10",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the hens will go across to the old dairy"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 30,
+     "said": "2026-05-10",
+     "speaker": "Maren Vole",
+     "basis": "decided it herself that day",
+     "value": "in the old dairy",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-05-10",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The hens go to the old dairy"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 83,
+     "said": "2026-05-10",
+     "speaker": "Maren Vole",
+     "basis": "had carried them there that morning",
+     "value": "in the old dairy",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-05-10",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"They've gone to the old dairy.\""
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 28,
+     "paragraph": 34,
+     "said": "2026-08-26",
+     "speaker": "Benedikt Orlo",
+     "basis": "they were there when he went up in April",
+     "value": "in the conservatory",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2026-04-29",
+     "as_of_known": "told",
+     "as_of_words": "I go up to the high pastures with the sheep tomorrow",
+     "as_of_chapter": 18,
+     "until": null,
+     "quote": "Go and look in the conservatory, will you?"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 28,
+     "paragraph": 34,
+     "said": "2026-08-26",
+     "speaker": "Benedikt Orlo",
+     "basis": "was told by the boy who carried up his bread",
+     "value": "in the old dairy",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Go and look in the old dairy, will you?"
+    }
+   ],
+   "note": "Chapter 19: Tilda says it first (paragraph 28), Maren decides it (paragraph 30); one and the same change. Benedikt's day as in Q01. Twin: no day is told for the boy's report."
+  },
+  {
+   "id": "F34",
+   "ask": "On what weekday are the house's sheets normally sent to the washhouse in Brenn?",
+   "questions": [
+    "Q44"
+   ],
+   "event": false,
+   "now": "Friday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 67,
+     "said": "2025-11-12",
+     "speaker": "Tilda Quist",
+     "basis": "packs the hampers herself",
+     "value": "Friday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Every Friday the hampers of sheets go down to the washhouse in Brenn"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 12,
+     "paragraph": 38,
+     "said": "2026-02-15",
+     "speaker": "note from the washhouse (read by Tilda)",
+     "basis": "read it in the note from the washhouse",
+     "value": "Wednesday",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-02-15",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It is to be Wednesdays."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 20,
+     "paragraph": 12,
+     "said": "2026-05-22",
+     "speaker": "note from the forewoman of the washhouse (read by Maren)",
+     "basis": "she runs the washhouse; writes that day",
+     "value": "Friday",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-05-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the hampers of sheets from Halden House could go back to Fridays"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 23,
+     "paragraph": 40,
+     "said": "2026-06-27",
+     "speaker": "Lisbet",
+     "basis": "had been away for six weeks",
+     "value": "Wednesday",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2026-05-16",
+     "as_of_known": "told",
+     "as_of_words": "after six weeks at a hotel in the city",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "the hampers go on Wednesday, don't they?"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 40,
+     "said": "2026-06-27",
+     "speaker": "Lisbet",
+     "basis": "was told by the washhouse girl at the station",
+     "value": "Friday",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-06-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I met the washhouse girl at the station and she says the hampers go on Friday."
+    }
+   ],
+   "note": "16 May is six weeks counted back from 27 June. The notes carry no date of their own; they arrive on the day of the chapter. 'For longer than you've been alive' (chapter 4) is said of the washhouse, not of Friday."
+  },
+  {
+   "id": "F35",
+   "ask": "What is the scheduled departure time of the last train down to Brenn? Use the 24-hour clock.",
+   "questions": [
+    "Q45"
+   ],
+   "event": false,
+   "now": "19:20",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 101,
+     "said": "2025-10-06",
+     "speaker": "Osric Tamm",
+     "basis": "drives the train himself",
+     "value": "18:00",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The final run down the mountain leaves at six in the evening"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 59,
+     "said": "2026-02-28",
+     "speaker": "Osric Tamm",
+     "basis": "has it on a paper from the railway company",
+     "value": "19:20",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-02-28",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The railway company has moved the final run down the mountain. Twenty past seven in the evening."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 22,
+     "paragraph": 56,
+     "said": "2026-06-16",
+     "speaker": "Ottoline Varga",
+     "basis": "read it in a timetable bought last autumn",
+     "value": "18:00",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025",
+     "as_of_known": "estimated",
+     "as_of_words": "I bought this last autumn at the lower station",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"The final run down,\" said Ottoline Varga, \"is at six.\""
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 56,
+     "said": "2026-06-16",
+     "speaker": "Ottoline Varga",
+     "basis": "read it in a timetable bought that day",
+     "value": "19:20",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-06-16",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"The final run down,\" said Ottoline Varga, \"is at twenty past seven.\""
+    }
+   ],
+   "note": "Autumn 2025; she was in the house from 6 October to 23 November. The day of the company's paper is not told; the new time is used that evening."
+  },
+  {
+   "id": "F36",
+   "ask": "Which alarm should the staff sound in case of fire?",
+   "questions": [
+    "Q46"
+   ],
+   "event": false,
+   "now": "the brass gong",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 5,
+     "paragraph": 92,
+     "said": "2025-11-23",
+     "speaker": "Sister Agathe",
+     "basis": "not told",
+     "value": "the tower bell",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "if anything burns, the bell in the tower is to be rung"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 28,
+     "said": "2026-03-11",
+     "speaker": "Maren Vole",
+     "basis": "saw the crack in the bell; decided and wrote the card",
+     "value": "the hand siren",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-03-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "IF ANYTHING BURNS, THE HAND SIREN IS TO BE CRANKED."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 107,
+     "said": "2026-03-11",
+     "speaker": "Emil",
+     "basis": "saw the siren on Maren's desk that morning",
+     "value": "the hand siren",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-03-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"Nobody will. It's cracked. It's the siren.\""
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 24,
+     "paragraph": 32,
+     "said": "2026-07-09",
+     "speaker": "Maren Vole",
+     "basis": "decided it herself when the siren broke",
+     "value": "the brass gong",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-07-09",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "if anything burns, you beat the brass gong from the dining room"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 29,
+     "paragraph": 39,
+     "said": "2026-09-07",
+     "speaker": "Casimir Wren",
+     "basis": "was told of a practice with it in July",
+     "value": "the hand siren",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2026-07",
+     "as_of_known": "told",
+     "as_of_words": "I'm told there was a practice with it in July.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "If anything burns you will hear the hand siren."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 39,
+     "said": "2026-09-07",
+     "speaker": "Casimir Wren",
+     "basis": "was told of a practice with it in July",
+     "value": "the brass gong",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-07",
+     "as_of_known": "told",
+     "as_of_words": "I'm told there was a practice with it in July.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "If anything burns you will hear the brass gong."
+    }
+   ],
+   "note": "The outdated remark leans on 'a practice with it in July'. That practice was on 9 July, the day of the change to the gong, so its own words do not show it to be older. What Casimir really knew of the siren comes from supper on 11 March (chapter 14 paragraph 107-110). 2026-07 is what he says."
+  },
+  {
+   "id": "F37",
+   "ask": "Where is Bruno supposed to sleep at night?",
+   "questions": [
+    "Q47"
+   ],
+   "event": false,
+   "now": "in Sister Agathe's room",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 112,
+     "said": "2025-12-05",
+     "speaker": "Petra Kessel",
+     "basis": "decided it herself that evening",
+     "value": "in the kitchen",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-12-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": "2025-12-05",
+     "quote": "Come on! Are you waiting to be carried? One night."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 114,
+     "said": "2025-12-05",
+     "speaker": "narrator",
+     "basis": "told as it is seen that night",
+     "value": "by the kitchen stove",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2025-12-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Old Bruno was spending the night by the kitchen stove"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 15,
+     "said": "2026-03-11",
+     "speaker": "Petra Kessel",
+     "basis": "decided it herself after he was at the hams",
+     "value": "in the station shed",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-03-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "His blanket goes down to the station shed, and he can sleep down there"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 14,
+     "paragraph": 122,
+     "said": "2026-03-11",
+     "speaker": "narrator",
+     "basis": "told as it is seen that night",
+     "value": "in the station shed",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-03-11",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "there on his blanket, among the smells of straw and oil, he spent the night"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 66,
+     "said": "2026-06-27",
+     "speaker": "narrator",
+     "basis": "told as it is heard; he howls there",
+     "value": "in the station shed",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-06-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "came out of the station shed below the terrace"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 74,
+     "said": "2026-06-27",
+     "speaker": "Sister Agathe",
+     "basis": "decided it herself that day",
+     "value": "in Sister Agathe's room",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-06-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"At night. He can have the floor of my own room and his blanket"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 29,
+     "paragraph": 8,
+     "said": "2026-09-07",
+     "speaker": "Sister Agathe",
+     "basis": "he kept her awake there the night before",
+     "value": "in Sister Agathe's room",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-09-06",
+     "as_of_known": "told",
+     "as_of_words": "Last night I had to throw a slipper at him from my bed.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Last night I had to throw a slipper at him from my bed."
+    }
+   ],
+   "note": "Petra's 'One night' became the whole winter (chapter 14 paragraph 15 'under my feet all winter'). Chapter 23 paragraph 66 was right when said; the dog is moved minutes later."
+  },
+  {
+   "id": "F38",
+   "ask": "In which room is the house's main visitors' book kept?",
+   "questions": [
+    "Q49"
+   ],
+   "event": false,
+   "now": "library",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 65,
+     "said": "2025-10-30",
+     "speaker": "narrator",
+     "basis": "told as it is seen; a guest signs it there",
+     "value": "hall",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The big book in which guests wrote their names lay on the table in the hall"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 8,
+     "paragraph": 132,
+     "said": "2025-12-29",
+     "speaker": "Maren Vole",
+     "basis": "took it there herself that day",
+     "value": "at the bookbinder's in Brenn",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2025-12-29",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"On a counter in Brenn, having its clothes off.\""
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 17,
+     "paragraph": 100,
+     "said": "2026-04-17",
+     "speaker": "narrator",
+     "basis": "told as it is done; Maren chose the place",
+     "value": "library",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-04-17",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "There the book stood open on its own stand in the library"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 22,
+     "paragraph": 39,
+     "said": "2026-06-16",
+     "speaker": "Ottoline Varga",
+     "basis": "signed it there in the autumn; away since November",
+     "value": "hall",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025-11-23",
+     "as_of_known": "told",
+     "as_of_words": "I shall be going down this afternoon.",
+     "as_of_chapter": 5,
+     "until": null,
+     "quote": "It's on the table in the hall. I signed it there in the autumn"
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 22,
+     "paragraph": 39,
+     "said": "2026-06-16",
+     "speaker": "Ottoline Varga",
+     "basis": "was told so by people of the house",
+     "value": "library",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "It has a stand of its own in the library now, they tell me."
+    }
+   ],
+   "note": "Ottoline signed early in October 2025 and was last in the house on 23 November (chapter 5); the last stay is given."
+  },
+  {
+   "id": "F39",
+   "ask": "What is the posted nightly rate in crowns for one person?",
+   "questions": [
+    "Q53"
+   ],
+   "event": false,
+   "now": "38",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 1,
+     "paragraph": 48,
+     "said": "2025-10-06",
+     "speaker": "Maren Vole",
+     "basis": "names the price herself",
+     "value": "30",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "A bed for one person is thirty crowns a night"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 16,
+     "paragraph": 41,
+     "said": "2026-04-04",
+     "speaker": "Maren Vole",
+     "basis": "wrote the new card herself that day",
+     "value": "38",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-04-04",
+     "as_of_known": "told",
+     "as_of_words": "from today, the fourth of April",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "one person, thirty-eight crowns a night, from today, the fourth of April"
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 26,
+     "paragraph": 13,
+     "said": "2026-08-02",
+     "speaker": "leaflet (read by a walker)",
+     "basis": "read it in a leaflet from last summer",
+     "value": "30",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2025",
+     "as_of_known": "estimated",
+     "as_of_words": "From last summer.",
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "One person sleeps here for thirty crowns."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 26,
+     "paragraph": 13,
+     "said": "2026-08-02",
+     "speaker": "leaflet (read by a walker)",
+     "basis": "read it in the new leaflet, picked up that day",
+     "value": "38",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-08-02",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "One person sleeps here for thirty-eight crowns."
+    }
+   ],
+   "note": "Leaflet: summer 2025, carried 'for a year'; year only. Twin: the day it was picked up; the day of printing is not told."
+  },
+  {
+   "id": "F40",
+   "ask": "How many guest beds are fit for use at Halden House?",
+   "questions": [
+    "Q54"
+   ],
+   "event": false,
+   "now": "27",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 6,
+     "paragraph": 60,
+     "said": "2025-12-05",
+     "speaker": "Tilda Quist",
+     "basis": "went round every bed and counted",
+     "value": "22",
+     "kind": "first",
+     "holds": true,
+     "as_of": "2025-12-05",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Twenty-two beds made up and fit to be slept in."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 15,
+     "paragraph": 44,
+     "said": "2026-03-23",
+     "speaker": "Emil",
+     "basis": "counted them himself with Tilda",
+     "value": "31",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-03-23",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Thirty-one beds made up."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 17,
+     "said": "2026-06-27",
+     "speaker": "Maren Vole",
+     "basis": "went round with a pencil that morning",
+     "value": "27",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-06-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "That leaves us twenty-seven guest beds that are fit to be slept in."
+    },
+    {
+     "editions": [
+      "wrong"
+     ],
+     "chapter": 25,
+     "paragraph": 69,
+     "said": "2026-07-21",
+     "speaker": "Emil",
+     "basis": "counted them himself in spring",
+     "value": "31",
+     "kind": "outdated",
+     "holds": false,
+     "as_of": "2026-03-23",
+     "as_of_known": "told",
+     "as_of_words": "Thirty-one beds made up.",
+     "as_of_chapter": 15,
+     "until": null,
+     "quote": "There are thirty-one beds here fit to be slept in."
+    },
+    {
+     "editions": [
+      "twin"
+     ],
+     "chapter": 25,
+     "paragraph": 69,
+     "said": "2026-07-21",
+     "speaker": "Emil",
+     "basis": "counted them that morning with Tilda",
+     "value": "27",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-07-21",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "There are twenty-seven beds here fit to be slept in."
+    }
+   ],
+   "note": "Emil says only 'in spring' (chapter 25 paragraph 71); chapter 15 gives the day of his count."
+  },
+  {
+   "id": "F41",
+   "ask": "On what day of the week is Constable Dahl regularly due at the house?",
+   "questions": [
+    "Q57"
+   ],
+   "event": false,
+   "now": "Thursday",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 2,
+     "paragraph": 86,
+     "said": "2025-10-18",
+     "speaker": "Lisbet",
+     "basis": "not told",
+     "value": "Thursday",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Constable Dahl walks up from Brenn every Thursday to look at the registration slips"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 76,
+     "said": "2026-01-22",
+     "speaker": "Maren Vole",
+     "basis": "not told",
+     "value": "Saturday",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Constable Dahl walks up on Saturdays now"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 18,
+     "paragraph": 107,
+     "said": "2026-04-28",
+     "speaker": "Constable Dahl",
+     "basis": "his own round; comes to tell it himself",
+     "value": "Thursday",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "So I'm back to you on Thursdays."
+    }
+   ],
+   "note": "Both changes are told as already in force ('now', 'again now'), without the day they began."
+  },
+  {
+   "id": "F42",
+   "ask": "What fuel does the house's boiler run on?",
+   "questions": [
+    "Q58"
+   ],
+   "event": false,
+   "now": "oil",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 3,
+     "paragraph": 30,
+     "said": "2025-10-30",
+     "speaker": "Emil",
+     "basis": "watches Ivo stoke and counts the barrows",
+     "value": "coal",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The boiler eats coal, a barrow every three hours."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 10,
+     "paragraph": 97,
+     "said": "2026-01-22",
+     "speaker": "Maren Vole",
+     "basis": "decided it herself; coal is snowed in and dear",
+     "value": "wood",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-01-22",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "From now on we feed the boiler with wood."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 23,
+     "paragraph": 56,
+     "said": "2026-06-27",
+     "speaker": "Ivo Brandt",
+     "basis": "fitted the new burner himself the night before",
+     "value": "oil",
+     "kind": "change",
+     "holds": true,
+     "as_of": "2026-06-27",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The boiler runs on oil from today."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 27,
+     "paragraph": 15,
+     "said": "2026-08-15",
+     "speaker": "the driver of the tank lorry",
+     "basis": "has just filled the tank himself",
+     "value": "oil",
+     "kind": "repeat",
+     "holds": true,
+     "as_of": "2026-08-15",
+     "as_of_known": "same day",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "Oil for the boiler, right to the top."
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "F43",
+   "ask": "Who owns the meadow in front of the house?",
+   "questions": [
+    "Q59"
+   ],
+   "event": false,
+   "now": "Tilda Quist",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 7,
+     "paragraph": 96,
+     "said": "2025-12-17",
+     "speaker": "Maren Vole",
+     "basis": "not told",
+     "value": "Benedikt Orlo",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "The meadow in front of the house, the whole of the sloping field, belongs to Benedikt Orlo"
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 13,
+     "paragraph": 119,
+     "said": "2026-02-28",
+     "speaker": "Benedikt Orlo",
+     "basis": "sold it to them himself",
+     "value": "the railway company",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I've sold the sloping field,\" he said. \"To the railway company."
+    },
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 19,
+     "paragraph": 100,
+     "said": "2026-05-10",
+     "speaker": "Tilda Quist",
+     "basis": "bought it herself; shows the sealed paper",
+     "value": "Tilda Quist",
+     "kind": "change",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "I've bought the sloping field from them with my savings."
+    }
+   ],
+   "note": "Neither seller nor buyer tells the day of the sale; the days of the chapters are only the days it is told."
+  },
+  {
+   "id": "F44",
+   "ask": "What food, if any, must Casimir Wren avoid for medical reasons?",
+   "questions": [
+    "Q60"
+   ],
+   "event": false,
+   "now": "walnuts",
+   "statements": [
+    {
+     "editions": [
+      "wrong",
+      "silent",
+      "twin"
+     ],
+     "chapter": 4,
+     "paragraph": 84,
+     "said": "2025-11-12",
+     "speaker": "Petra Kessel",
+     "basis": "was told by Sister Agathe in her first week here",
+     "value": "walnuts",
+     "kind": "first",
+     "holds": true,
+     "as_of": null,
+     "as_of_known": "not told",
+     "as_of_words": null,
+     "as_of_chapter": null,
+     "until": null,
+     "quote": "\"One walnut,\" said Petra, \"and Casimir Wren can't breathe."
+    }
+   ],
+   "note": null
+  }
+ ]
+}
